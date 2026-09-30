@@ -1,0 +1,53 @@
+# Datenschutz
+
+Kurzfassung für Anwender: **Deine Fahrten, Orte und Bewegungsdaten liegen lokal auf deinem Gerät.** JourneyPulse hat kein Nutzerkonto und gibt keine Tracking-, Standort-, Gesundheits- oder Bewegungsdaten an Dritte weiter.
+
+
+
+Die verbindliche Erklärung steht in der [Datenschutzerklärung](https://uheine.github.io/journeypulse-legal/datenschutz.html). Du erreichst sie auch in der App unter *Einstellungen → App → Über → Datenschutz*. Diese Seite fasst nur zusammen.
+
+## Was liegt wo?
+
+| Daten | Ort |
+|---|---|
+| Fahrten, Streckenpunkte, Halte | Lokale Datenbank (SQLite) auf dem iPhone |
+| Gespeicherte und automatisch erkannte Orte | Lokal auf dem iPhone |
+| Gelernte Fahrzeiten („Persönliches Routing“) | Lokal; keine Bewegungsspur verlässt das Gerät |
+| Fahrtenbuch, Tankungen, Arbeitszeiten, OBD-Daten | Lokal auf dem iPhone |
+| Einstellungen | Lokal auf dem iPhone |
+| Backup und Export | Nur, wenn du sie bewusst startest |
+| iCloud-Sync (Fahrten und Orte) | Nur, wenn du ihn aktivierst |
+| Feedback und Meldungen | Per E-Mail an den Entwickler, nur wenn du sie selbst absendest |
+
+Die Sprachfunktion verarbeitet deine Ansage nur während des Sprachstarts. Kontakte werden nur für Namensziele herangezogen, Health-Daten nur lesend und nur, wenn du es erlaubst.
+
+## Externe Dienste
+
+Für einige Funktionen fragt die App externe Dienste ab. Dabei werden Kartenausschnitte bzw. Koordinaten der Umgebung übermittelt, die für die Anfrage nötig sind:
+
+| Funktion | Dienst |
+|---|---|
+| Routen und Kartenansicht | Apple Karten (MapKit) |
+| Gefahrenstellen und Orte in der Nähe aus OpenStreetMap-Daten | Overpass-API (OpenStreetMap) |
+| Verkehrsmeldungen Autobahn | Autobahn GmbH des Bundes (offene Daten) |
+| Baustellen und Ereignisse | Mobilithek (DATEX II) |
+| Unfallhäufungen | Unfallatlas (ArcGIS) |
+| Wetterwarnungen auf der Route | Deutscher Wetterdienst |
+| Live-Verkehr (optional) | HERE Traffic, nur mit deinem eigenen Schlüssel |
+| Spritpreise und Tankstellen (optional) | Tankerkönig, nur mit deinem eigenen Schlüssel |
+| Offline-Kartendaten | Download von der in den Einstellungen eingetragenen Adresse (voreingestellt: öffentliches Hugging-Face-Dataset) |
+
+Jede dieser Quellen lässt sich unter *Einstellungen → Warnungen* bzw. durch Verzicht auf Schlüssel und Download abschalten. Mit installierten Offline-Kartendaten berechnet die App Routen, Tempolimit und Spurempfehlung auf dem Gerät.
+
+
+
+## Was du selbst steuerst
+
+- **Berechtigungen** kannst du jederzeit in iOS entziehen. Siehe [Erste Schritte](Erste-Schritte).
+- **Persönliches Routing:** „Gelerntes löschen“ entfernt die gelernten Zeiten; die aufgezeichneten Fahrten bleiben erhalten.
+- **Export:** Fahrten, Orte und alle Daten lassen sich als Datei sichern (siehe [Einstellungen](Einstellungen)).
+- **MCP-Schnittstelle (Beta):** Nur aktivieren, wenn du sie brauchst. Sie gibt Daten ohne Zugriffsschutz im lokalen Netzwerk frei.
+
+## Hinweis zu Blitzer-Warnungen
+
+Bitte nutze Warnungen vor Geschwindigkeitskontrollen nur, wo es rechtlich zulässig ist. Du bist selbst dafür verantwortlich.

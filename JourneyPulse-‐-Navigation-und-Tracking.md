@@ -1,3 +1,0 @@
-Willkommen im JourneyPulse Wiki
-
-

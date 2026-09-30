@@ -1,0 +1,46 @@
+# Erste Schritte
+
+Diese Seite führt dich durch Voraussetzungen, Einrichtung und die Berechtigungen, die JourneyPulse braucht.
+
+## Voraussetzungen
+
+- iPhone mit **iOS 26** oder neuer
+- Für Fahrten im Hintergrund: Standortzugriff **„Immer“** und **„Genau“**
+- Optional: CarPlay-fähiges Fahrzeug, Bluetooth-OBD-Adapter, Offline-Kartendaten (rund 4,6 GB freier Speicher für Deutschland)
+
+## Ablauf beim ersten Start
+
+1. **Sprache wählen:** Beim ersten Start fragt die App einmalig nach Deutsch oder Englisch. Du kannst die Sprache später unter *Einstellungen → App → Sprache* ändern, ohne die App neu zu starten.
+2. **Intro durchgehen:** Das Intro hat vier Seiten: Willkommen, Grundlagen, Berechtigungen und „Startklar“. Mit „Los geht’s“ beendest du es.
+3. **Berechtigungen erteilen:** Auf der dritten Seite kannst du die Freigaben einzeln anfragen (siehe unten).
+
+Eine ausführliche Anleitung findest du jederzeit in der App unter *Einstellungen → App-Anleitung*.
+
+## Berechtigungen
+
+Die App erklärt jede Freigabe, bevor iOS sie abfragt. Ohne Freigabe bleibt die App benutzbar, einzelne Funktionen fehlen dann.
+
+| Berechtigung | Wofür | Pflicht? |
+|---|---|---|
+| **Standort („Immer“ und „Genau“)** | Fahrten im Hintergrund aufzeichnen und die Navigation fortsetzen, während die App nicht geöffnet oder CarPlay aktiv ist. „Beim Verwenden“ reicht, um Wege und Geschwindigkeiten zu erfassen. | Ja, für Aufzeichnung und Navigation |
+| **Bewegung & Fitness** | Verbessert die Erkennung (Gehen oder Fahren) und senkt den Energieverbrauch. Ohne sie läuft die Aufzeichnung weiter, reagiert aber weniger sparsam auf Stillstand. | Empfohlen |
+| **Mitteilungen** | Warnungen, Hinweise des Fahrtenbuchs und Abfahrtszeit-Tipps. | Empfohlen |
+| **Mikrofon** | Nur wenn du den Sprachstart antippst, um dein Navigationsziel einzusprechen. | Optional |
+| **Spracherkennung** | Wandelt deine Ansage in Text um, damit ein Ziel gesucht werden kann. Die Erkennung auf dem Gerät kannst du in den Einstellungen erzwingen. | Optional |
+| **Kontakte** | Nur auf Wunsch: Adressen aus deinen Kontakten, wenn du per Sprache zu einer Person navigieren möchtest. | Optional |
+| **Bluetooth** | Verbindung zu einem OBD2-Adapter und zu optionalen Beacons. | Optional |
+| **Kamera** | Tankbelege fotografieren und automatisch auslesen. | Optional |
+| **Face ID** | Bestätigung, bevor im Diagnose-Modul etwas ins Steuergerät geschrieben wird. | Optional |
+| **Apple Health (Lesen)** | Schritte, Strecke und Aktivenergie zum Abgleich mit deinen Trips. Die App schreibt keine Gesundheitsdaten ohne deine ausdrückliche Zustimmung. | Optional |
+| **Lokales Netzwerk** | Nur wenn du für Offline-Kartendaten eine Adresse im lokalen Netzwerk einträgst. | Optional |
+
+Den aktuellen Stand siehst du unter *Einstellungen → App → Berechtigungen → Status anzeigen*. Dort kommst du auch direkt in die iOS-Systemeinstellungen.
+
+## Tipps für den Einstieg
+
+- Stelle den Standort auf **„Immer“** und **„Genau“**, wenn Fahrten auch bei gesperrtem Display aufgezeichnet werden sollen.
+- Lade das iPhone im Fahrzeug, wenn möglich. iOS behandelt Hintergrund-Ortung dann zuverlässiger.
+- Beende die App nicht im App-Umschalter, während eine Fahrt läuft. Ein Beenden von Hand stoppt die Hintergrundarbeit unzuverlässig.
+- Lege unter **Orte** einen Ort mit der Kategorie „Zuhause“ an, wenn du die Fahrt-Automatik nutzen willst.
+
+Weiter: [Fahrten aufzeichnen](Fahrten-aufzeichnen) · [Energie und Akku](Energie-und-Akku) · [Datenschutz](Datenschutz)

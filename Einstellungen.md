@@ -1,0 +1,62 @@
+# Einstellungen
+
+Der Tab **Einstellungen** gliedert sich in acht Gruppen. Jeder Bereich lässt sich aufklappen; es ist immer nur einer gleichzeitig offen.
+
+## Aufzeichnung und Energie
+
+- **Tracking-Profile & Energie:** Hintergrundprofil, Bewegungserkennung, automatische Genauigkeit, Empfindlichkeit. Details: [Energie und Akku](Energie-und-Akku).
+- **Automatik zu Hause:** Die Fahrt startet beim Verlassen des „Zuhause“-Bereichs und endet nach einer einstellbaren Standzeit nach der Rückkehr. Du stellst Radius und Standzeit ein. Der Radius sollte zwischen 100 m und 500 m liegen: Darunter wird der Bereich durch GPS-Rauschen unruhig, darüber startet die Fahrt zu spät. Dafür brauchst du einen Ort mit der Kategorie „Zuhause“ und die Standortfreigabe „Immer“.
+- **Arbeitszeit:** optionale Erfassung mit Nachfrage bei Ankunft oder Verlassen, Standardradius und Aufenthaltsdauer.
+
+In der Automatik gibt es optionale **Beacons** (Fahrzeug und Zuhause), die Fahrtstart und -ende schneller erkennen. Sie brauchen Bluetooth und „Immer“-Standort. Details: [Orte und POIs](Orte-und-POIs#beacon-erkennung).
+
+## Anzeige und Karte
+
+- **Karte:** Norden oben, Verkehrsanzeige, Kartenstil (Straßen, Hybrid, Satellit), 3D-Ansicht, Haptik.
+- **Effekte:** Animationen, unter anderem eine Warn-Animation, die nur während einer aktiven Gefahrenwarnung erscheint.
+- **Display im Tracking:** Bildschirm während einer Fahrt wach halten.
+- **Live-Activity & Dynamic Island:** siehe [Energie und Akku](Energie-und-Akku).
+
+## Navigation und Ansagen
+
+- **Navigation:** Standard-Navigations-App wählen, Dauer der Anweisung oben, automatische Routenoptimierung nach Verkehr, Zielvorhersage, Abfahrtszeit-Tipps, Wetterwarnungen auf der Route, Tempolimit (Anzeige, Warnton, Toleranz). Details: [Navigation](Navigation).
+- **Routing & Offline-Karten:** Kartendaten laden und verwalten. Details: [Offline-Karten](Offline-Karten).
+- **Persönliches Routing:** Ankunftszeit aus eigenen Fahrten lernen, neu auswerten oder das Gelernte löschen.
+- **Sprachausgabe:** Stimme, kurze Anweisungen innerorts, Ansage abknickender Vorfahrt, Kurvenwarnungen (optional nur außerorts).
+- **Sprachgesteuerter Start:** Ziele per Sprache ansagen; die Erkennung auf dem Gerät lässt sich erzwingen.
+
+## Warnungen
+
+- **Warnungen & Töne:** Hauptschalter, Banner im Vordergrund, Banner vorlesen, System-Mitteilungen, Hinweiston, automatisches Schließen, Radius und Abkühlzeit, Blitzer (optional).
+- **Datenquellen und Kategorien:** Overpass, Mobilithek, Unfallatlas, Autobahn GmbH und HERE Traffic (optional, mit eigenem Schlüssel) sowie welche Arten von Meldungen angezeigt werden. Details: [Warnungen](Warnungen).
+
+## Orte und POIs
+
+- **Auto-POI:** Orte automatisch erkennen, Mindestdauer und Radius, Mindestabstand, keine Auto-POIs bei schneller Fahrt.
+- **Sichtbarkeit & Kategorien:** welche Orte und Kategorien auf der Karte erscheinen.
+- **Auto-POI Wartung:** automatisch angelegte Orte aufräumen.
+
+Details: [Orte und POIs](Orte-und-POIs).
+
+## Daten und Sicherung
+
+- **iCloud-Sync:** optionaler Abgleich; anzeigt, wann zuletzt synchronisiert wurde.
+- **Daten sichern / Import:** Export und Import von Orten (JSON), Fahrten (JSON, GPX), allen Daten (JSON) und Arbeitszeiten (CSV). Ein Snapshot-Export ist für die Mac-Auswertung „JourneyPulse Analyzer“ gedacht.
+
+## Fahrzeug und Schnittstellen
+
+- **CarPlay:** Aktivieren, Modus beim Verbinden wählen, Trip Start/Stop, POI speichern, Gefahr melden, Manöver-Vorschau, Verbrauchsanzeige. Details: [CarPlay](CarPlay).
+- **OBD-Adapter (Beta):** siehe [OBD](OBD).
+- **MCP-Schnittstelle (Beta):** startet einen lokalen Server, über den KI-Werkzeuge Fahrten, Orte und Status abfragen können. Solange sie aktiv ist, gibt sie Standort-, Fahrt- und Nutzungsdaten ohne Zugriffsschutz im lokalen Netzwerk frei. Nur aktivieren, wenn du das willst und dem Netzwerk vertraust.
+
+## App
+
+- **Sprache:** Deutsch oder Englisch, Wechsel sofort.
+- **Berechtigungen:** Status und Sprung in die iOS-Einstellungen.
+- **Über:** Version, Changelog, Link zur Datenschutzerklärung.
+- **Feedback senden:** E-Mail an die Entwicklung.
+- **Wartung & Diagnose:** Wartung und Debug, Self-Diagnose für technische Fehlersuche.
+- **Einstellungen zurücksetzen:** setzt alles auf Standardwerte zurück.
+- **App-Anleitung** und **Unterstützung:** Kurzanleitung in der App sowie Möglichkeiten, das Projekt zu unterstützen. In-App-Käufe sind in der aktuellen Version deaktiviert.
+
+Weiter: [Energie und Akku](Energie-und-Akku) · [Datenschutz](Datenschutz) · [FAQ](FAQ)

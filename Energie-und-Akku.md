@@ -1,0 +1,68 @@
+# Energie und Akku
+
+JourneyPulse passt die Genauigkeit der Ortung an das an, was du gerade tust. Im Stillstand spart die App Strom, beim Fahren oder Navigieren wird die Ortung automatisch genauer.
+
+## Ortungsmodi
+
+Die App wechselt selbstständig zwischen vier Modi, je nach Geschwindigkeit und Bewegung:
+
+| Modus | Charakter |
+|---|---|
+| **Standby** | Minimaler Verbrauch, etwa im Stillstand |
+| **Energiesparen** | Sparsamer Betrieb mit reduzierter Ortung |
+| **Standard** | Normale Ortung |
+| **Präzise** | Höchste Genauigkeit, etwa bei schneller Fahrt oder Navigation |
+
+Der aktuelle Modus wird in der Live Activity angezeigt. Bei Navigationsfahrten hat Genauigkeit Vorrang vor dem Akku, damit Anweisungen, Neuberechnung und CarPlay zuverlässig bleiben. Beim Laden legt die App noch mehr Wert auf Präzision.
+
+## Tracking-Profile
+
+Unter *Einstellungen → Aufzeichnung & Energie → Tracking-Profile & Energie* wählst du, wie die App im Hintergrund arbeitet:
+
+- **Hintergrund mit Tripaufzeichnung:** saubere Strecken auch bei gesperrtem Display, mit automatischer Genauigkeit.
+- **Hintergrund nur wichtige Orte:** spart mehr Akku und eignet sich eher für Orts- und Aufenthaltserkennung als für detaillierte Strecken.
+- **Nur Vordergrund:** Beim Schließen der App stoppt das Tracking vollständig. Keine Dynamic Island, keine Widgets, kein Verbrauch im Hintergrund.
+
+Weitere Regler im selben Bereich:
+
+- **Bewegungserkennung für Energiesparen:** nutzt die Bewegungssensoren, um die Ortung bei Stillstand zu drosseln.
+- **Automatische Genauigkeit:** fährt GPS bei Bewegung hoch und bei Stillstand herunter.
+- **Hohe Präzision auch zu Fuß / auf dem Rad:** sauberere Linie auf Wander- und Radtouren, dafür höherer Akkuverbrauch.
+- **Empfindlichkeit:** bestimmt, wie früh die App bei Bewegung aufwacht (Sehr früh bis Spät). Darunter zeigt die App die aktuelle Aufwach-Geschwindigkeit und die Wartezeit nach einem Stopp an.
+- **Display im Tracking aktiv halten** (*Anzeige & Karte → Display im Tracking*): verhindert den automatischen Standby, solange die App im Vordergrund ist und ein Trip läuft. Das kostet Akku.
+
+## Schutz bei niedrigem Akku und Hitze
+
+Die App beobachtet Akkustand und Gerätetemperatur. Die Prüfung läuft häufiger, je niedriger der Akkustand ist. Bei niedrigem Akkustand (Voreinstellung 15 %) oder starker Erwärmung erscheint die Meldung **„Energiesparmodus empfohlen“** mit drei Auswahlmöglichkeiten:
+
+- **Energiesparmodus aktivieren:** Die App drosselt Nebenläufer: Das Display-Dauerlicht während der Aufzeichnung wird ausgeschaltet, Warnungen werden außerhalb einer Navigation seltener abgefragt, und die Live Activity aktualisiert sich seltener.
+- **Später erinnern:** Die Meldung kommt nach 30 Minuten erneut, falls der Zustand weiter kritisch ist.
+- **Ignorieren:** Die Meldung bleibt still, bis sich der Zustand erholt hat und später erneut kritisch wird.
+
+**Aufzeichnung und Navigation laufen unverändert weiter:** Die GPS-Genauigkeit wird nicht reduziert. Der Energiesparmodus endet automatisch, wenn der Akku wieder ausreichend geladen (mindestens 10 Prozentpunkte über der Schwelle) und das iPhone nicht mehr heiß ist.
+
+## Live Activity und Dynamic Island
+
+Während einer Aufzeichnung oder Navigation zeigt JourneyPulse eine **Live Activity** auf dem Sperrbildschirm und in der **Dynamic Island**. Dort erscheinen je nach Situation:
+
+- Ortungsmodus, Geschwindigkeit, Distanz und Dauer der Fahrt
+- Ob das iPhone lädt
+- Bei Navigation: nächste Anweisung, Abbiegesymbol, Restdistanz, Restzeit und Ankunftszeit sowie Hinweise bei Neuberechnung oder Abweichung von der Route
+- Die nächste Gefahrenstelle mit Entfernung
+- Die GPS-Genauigkeit
+
+Einstellungen unter *Anzeige & Karte → Live-Activity & Dynamic Island*:
+
+- **Agentenmodus (keine Island/Widget):** schaltet Live Activities und Widgets ganz ab.
+- **Minimalmodus**, **Interaktionen sperren**, **Keyline ausblenden:** reduzieren die Darstellung.
+- **Live-Activity nach Agentenmodus automatisch starten:** startet sie wieder, sobald du den Agentenmodus beendest.
+- **Widget-Repair:** beendet alle Widgets und Live Activities und startet sie frisch. Hilft, wenn die Anzeige hängt.
+
+## Spartipps
+
+- „Hintergrund nur wichtige Orte“ wählen, wenn dir Orte wichtiger sind als genaue Strecken.
+- Die Abfrage von Warnquellen und Orten im Hintergrund verursacht ebenfalls Energie und Datenverkehr. Deaktiviere nicht benötigte Datenquellen unter *Warnungen*.
+- Der iOS-Energiesparmodus kann die Hintergrundortung einschränken.
+- Ohne die Berechtigung „Immer“ kann iOS die Aufzeichnung im Hintergrund beenden.
+
+Siehe auch: [Einstellungen](Einstellungen) · [Fahrten aufzeichnen](Fahrten-aufzeichnen) · [FAQ](FAQ)

@@ -1,1 +1,42 @@
-Welcome to the journeypulse-legal wiki!
+# JourneyPulse
+
+**JourneyPulse** ist eine iOS-App für Fahrten, Wege und Navigation. Sie zeichnet deine Strecken auf, führt dich per Sprachansage ans Ziel, warnt vor Gefahrenstellen und arbeitet mit CarPlay zusammen. Deine Bewegungsdaten bleiben auf deinem Gerät.
+
+Dieses Wiki erklärt die App aus Anwendersicht: Was kann sie, wo findest du es, und was solltest du beachten?
+
+## Highlights
+
+- **Fahrten aufzeichnen:** Trips starten von Hand, automatisch am „Zuhause“-Bereich oder per Siri und Kontrollzentrum. Im Verlauf siehst du Karte, Distanz und Dauer.
+- **Navigation:** Sprachansagen, Tempolimit-Anzeige, Spurempfehlung und Wegweiser. Die Routenberechnung kann auch offline mit eigenen Kartendaten laufen.
+- **Persönliche Ankunftszeit:** Die App lernt aus deinen eigenen Fahrten, wie schnell du einzelne Abschnitte tatsächlich fährst.
+- **Warnungen:** Baustellen, Sperrungen, Staus und weitere Gefahrenstellen aus mehreren offenen Datenquellen, dazu amtliche Wetterwarnungen auf der Route.
+- **CarPlay:** Kartenansicht, Anweisungen und Trip-Steuerung im Fahrzeug.
+- **OBD-Adapter (Beta):** Fahrzeugdaten und Fehlercodes per Bluetooth-Adapter auslesen.
+- **Orte und POIs:** Eigene Orte, automatisch erkannte Orte und Umgebungssuche.
+- **Fahrtenbuch:** Zweck je Fahrt (dienstlich, privat, Arbeitsweg) mit CSV- und PDF-Export. Es ist eine private Übersicht und kein Fahrtenbuch für das Finanzamt.
+- **Energiebewusst:** Die Ortung passt sich deiner Bewegung an und schont den Akku.
+- **Datenschutz zuerst:** Fahrten liegen lokal auf dem Gerät.
+
+## Seitenübersicht
+
+| Seite | Inhalt |
+|---|---|
+| [Erste Schritte](Erste-Schritte) | Voraussetzungen, Berechtigungen, Intro |
+| [Fahrten aufzeichnen](Fahrten-aufzeichnen) | Trips, Verlauf, Fahrtenbuch |
+| [Navigation](Navigation) | Routen, Ansagen, Tempolimit, persönliches Routing |
+| [Warnungen](Warnungen) | Gefahrenstellen, Datenquellen, Banner und Töne |
+| [CarPlay](CarPlay) | Nutzung im Fahrzeug |
+| [OBD](OBD) | Adapter, Live-Daten, Fehlercodes (Beta) |
+| [Orte und POIs](Orte-und-POIs) | Gespeicherte Orte, Auto-POIs, Radar |
+| [Offline-Karten](Offline-Karten) | Kartendaten für Offline-Routing |
+| [Energie und Akku](Energie-und-Akku) | Ortungsmodi, Live Activity, Dynamic Island |
+| [Einstellungen](Einstellungen) | Überblick aller Einstellungsbereiche |
+| [Datenschutz](Datenschutz) | Welche Daten wo liegen |
+| [FAQ](FAQ) | Häufige Fragen |
+| [Bekannte Einschränkungen](Bekannte-Einschränkungen) | Was noch nicht rund läuft |
+
+## Kurz zu den Tabs
+
+Die App hat fünf Tabs: **Live**, **Verlauf**, **Orte**, **Einstellungen** und **Mehr**. Die Hauptansicht während einer Fahrt ist **Live**.
+
+> ⚠️ **Hinweis zum Entwicklungsstand:** Einige neuere Funktionen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie sind in den jeweiligen Seiten als **Beta** markiert. Eine Übersicht steht unter [Bekannte Einschränkungen](Bekannte-Einschränkungen).
