@@ -35,10 +35,10 @@ Zusätzlich gibt es den **Abfahrtszeit-Berater**: Wenn eine Abfahrt bis zu 90 Mi
 - **Kreisverkehre:** Die Ansage nennt die Ausfahrt („an der 2. Ausfahrt den Kreisverkehr verlassen“).
 - **Ausfahrten und Autobahnkreuze** nennen Nummer, Straße und Ziel wie auf dem Schild, z. B. „Ausfahrt 102 · A 3 · Nürnberg · München“.
 - **Kurvenwarnung:** Vor scharfen Kurven außerorts gibt es eine Warnung („Achtung, scharfe Kurve rechts“). Innerorts, im Kreisverkehr und bei normalen Abbiegungen bleibt sie stumm.
-- Stimme, Sprachstil und Kurvenwarnungen stellst du unter **Einstellungen → Navigation & Ansagen → Sprachausgabe** ein.
+- Stimme, Sprachstil und Kurvenwarnungen stellst du unter **Einstellungen → Navigation & Ansagen → Sprachausgabe** ein. Wählst du eine englische Stimme, kommen auch die Ansagen auf Englisch – Abbiegehinweise ebenso wie Gefahren-, Tank- und Wetteransagen.
 - Die Audio-Verbindung über Bluetooth und CarPlay wird warmgehalten, damit auch die erste Ansage nach längerer Stille hörbar ist. Laufende Musik wird nur kurz während einer Ansage leiser.
 
-Weicht du dauerhaft von der Route ab, berechnet die App sie neu. Der Positionspfeil bleibt dabei auf der Route, statt bei jedem ungenauen GPS-Punkt daneben zu springen – erst bei echter Abweichung zeigt die Karte wieder deine rohe Position.
+Weichst du dauerhaft von der Route ab, berechnet die App sie neu und sagt das kurz an („Route wird neu berechnet“). Der Positionspfeil bleibt dabei auf der Route, statt bei jedem ungenauen GPS-Punkt daneben zu springen – erst bei echter Abweichung zeigt die Karte wieder deine rohe Position.
 
 ## Routing: Apple Maps oder offline
 
@@ -52,7 +52,7 @@ Unter **Einstellungen → Navigation & Ansagen → Routing & Offline-Karten** w�
 
 Offline und Hybrid brauchen die **Offline-Kartendaten** (mehrere Gigabyte). Sie werden auf der Seite [Offline-Karten](Offline-Karten) beschrieben. Solange keine Kartendaten installiert sind, läuft die Navigation weiter über Apple Maps.
 
-Mit **„Route automatisch nach Verkehr optimieren“** wechselt die App die Route nur dann, wenn Apple eine deutlich schnellere Alternative liefert.
+Mit **„Route automatisch nach Verkehr optimieren“** wechselt die App die Route nur dann, wenn Apple eine deutlich schnellere Alternative liefert. Den Wechsel zeigt ein Banner mit der gesparten Zeit, dazu kommt eine kurze Ansage.
 
 ## Tempolimit-Anzeige
 
@@ -70,13 +70,13 @@ Während der Navigation kannst du die Karte frei verschieben und zoomen. 15 Seku
 
 - **Stille Route / Zielvorhersage:** Bei einer Autofahrt ohne Navigation erkennt die App aus deinen bisherigen Fahrten, wohin es vermutlich geht, und lässt still eine Route ohne Ansagen mitlaufen – mit Ziel und Ankunftszeit auf der Karte. Ein Tipp startet die volle Navigation; bei Abweichung verschwindet sie wieder. Abschaltbar unter „Ziel automatisch vorhersagen“.
 - **Tankstopp-Vorschlag:** Reicht die Reichweite nicht bis zum Ziel (mit 50 km Reserve), schlägt die App die günstigste Tankstelle entlang der Route als Zwischenziel vor. Die Preise stammen von Tankerkönig.
-- **Wetterwarnungen:** Alle 10 Minuten prüft die App die amtlichen Warnungen des Deutschen Wetterdienstes entlang der Route – für die Zeit, zu der du dort ankommst – und sagt eine neue Warnung einmal an.
+- **Wetterwarnungen:** Alle 10 Minuten prüft die App die amtlichen Warnungen des Deutschen Wetterdienstes entlang der Route – für die Zeit, zu der du dort ankommst – und meldet eine neue Warnung einmal: als Banner oben, das sich nach einigen Sekunden von selbst ausblendet, und als Ansage.
 - **Tunnel:** Fällt das GPS aus, rechnet die Navigation mit dem Tempo aus [OBD](OBD) entlang der Route weiter (ohne OBD mit dem letzten GPS-Tempo, höchstens 2 km). Ein orangefarbener Pfeil zeigt die geschätzte Position.
 - **Gefahren auf der Route:** Erkennt die App Stau, Sperrung oder Baustelle auf deiner Route, zeigt sie einen Hinweis und prüft eine Umfahrung. Mehr dazu unter [Warnungen](Warnungen).
 
 ## Weitere Funktionen
 
-**Spurempfehlung und Wegweiser.** Vor Kreuzungen und Autobahnausfahrten zeigt das Banner die Fahrspuren und hebt die richtigen hervor – auf der Autobahn ab 1,5 km, sonst ab 500 m. Auch in CarPlay (im Kombiinstrument, wo das Fahrzeug es unterstützt). Braucht installierte [Offline-Karten](Offline-Karten) und funktioniert mit Apple- und Offline-Routen.
+**Spurempfehlung und Wegweiser.** Vor Kreuzungen und Autobahnausfahrten zeigt das Banner die Fahrspuren und hebt die richtigen hervor – auf der Autobahn ab 1,5 km, sonst ab 500 m. Auch in CarPlay: als Spurleiste unten auf der Karte und im Kombiinstrument, wo das Fahrzeug es unterstützt. Braucht installierte [Offline-Karten](Offline-Karten) und funktioniert mit Apple- und Offline-Routen.
 
 **Persönliches Routing (Ankunftszeit aus deinen Fahrten).** Die App legt deine aufgezeichneten Fahrten auf das Straßennetz und merkt sich, wie schnell du einzelne Abschnitte wirklich fährst – getrennt nach Richtung und Tageszeit. Daraus entsteht eine Ankunftszeit, die auf deinen Fahrten beruht statt auf Tempolimits; die Empfehlung heißt dann „Empfohlen — nach deinen Fahrten“.
 > - Einschalten: Einstellungen → Navigation & Ansagen → „Aus meinen Fahrten lernen“.

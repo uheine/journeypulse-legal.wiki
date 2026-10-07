@@ -33,6 +33,8 @@ Jede Kategorie lässt sich einzeln ein- und ausschalten (Einstellungen → Warnu
 
 Während einer Navigation bewertet die App Gefahren entlang deiner Route. Punkte neben oder hinter dir stören so weniger. Sind mehrere Gefahren nah beieinander, wird nur die wichtigste angesagt (nach Art, Quelle, Aktualität und Nähe). Reicht eine Meldung über eine längere Strecke, etwa ein Stau oder eine Baustelle, wird sie als Linie auf der Karte gezeichnet und nach der nächstgelegenen Stelle bewertet. Baustellen, die erst später beginnen oder schon abgelaufen sind, werden nicht angesagt.
 
+**Baustellen sind Hinweise, keine akute Gefahr:** Jede Baustelle wird einmal angesagt, unterbricht keine Abbiegeansage und erscheint als Banner frühestens nach 10 Minuten erneut. Während einer Navigation spricht nur die Navigationsstimme. Das Banner nennt die tatsächliche Entfernung zur Meldung, auf 50 m gerundet.
+
 Liegt Stau, eine Sperrung oder eine Baustelle auf deiner Route, zeigt die App einen Hinweis und prüft eine schnellere Umfahrung (siehe [Navigation](Navigation)).
 
 ## Woher die Daten kommen
@@ -88,7 +90,7 @@ Blitzerwarnungen haben einen **eigenen Hauptschalter**. Beim Einschalten erschei
 
 - **Scharfe Kurven** außerorts, geschwindigkeitsabhängig (siehe [Navigation](Navigation)).
 - **Tempolimit-Überschreitung** (Schild wird rot, kurzer Ton).
-- **Wetterwarnungen** des Deutschen Wetterdienstes entlang der Route, einmal angesagt.
+- **Wetterwarnungen** des Deutschen Wetterdienstes entlang der Route: einmal als Banner mit Ereignis, Entfernung, Warnstufe und Gültigkeit, das sich nach einigen Sekunden von selbst ausblendet, und einmal als Ansage.
 
 ## Keine Warnungen?
 

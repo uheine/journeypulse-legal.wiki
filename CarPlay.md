@@ -29,7 +29,7 @@ Die Einstellungen findest du in der App unter **Einstellungen › CarPlay**:
 - **Status-Leiste** mit Abstand zur nächsten Gefahr und – bei OBD-Verbindung – dem Ø-Verbrauch.
 - **Tempolimit** als Verkehrszeichen auch ohne Navigation. Bei Überschreitung (Limit plus einstellbare Toleranz, voreingestellt +5 km/h) wird das Schild rot. Es braucht die installierten [Offline-Karten](Offline-Karten).
 - **Abbiegebanner** mit den Manöver-Symbolen des iPhone-Banners; Kreuzungen und abknickende Vorfahrt werden wie echte Abbiegungen behandelt.
-- **Spurempfehlung** vor Kreuzungen und Ausfahrten (Autobahn ab 1,5 km, sonst ab 500 m). Die Anzeige im Kombiinstrument erscheint nur, wo das Fahrzeug sie unterstützt. Auch hier sind Offline-Kartendaten nötig.
+- **Spurempfehlung** vor Kreuzungen und Ausfahrten (Autobahn ab 1,5 km, sonst ab 500 m). Sie erscheint als Spurleiste unten auf der Karte; die Anzeige im Kombiinstrument gibt es nur, wo das Fahrzeug sie unterstützt. Auch hier sind Offline-Kartendaten nötig.
 - **Warnbanner** zu Gefahren auf der Strecke, siehe [Warnungen](Warnungen).
 
 ## Gefahr melden
