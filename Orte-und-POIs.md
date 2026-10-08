@@ -18,9 +18,9 @@ Zwei Kategorien haben besondere Bedeutung: **Zuhause** (für die Fahrtautomatik 
 
 ## Suche und Schnellziele
 
-- Oben im Tab **Orte** stehen vier **Schnellziele**: *Home*, *Arbeit*, *Tanken* und *Parken*. Home und Arbeit erscheinen als fertige Ziele, sobald passende Orte gespeichert sind; fehlt einer, tippt der Knopf die passende Suche vor.
+- Oben im Tab **Orte** stehen vier **Schnellziele**: *Home*, *Arbeit*, *Tanken* und *Parken*. Home und Arbeit erscheinen als fertige Ziele, sobald passende Orte gespeichert sind; fehlt einer, tippt der Knopf die passende Suche vor. Mit einem **langen Druck** auf *Home*, *Arbeit* oder *Parken* wählst du selbst, welcher gespeicherte Ort hinterlegt ist; *Automatisch wählen* stellt den Standard wieder her.
 - **Tanken** fragt, ob du die *günstigste* oder die *nächste* Tankstelle möchtest, und sucht offene Tankstellen im Umkreis von 10 km.
-- Die Suche zeigt *Eigene Orte*, *Vorschläge (POIs)* und *Vorschläge (Adressen)* (Apple Maps). Zuletzt gesuchte Ziele lassen sich über *Verlauf löschen* entfernen.
+- Die Suche zeigt *Eigene Orte*, *Vorschläge (POIs)* und *Vorschläge (Adressen)* (Apple Maps). Unter *Letzte Suchen* steht das zuletzt verwendete Ziel oben; ein erneut angetippter Eintrag rückt nach vorn. Der Verlauf lässt sich über *Verlauf löschen* entfernen.
 - Für Treffer stehen *Navigation starten*, *Route in Karten* und *Als Ort speichern* bereit.
 
 Das Symbol oben rechts führt zur Liste der nächsten Gefahrenpunkte, siehe [Warnungen](Warnungen).

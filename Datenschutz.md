@@ -46,7 +46,7 @@ Jede dieser Quellen lässt sich unter *Einstellungen → Warnungen* bzw. durch V
 - **Berechtigungen** kannst du jederzeit in iOS entziehen. Siehe [Erste Schritte](Erste-Schritte).
 - **Persönliches Routing:** „Gelerntes löschen“ entfernt die gelernten Zeiten; die aufgezeichneten Fahrten bleiben erhalten.
 - **Export:** Fahrten, Orte und alle Daten lassen sich als Datei sichern (siehe [Einstellungen](Einstellungen)).
-- **MCP-Schnittstelle (Beta):** Nur aktivieren, wenn du sie brauchst. Sie gibt Daten ohne Zugriffsschutz im lokalen Netzwerk frei.
+- **MCP-Schnittstelle (Beta):** Nur aktivieren, wenn du sie brauchst. Sie ist im lokalen Netzwerk erreichbar und beantwortet Anfragen nur mit dem Zugriffstoken, das im Schlüsselbund liegt. Gib das Token nicht weiter; unter *Einstellungen* kannst du es erneuern.
 
 ## Hinweis zu Blitzer-Warnungen
 

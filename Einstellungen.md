@@ -47,7 +47,7 @@ Details: [Orte und POIs](Orte-und-POIs).
 
 - **CarPlay:** Aktivieren, Modus beim Verbinden wählen, Trip Start/Stop, POI speichern, Gefahr melden, Manöver-Vorschau, Verbrauchsanzeige. Details: [CarPlay](CarPlay).
 - **OBD-Adapter (Beta):** siehe [OBD](OBD).
-- **MCP-Schnittstelle (Beta):** startet einen lokalen Server, über den KI-Werkzeuge Fahrten, Orte und Status abfragen können. Solange sie aktiv ist, gibt sie Standort-, Fahrt- und Nutzungsdaten ohne Zugriffsschutz im lokalen Netzwerk frei. Nur aktivieren, wenn du das willst und dem Netzwerk vertraust.
+- **MCP-Schnittstelle (Beta):** startet einen lokalen Server, über den KI-Werkzeuge Fahrten, Orte und Status abfragen können. Der Server ist im lokalen Netzwerk erreichbar, beantwortet Anfragen aber nur mit einem Zugriffstoken. Das Token siehst du in den Einstellungen verdeckt, kannst es kopieren und erneuern; nach dem Erneuern müssen verbundene Clients das neue Token eintragen. Nur aktivieren, wenn du das willst, und das Token nicht weitergeben.
 
 ## App
 

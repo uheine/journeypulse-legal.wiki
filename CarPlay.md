@@ -43,8 +43,6 @@ Weitere Schaltflächen der Karte: Tracking starten, Tracking stoppen, App öffne
 Die Routenführung nutzt die native CarPlay-Manöveranzeige und Sprachansagen der App (Details unter [Navigation](Navigation)). Die Position und Breite der nativen Anzeige bestimmt CarPlay selbst; die App kann sie nicht beeinflussen, sehr lange Straßennamen können daher gekürzt werden.
 
 > ⚠️ **Beta:** Der Stand der CarPlay-Optimierung ist noch nicht vollständig im Fahrzeug erprobt. Insbesondere gilt:
-> - Verbrauchs- und Tempolimit-Overlay können in CarPlay spürbar verspätet aktualisieren (auf dem iPhone nicht). Daran wird gearbeitet.
-> - Spurhinweise erscheinen in CarPlay derzeit teils gar nicht.
 > - Bei Autobahnauffahrten kommt mitunter eine Abbiege-Ansage statt „Auffahrt folgen“.
 
 ## Hinweise
