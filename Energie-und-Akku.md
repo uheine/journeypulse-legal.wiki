@@ -26,7 +26,7 @@ Unter *Einstellungen → Aufzeichnung & Energie → Tracking-Profile & Energie* 
 Weitere Regler im selben Bereich:
 
 - **Bewegungserkennung für Energiesparen:** nutzt die Bewegungssensoren, um die Ortung bei Stillstand zu drosseln.
-- **Automatische Genauigkeit:** fährt GPS bei Bewegung hoch und bei Stillstand herunter.
+- **Automatische Genauigkeit:** fährt GPS bei Bewegung hoch und bei Stillstand herunter. Steht das Fahrzeug während einer Aufzeichnung länger als eine Minute, verzichtet die App auf die stromhungrige Navigationsgenauigkeit, bis es wieder rollt. Während einer Navigation bleibt die volle Genauigkeit.
 - **Hohe Präzision auch zu Fuß / auf dem Rad:** sauberere Linie auf Wander- und Radtouren, dafür höherer Akkuverbrauch.
 - **Empfindlichkeit:** bestimmt, wie früh die App bei Bewegung aufwacht (Sehr früh bis Spät). Darunter zeigt die App die aktuelle Aufwach-Geschwindigkeit und die Wartezeit nach einem Stopp an.
 - **Display im Tracking aktiv halten** (*Anzeige & Karte → Display im Tracking*): verhindert den automatischen Standby, solange die App im Vordergrund ist und ein Trip läuft. Das kostet Akku.
@@ -39,7 +39,11 @@ Die App beobachtet Akkustand und Gerätetemperatur. Die Prüfung läuft häufige
 - **Später erinnern:** Die Meldung kommt nach 30 Minuten erneut, falls der Zustand weiter kritisch ist.
 - **Ignorieren:** Die Meldung bleibt still, bis sich der Zustand erholt hat und später erneut kritisch wird.
 
-**Aufzeichnung und Navigation laufen unverändert weiter:** Die GPS-Genauigkeit wird nicht reduziert. Der Energiesparmodus endet automatisch, wenn der Akku wieder ausreichend geladen (mindestens 10 Prozentpunkte über der Schwelle) und das iPhone nicht mehr heiß ist.
+Der **Stromsparmodus von iOS** wirkt ohne Rückfrage genauso und senkt zusätzlich die Aufzeichnungsgenauigkeit leicht; auch OBD-Werte werden dann seltener abgefragt. Eine laufende Navigation bleibt davon unberührt.
+
+Endet eine Fahrt, während die App im Hintergrund ist, beendet die App nach etwa 30 Sekunden auch die Ortung.
+
+**Im Energiesparmodus der App laufen Aufzeichnung und Navigation unverändert weiter:** Die GPS-Genauigkeit wird nicht reduziert. Der Energiesparmodus endet automatisch, wenn der Akku wieder ausreichend geladen (mindestens 10 Prozentpunkte über der Schwelle) und das iPhone nicht mehr heiß ist.
 
 ## Live Activity und Dynamic Island
 

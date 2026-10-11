@@ -9,7 +9,7 @@ Ein Ziel wählst du aus:
 - Suchtreffern (Apple Maps),
 - gespeicherten Orten, Home/Arbeit-Schnellzielen und zuletzt genutzten Zielen (siehe [Orte und POIs](Orte-und-POIs)),
 - Sprachbefehl über den Mikrofon-Knopf im Live-Tab („Wohin soll ich dich navigieren?“),
-- Siri und Kurzbefehle (z. B. „nach Hause“ oder „zur Arbeit“ navigieren).
+- Siri und Kurzbefehle (z. B. „nach Hause“ oder „zur Arbeit“ navigieren), auf Deutsch und Englisch. Siri antwortet erst, wenn die Route steht, und nennt Strecke und Dauer.
 
 Nach dem Start wechselt die App automatisch in den Live-Tab. Dort siehst du Route, nächste Anweisung, Reststrecke, Restzeit und Ankunftszeit. Während der Navigation hält die App die Ortung auf hoher Genauigkeit – auch im Hintergrund. Das kostet Akku, siehe [Energie und Akku](Energie-und-Akku).
 
@@ -24,7 +24,7 @@ Vor dem Start zeigt die **Routenübersicht** bis zu drei Vorschläge mit Strecke
 - **Starten** übernimmt die gewählte Route, **Abbrechen** schließt die Übersicht.
 - Die Übersicht bleibt stehen, bis du sie schließt.
 
-Zusätzlich gibt es den **Abfahrtszeit-Berater**: Wenn eine Abfahrt bis zu 90 Minuten früher oder später auf derselben Strecke bisher deutlich schneller war, zeigt ihn die Übersicht. Für regelmäßige Fahrten kommt auf Wunsch vorab eine Mitteilung (Einstellungen → Navigation & Ansagen → „Abfahrtszeit-Tipps“).
+Zusätzlich gibt es den **Abfahrtszeit-Berater**: Wenn eine Abfahrt bis zu 90 Minuten früher oder später auf derselben Strecke bisher deutlich schneller war, zeigt ihn die Übersicht. Für regelmäßige Fahrten kommt auf Wunsch vorab eine Mitteilung (Einstellungen → Navigation & Ansagen → „Abfahrtszeit-Tipps“). Sie kommt nur an den Wochentagen, an denen du die Strecke tatsächlich fährst, und entfällt, wenn du schon unterwegs bist oder die Strecke 30 Tage nicht gefahren bist. Ein Tipp auf die Mitteilung öffnet die Routenübersicht zum Ziel. Sind Mitteilungen für JourneyPulse ausgeschaltet, zeigt die Einstellung einen Hinweis.
 
 ## Sprachansagen und Abbiegehinweise
 
@@ -68,8 +68,8 @@ Während der Navigation kannst du die Karte frei verschieben und zoomen. 15 Seku
 
 ## Weitere Helfer während der Fahrt
 
-- **Stille Route / Zielvorhersage:** Bei einer Autofahrt ohne Navigation erkennt die App aus deinen bisherigen Fahrten, wohin es vermutlich geht, und lässt still eine Route ohne Ansagen mitlaufen – mit Ziel und Ankunftszeit auf der Karte. Ein Tipp startet die volle Navigation; bei Abweichung verschwindet sie wieder. Abschaltbar unter „Ziel automatisch vorhersagen“.
-- **Tankstopp-Vorschlag:** Reicht die Reichweite nicht bis zum Ziel (mit 50 km Reserve), schlägt die App die günstigste Tankstelle entlang der Route als Zwischenziel vor. Die Preise stammen von Tankerkönig.
+- **Stille Route / Zielvorhersage:** Bei einer Autofahrt ohne Navigation erkennt die App aus deinen bisherigen Fahrten, wohin es vermutlich geht, und lässt still eine Route ohne Ansagen mitlaufen – mit Ziel und Ankunftszeit auf der Karte. Ein Tipp startet die volle Navigation; bei Abweichung verschwindet sie wieder. Solange sie still mitläuft, gibt es keine Abbiegehinweise, und die App verbraucht nicht mehr als bei einer normalen Aufzeichnung. Abschaltbar unter „Ziel automatisch vorhersagen“.
+- **Tankstopp-Vorschlag:** Reicht der Tankinhalt nicht bis zum Ziel, schlägt die App die günstigste Tankstelle entlang der Route als Zwischenziel vor – auf langen Strecken erst, wenn der Tank nur noch rund 100 km reicht. Der Vorschlag erscheint als Karte über dem Navigationsbanner und in CarPlay als Hinweis mit „Hinzufügen“ und „Ignorieren“; er verschwindet, sobald du an der Tankstelle vorbei bist. Nach dem Stopp führt die Navigation von selbst weiter zum Ziel. Der angezeigte Preis ist auf die Ankunftszeit hochgerechnet („ca.“). Die Preise stammen von Tankerkönig.
 - **Wetterwarnungen:** Alle 10 Minuten prüft die App die amtlichen Warnungen des Deutschen Wetterdienstes entlang der Route – für die Zeit, zu der du dort ankommst – und meldet eine neue Warnung einmal: als Banner oben, das sich nach einigen Sekunden von selbst ausblendet, und als Ansage.
 - **Tunnel:** Fällt das GPS aus, rechnet die Navigation mit dem Tempo aus [OBD](OBD) entlang der Route weiter (ohne OBD mit dem letzten GPS-Tempo, höchstens 2 km). Ein orangefarbener Pfeil zeigt die geschätzte Position.
 - **Gefahren auf der Route:** Erkennt die App Stau, Sperrung oder Baustelle auf deiner Route, zeigt sie einen Hinweis und prüft eine Umfahrung. Mehr dazu unter [Warnungen](Warnungen).

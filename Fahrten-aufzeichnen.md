@@ -11,7 +11,7 @@ JourneyPulse zeichnet deine Strecken als **Fahrten** (in der App auch „Trips�
 - **Manuell:** Im Tab **Live** startest und stoppst du die Aufzeichnung mit den Steuerungselementen der Live-Ansicht. Während der Aufnahme siehst du Dauer und Strecke. Ein rotes **REC**-Symbol in der Statusleiste zeigt, dass aufgezeichnet wird.
 - **Speichern und neu beginnen:** Ein langer Druck auf **REC** öffnet einen Dialog, mit dem du die Fahrt beenden bzw. zurücksetzen kannst.
 - **Siri und Kurzbefehle:** „Starte eine Fahrt mit JourneyPulse“ und entsprechend zum Beenden.
-- **Kontrollzentrum:** Zwei Schalter zum Starten und Beenden einer Aufzeichnung.
+- **Kontrollzentrum:** Ein Umschalter „Fahrtaufzeichnung“, der anzeigt, ob gerade aufgezeichnet wird, und die Aufzeichnung startet oder beendet.
 - **CarPlay:** Start/Stopp ist auch von dort möglich, siehe [CarPlay](CarPlay).
 
 ### Aufzeichnung stoppt automatisch
