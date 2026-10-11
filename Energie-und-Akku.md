@@ -47,7 +47,7 @@ Endet eine Fahrt, während die App im Hintergrund ist, beendet die App nach etwa
 
 ## Live Activity und Dynamic Island
 
-Während einer Aufzeichnung oder Navigation zeigt JourneyPulse eine **Live Activity** auf dem Sperrbildschirm und in der **Dynamic Island**. Dort erscheinen je nach Situation:
+Nur während einer Aufzeichnung oder Navigation zeigt JourneyPulse eine **Live Activity** auf dem Sperrbildschirm und in der **Dynamic Island**; sie endet mit der Fahrt bzw. der Navigation. Dort erscheinen je nach Situation:
 
 - Ortungsmodus, Geschwindigkeit, Distanz und Dauer der Fahrt
 - Ob das iPhone lädt

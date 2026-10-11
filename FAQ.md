@@ -43,7 +43,7 @@ Nutze sie nur, wo es rechtlich zulässig ist. Du bist selbst dafür verantwortli
 Wähle „Hintergrund nur wichtige Orte“ oder „Nur Vordergrund“, schalte nicht benötigte Warnquellen ab und lade das iPhone im Fahrzeug. Siehe [Energie und Akku](Energie-und-Akku).
 
 **Die Live Activity oder Dynamic Island hängt.**
-Nutze *Einstellungen → Anzeige & Karte → Live-Activity & Dynamic Island → Widget-Repair*.
+Nutze *Einstellungen → Anzeige & Karte → Live-Activity & Dynamic Island → Widget-Repair*. Ohne laufende Fahrt oder Navigation wird keine Live Activity angezeigt, das ist kein Fehler.
 
 ## CarPlay und OBD
 
