@@ -57,6 +57,7 @@ Details: [Orte und POIs](Orte-und-POIs).
 - **Feedback senden:** E-Mail an die Entwicklung.
 - **Wartung & Diagnose:** Wartung und Debug, Self-Diagnose für technische Fehlersuche.
 - **Einstellungen zurücksetzen:** setzt alles auf Standardwerte zurück.
-- **App-Anleitung** und **Unterstützung:** Kurzanleitung in der App sowie Möglichkeiten, das Projekt zu unterstützen. In-App-Käufe sind in der aktuellen Version deaktiviert.
+- **App-Anleitung:** Kurzanleitung in der App.
+- **Unterstützung:** Hier kannst du das Projekt mit einer Spende über SumUp unterstützen; die Zahlungsseite öffnet sich im Browser. In-App-Käufe über Apple sind vorerst deaktiviert.
 
 Weiter: [Energie und Akku](Energie-und-Akku) · [Datenschutz](Datenschutz) · [FAQ](FAQ)
