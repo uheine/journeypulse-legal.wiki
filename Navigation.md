@@ -13,6 +13,14 @@ Ein Ziel wählst du aus:
 
 Nach dem Start wechselt die App automatisch in den Live-Tab. Dort siehst du Route, nächste Anweisung, Reststrecke, Restzeit und Ankunftszeit. Während der Navigation hält die App die Ortung auf hoher Genauigkeit – auch im Hintergrund. Das kostet Akku, siehe [Energie und Akku](Energie-und-Akku).
 
+**Anzeige während der Zielführung.** Damit Karte und Abbiegehinweis möglichst viel Platz bekommen, räumt der Live-Tab auf, solange eine Navigation läuft:
+
+- Die **Statuskarte** oben schrumpft auf eine Zeile mit Tempo, Strecke und Dauer. Steht eine Gefahr an, ersetzt ihr Hinweis (z. B. „Stau in 400 m“) Strecke und Dauer.
+- Das **Navigationsbanner** unten zeigt Pfeil und Entfernung links, daneben groß die nächste Anweisung und darunter die Folgeanweisung. Die Fußzeile nennt Reststrecke, Restzeit und Ankunft; eine Verzögerungszeile erscheint nur, wenn eine Verzögerung bekannt ist.
+- Die **Tab-Leiste** blendet sich aus. Der runde Knopf unten rechts auf der Karte holt sie für einige Sekunden zurück, damit du in einen anderen Tab wechseln kannst.
+
+In der Routenübersicht und ohne Navigation sieht der Live-Tab aus wie gewohnt.
+
 **Zwischenziel:** Die Route kann über einen Zwischenstopp führen. Nach der Ankunft dort geht es automatisch zum Endziel weiter.
 
 ## Routenübersicht
