@@ -34,6 +34,7 @@ Dieses Wiki erklärt die App aus Anwendersicht: Was kann sie, wo findest du es, 
 | [Datenschutz](Datenschutz) | Welche Daten wo liegen |
 | [FAQ](FAQ) | Häufige Fragen |
 | [Bekannte Einschränkungen](Bekannte-Einschränkungen) | Was noch nicht rund läuft |
+| [Die Geschichte von JourneyPulse](Die-Geschichte-von-JourneyPulse) | Wie die App entstanden ist |
 
 ## Kurz zu den Tabs
 

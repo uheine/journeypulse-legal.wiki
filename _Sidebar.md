@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Erste Schritte](Erste-Schritte)
+- [Die Geschichte](Die-Geschichte-von-JourneyPulse)
 
 **Benutzen**
 
