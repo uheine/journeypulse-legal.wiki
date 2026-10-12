@@ -20,6 +20,14 @@ So kam die Anbindung eines handelsüblichen Bluetooth-OBD-Adapters dazu, um Fehl
 
 Ideen habe ich noch viele. Im Moment konzentriere ich mich aber darauf, die vorhandenen Funktionen zu perfektionieren. Testen kann ich die App nur auf meinem eigenen iPhone 16 Pro Max, deshalb bin ich auf dein Feedback angewiesen. Fehler behebe ich so schnell wie möglich, und auf Wünsche gehe ich gerne ein. Was noch nicht rund läuft, steht unter [Bekannte Einschränkungen](Bekannte-Einschränkungen).
 
+## Mein Versprechen beim Datenschutz
+
+Von Anfang an habe ich mir selbst eine Bedingung gestellt: **Keine Datensammlung außerhalb des eigenen iPhones.** Eine App, die aufzeichnet, wo du dich aufhältst, weiß sehr viel über dich. Dieses Wissen gehört dir und sonst niemandem.
+
+Deshalb gibt es kein Nutzerkonto, und ich betreibe keinen Server, auf dem deine Daten landen. Fahrten, Orte, Tankungen und OBD-Daten liegen in einer Datenbank auf deinem iPhone. Auch was die App aus deinen Fahrten lernt, bleibt dort. Dein Gerät verlassen Daten nur, wenn du es selbst anstößt, etwa durch einen Export oder den iCloud-Sync.
+
+Ganz ohne Internet geht es nicht: Für Karten, Routen, Gefahrenstellen und Wetterwarnungen fragt die App externe Dienste ab und übermittelt dabei den nötigen Kartenausschnitt. Welche Dienste das sind und wie du sie abschaltest, steht unter [Datenschutz](Datenschutz).
+
 ## Ein Wort zum Preis
 
 Ich habe einen guten Job, der mich eigentlich auslastet. Trotzdem stecke ich viel Zeit in diese App und auch in andere. Ursprünglich sollte JourneyPulse komplett kostenlos sein. Bei der Zeit, die inzwischen darin steckt, finde ich einen symbolischen Obolus aber fair. Die App ist sehr günstig im App Store erhältlich. Wenn sie dir gefällt, kannst du mir über die integrierte Funktion eine Spende zukommen lassen.
@@ -29,3 +37,8 @@ Mein Kater freut sich.
 ## Hilf mit
 
 Schreib mir, was dir gefällt, was fehlt und was hakt. Ich möchte JourneyPulse mit deiner Hilfe zum ultimativen Begleiter weiterentwickeln.
+
+So erreichst du mich:
+
+- **In der App:** *Einstellungen → App → Feedback senden*
+- **Per E-Mail:** apps(at)uheine.com
