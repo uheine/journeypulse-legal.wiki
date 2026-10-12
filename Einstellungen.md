@@ -53,11 +53,14 @@ Details: [Orte und POIs](Orte-und-POIs).
 
 - **Sprache:** Deutsch oder Englisch, Wechsel sofort.
 - **Berechtigungen:** Status und Sprung in die iOS-Einstellungen.
-- **Über:** Version, Changelog, Link zur Datenschutzerklärung.
-- **Feedback senden:** E-Mail an die Entwicklung.
+- **Anleitung & Info:**
+  - **App-Anleitung:** Kurzanleitung in der App. Am Ende steht [Die Geschichte von JourneyPulse](Die-Geschichte-von-JourneyPulse).
+  - **Wiki im Browser:** öffnet dieses Wiki.
+  - **Über JourneyPulse:** Version, Changelog, Link zur Datenschutzerklärung.
+  - **App unterstützen:** Spende über SumUp; die Zahlungsseite öffnet sich im Browser. In-App-Käufe über Apple sind vorerst deaktiviert.
+  - **Intro erneut anzeigen:** zeigt das Intro beim nächsten Start noch einmal.
+- **Feedback senden:** E-Mail an die Entwicklung (apps(at)uheine.com).
 - **Wartung & Diagnose:** Wartung und Debug, Self-Diagnose für technische Fehlersuche.
 - **Einstellungen zurücksetzen:** setzt alles auf Standardwerte zurück.
-- **App-Anleitung:** Kurzanleitung in der App.
-- **Unterstützung:** Hier kannst du das Projekt mit einer Spende über SumUp unterstützen; die Zahlungsseite öffnet sich im Browser. In-App-Käufe über Apple sind vorerst deaktiviert.
 
 Weiter: [Energie und Akku](Energie-und-Akku) · [Datenschutz](Datenschutz) · [FAQ](FAQ)

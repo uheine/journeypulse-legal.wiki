@@ -51,6 +51,8 @@ Unter **Gefahren-Daten → Quellen** schaltest du die Datenquellen einzeln:
 
 Die Daten werden lokal zwischengespeichert. Unter „Deduplizierung & Cache“ stellst du ein, wie lange (z. B. Mobilithek 6–72 Stunden, Unfallatlas 7–60 Tage) und ab welchem Abstand doppelte Meldungen zusammengefasst werden (50 bis 300 m). Verkehrsmeldungen der Autobahn GmbH gelten nur kurz (Minuten), Baustellen mehrere Stunden.
 
+Die Quellen werden gleichzeitig abgefragt. Antwortet OpenStreetMap langsam, erscheinen die übrigen Meldungen nach spätestens 6 Sekunden; der Rest wird nachgereicht.
+
 ## Banner und Sprachansage
 
 - Ein **Banner** oben zeigt Art und Entfernung der Gefahr.

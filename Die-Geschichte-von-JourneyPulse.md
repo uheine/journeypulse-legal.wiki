@@ -30,7 +30,7 @@ Ganz ohne Internet geht es nicht: Für Karten, Routen, Gefahrenstellen und Wette
 
 ## Ein Wort zum Preis
 
-Ich habe einen guten Job, der mich eigentlich auslastet. Trotzdem stecke ich viel Zeit in diese App und auch in andere. Ursprünglich sollte JourneyPulse komplett kostenlos sein. Bei der Zeit, die inzwischen darin steckt, finde ich einen symbolischen Obolus aber fair. Die App ist sehr günstig im App Store erhältlich. Wenn sie dir gefällt, kannst du mir über die integrierte Funktion eine Spende zukommen lassen.
+Ich habe einen guten Job, der mich eigentlich auslastet. Trotzdem stecke ich viel Zeit in diese App und auch in andere. Ursprünglich sollte JourneyPulse komplett kostenlos sein. Bei der Zeit, die inzwischen darin steckt, finde ich einen symbolischen Obolus aber fair. Die App ist sehr günstig im App Store erhältlich. Wenn sie dir gefällt, kannst du mir unter *Einstellungen → Anleitung & Info → App unterstützen* eine Spende zukommen lassen.
 
 Mein Kater freut sich.
 
