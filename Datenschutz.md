@@ -4,7 +4,7 @@ Kurzfassung für Anwender: **Deine Fahrten, Orte und Bewegungsdaten liegen lokal
 
 
 
-Die verbindliche Erklärung steht in der [Datenschutzerklärung](https://uheine.github.io/journeypulse-legal/datenschutz.html). Du erreichst sie auch in der App unter *Einstellungen → App → Über → Datenschutz*. Diese Seite fasst nur zusammen.
+Die verbindliche Erklärung steht in der [Datenschutzerklärung](https://uheine.github.io/journeypulse-legal/datenschutz.html). Du erreichst sie auch in der App unter *Einstellungen → Anleitung & Info → Über JourneyPulse → Datenschutz*. Diese Seite fasst nur zusammen.
 
 ## Was liegt wo?
 

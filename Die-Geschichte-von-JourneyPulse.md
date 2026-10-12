@@ -40,5 +40,5 @@ Schreib mir, was dir gefällt, was fehlt und was hakt. Ich möchte JourneyPulse 
 
 So erreichst du mich:
 
-- **In der App:** *Einstellungen → App → Feedback senden*
+- **In der App:** *Einstellungen → Feedback senden*
 - **Per E-Mail:** apps(at)uheine.com
