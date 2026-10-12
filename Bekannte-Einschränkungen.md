@@ -42,7 +42,7 @@ Siehe [Offline-Karten](Offline-Karten).
 - Hintergrundaufzeichnung braucht „Immer“-Standort. Ein Beenden der App im App-Umschalter kann sie einschränken. Im Stromsparmodus von iOS zeichnet die App mit etwas geringerer Genauigkeit auf und fragt Warnungen und OBD-Werte seltener ab.
 - Die **MCP-Schnittstelle** ist Beta. Sie ist im lokalen Netzwerk erreichbar, beantwortet Anfragen aber nur mit dem Zugriffstoken. Gib das Token nicht weiter.
 - Spritpreise erfordern einen eigenen Tankerkönig-Schlüssel; die Umkreissuche ist serverseitig auf 25 km begrenzt.
-- In-App-Käufe (Tip Jar) sind in dieser Version deaktiviert.
+- In-App-Käufe (Tip Jar) über Apple sind vorerst deaktiviert. Spenden sind über SumUp möglich, siehe [Einstellungen](Einstellungen).
 
 ## Fehler melden
 
