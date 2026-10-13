@@ -1,12 +1,19 @@
 # Bekannte Einschränkungen
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.91 (Build 2).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.91 (Build 7).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
 ## Noch nicht im Fahrzeug erprobt
 
-Die vier folgenden Funktionen wurden in Build 2 überarbeitet. Die Änderungen sind durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren.
+Neu in Build 7 und noch nicht im Fahrzeug gefahren:
+
+- **Ansagen auf das Nötigste beschränken:** Der Schalter ist neu. Auf der Autobahn kommt die Ausfahrt damit nur noch einmal kurz vorher; ob das für den Spurwechsel reicht, ist nicht erprobt.
+- **Tunnel:** Die Schätzung setzt im Stand nicht mehr ein und wartet bei langsamer Fahrt länger. Vorher sprang sie in der Stadt gelegentlich ohne Tunnel an; ob das behoben ist, muss eine Fahrt zeigen.
+- **Abknickende Vorfahrt:** Der Hinweis flackerte in CarPlay im Sekundentakt. Er bleibt jetzt bei kurzen Aussetzern der Erkennung stehen; im Fahrzeug ist das noch nicht geprüft.
+- **Tab-Leiste, Statuskarte und Live Activity:** Die Tab-Leiste bleibt außerhalb des Live-Tabs sichtbar, die Statuskarte kürzt die Strecke nicht mehr, und die Live Activity zeigt wieder die Fahrtdauer. Auf dem Gerät noch nicht bestätigt.
+
+Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 
 - **Tankstopp-Planer und Zwischenziel:** Vorschlag auf der Route, jetzt auch in CarPlay (Hinweis mit „Hinzufügen“ und „Ignorieren“). Noch nicht auf dem Gerät geprüft.
 - **Zielvorhersage mit stiller Route:** nicht auf dem Gerät getestet.
