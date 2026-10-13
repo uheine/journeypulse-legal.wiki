@@ -15,7 +15,6 @@ Neu in Build 7 und noch nicht im Fahrzeug gefahren:
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 
-- **Tankstopp-Planer und Zwischenziel:** Vorschlag auf der Route, jetzt auch in CarPlay (Hinweis mit „Hinzufügen“ und „Ignorieren“). Noch nicht auf dem Gerät geprüft.
 - **Zielvorhersage mit stiller Route:** nicht auf dem Gerät getestet.
 - **Abfahrtszeit-Berater** und Mitteilungen für regelmäßige Fahrten: nicht auf dem Gerät getestet. Die Mitteilung beruht auf deinen bisherigen Fahrten, nicht auf der aktuellen Verkehrslage.
 - **Siri und Kontrollzentrum:** Kurzbefehle auf Deutsch und Englisch; der Test auf dem Gerät steht aus. Der Umschalter im Kontrollzentrum ersetzt die beiden bisherigen Schalter und muss neu hinzugefügt werden.
