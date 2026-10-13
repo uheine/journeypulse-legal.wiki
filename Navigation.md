@@ -17,7 +17,7 @@ Nach dem Start wechselt die App automatisch in den Live-Tab. Dort siehst du Rout
 
 - Die **Statuskarte** oben schrumpft auf eine Zeile mit Tempo, Strecke und Dauer. Steht eine Gefahr an, ersetzt ihr Hinweis (z. B. „Stau in 400 m“) Strecke und Dauer.
 - Das **Navigationsbanner** unten zeigt Pfeil und Entfernung links, daneben groß die nächste Anweisung und darunter die Folgeanweisung. Die Fußzeile nennt Reststrecke, Restzeit und Ankunft; eine Verzögerungszeile erscheint nur, wenn eine Verzögerung bekannt ist.
-- Die **Tab-Leiste** blendet sich aus. Der runde Knopf unten rechts auf der Karte holt sie für einige Sekunden zurück, damit du in einen anderen Tab wechseln kannst.
+- Die **Tab-Leiste** blendet sich im Live-Tab aus. Der runde Knopf unten rechts auf der Karte holt sie für einige Sekunden zurück, damit du in einen anderen Tab wechseln kannst. In den anderen Tabs bleibt sie sichtbar, sodass du jederzeit zur Live-Ansicht zurückkommst.
 
 In der Routenübersicht und ohne Navigation sieht der Live-Tab aus wie gewohnt.
 
@@ -43,6 +43,7 @@ Zusätzlich gibt es den **Abfahrtszeit-Berater**: Wenn eine Abfahrt bis zu 90 Mi
 - **Kreisverkehre:** Die Ansage nennt die Ausfahrt („an der 2. Ausfahrt den Kreisverkehr verlassen“).
 - **Ausfahrten und Autobahnkreuze** nennen Nummer, Straße und Ziel wie auf dem Schild, z. B. „Ausfahrt 102 · A 3 · Nürnberg · München“.
 - **Kurvenwarnung:** Vor scharfen Kurven außerorts gibt es eine Warnung („Achtung, scharfe Kurve rechts“). Innerorts, im Kreisverkehr und bei normalen Abbiegungen bleibt sie stumm.
+- **Ansagen auf das Nötigste beschränken:** Mit diesem Schalter spricht die App nur noch die Abbiegeanweisung direkt vor dem Manöver und abknickende Vorfahrten. Vorankündigungen, Kurvenwarnungen, Gefahren entlang der Route und der Hinweis auf eine Neuberechnung bleiben stumm; Banner und Anzeige ändern sich nicht. Der Schalter ist standardmäßig aus.
 - Stimme, Sprachstil und Kurvenwarnungen stellst du unter **Einstellungen → Navigation & Ansagen → Sprachausgabe** ein. Wählst du eine englische Stimme, kommen auch die Ansagen auf Englisch – Abbiegehinweise ebenso wie Gefahren-, Tank- und Wetteransagen.
 - Die Audio-Verbindung über Bluetooth und CarPlay wird warmgehalten, damit auch die erste Ansage nach längerer Stille hörbar ist. Laufende Musik wird nur kurz während einer Ansage leiser.
 
@@ -79,7 +80,7 @@ Während der Navigation kannst du die Karte frei verschieben und zoomen. 15 Seku
 - **Stille Route / Zielvorhersage:** Bei einer Autofahrt ohne Navigation erkennt die App aus deinen bisherigen Fahrten, wohin es vermutlich geht, und lässt still eine Route ohne Ansagen mitlaufen – mit Ziel und Ankunftszeit auf der Karte. Ein Tipp startet die volle Navigation; bei Abweichung verschwindet sie wieder. Solange sie still mitläuft, gibt es keine Abbiegehinweise, und die App verbraucht nicht mehr als bei einer normalen Aufzeichnung. Abschaltbar unter „Ziel automatisch vorhersagen“.
 - **Tankstopp-Vorschlag:** Reicht der Tankinhalt nicht bis zum Ziel, schlägt die App die günstigste Tankstelle entlang der Route als Zwischenziel vor – auf langen Strecken erst, wenn der Tank nur noch rund 100 km reicht. Der Vorschlag erscheint als Karte über dem Navigationsbanner und in CarPlay als Hinweis mit „Hinzufügen“ und „Ignorieren“; er verschwindet, sobald du an der Tankstelle vorbei bist. Nach dem Stopp führt die Navigation von selbst weiter zum Ziel. Der angezeigte Preis ist auf die Ankunftszeit hochgerechnet („ca.“). Die Preise stammen von Tankerkönig.
 - **Wetterwarnungen:** Alle 10 Minuten prüft die App die amtlichen Warnungen des Deutschen Wetterdienstes entlang der Route – für die Zeit, zu der du dort ankommst – und meldet eine neue Warnung einmal: als Banner oben, das sich nach einigen Sekunden von selbst ausblendet, und als Ansage.
-- **Tunnel:** Fällt das GPS aus, rechnet die Navigation mit dem Tempo aus [OBD](OBD) entlang der Route weiter (ohne OBD mit dem letzten GPS-Tempo, höchstens 2 km). Ein orangefarbener Pfeil zeigt die geschätzte Position.
+- **Tunnel:** Fällt das GPS aus, rechnet die Navigation mit dem Tempo aus [OBD](OBD) entlang der Route weiter (ohne OBD mit dem letzten GPS-Tempo, höchstens 2 km). Ein orangefarbener Pfeil zeigt die geschätzte Position. Im Stand setzt die Schätzung nicht ein, und bei langsamer Fahrt (unter etwa 20 km/h) wartet sie 8 statt 3 Sekunden auf den nächsten Standort.
 - **Gefahren auf der Route:** Erkennt die App Stau, Sperrung oder Baustelle auf deiner Route, zeigt sie einen Hinweis und prüft eine Umfahrung. Mehr dazu unter [Warnungen](Warnungen).
 
 ## Weitere Funktionen

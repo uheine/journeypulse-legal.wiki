@@ -23,7 +23,7 @@ Mit installierten [Offline-Karten](Offline-Karten) kann die App Routen auf dem G
 Beides braucht die installierten Offline-Kartendaten. Ohne sie bleibt die Anzeige aus, ohne Fehlermeldung.
 
 **Warum gibt es keine Ansagen?**
-Prüfe die Sprachausgabe in den Einstellungen und teste die Stimme. Bei CarPlay oder Bluetooth kontrolliere die aktive Audioausgabe.
+Prüfe die Sprachausgabe in den Einstellungen und teste die Stimme. Bei CarPlay oder Bluetooth kontrolliere die aktive Audioausgabe. Fehlen nur Vorankündigungen, Kurven- oder Gefahrenansagen, ist vermutlich „Ansagen auf das Nötigste beschränken“ eingeschaltet (siehe [Navigation](Navigation)).
 
 **Warum sagt die App keine Himmelsrichtung an?**
 Der erste Schritt nennt stattdessen den Ort am nächsten Wegweiser, zum Beispiel „Richtung Bremen“.
