@@ -1,17 +1,17 @@
 # Bekannte Einschränkungen
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.91 (Build 7).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.92 (Build 1).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
 ## Noch nicht im Fahrzeug erprobt
 
-Neu in Build 7 und noch nicht im Fahrzeug gefahren:
+Neu in 4.91 (Build 7) und 4.92 (Build 1), noch nicht vollständig im Fahrzeug erprobt:
 
 - **Ansagen auf das Nötigste beschränken:** Der Schalter ist neu. Auf der Autobahn kommt die Ausfahrt damit nur noch einmal kurz vorher; ob das für den Spurwechsel reicht, ist nicht erprobt.
-- **Tunnel:** Die Schätzung setzt im Stand nicht mehr ein und wartet bei langsamer Fahrt länger. Vorher sprang sie in der Stadt gelegentlich ohne Tunnel an; ob das behoben ist, muss eine Fahrt zeigen.
+- **Tunnel:** Die Schätzung setzt im Stand nicht mehr ein und wartet bei langsamer Fahrt länger. Auf einer Fahrt mit Build 7 sprang sie beim Abbremsen im Gewerbegebiet noch einmal kurz an, weil das OBD-Tempo dem GPS hinterherhinkt; seit 4.92 (Build 1) entscheidet das langsamere der beiden. Ob das reicht, muss eine Fahrt zeigen.
 - **Abknickende Vorfahrt:** Der Hinweis flackerte in CarPlay im Sekundentakt. Er bleibt jetzt bei kurzen Aussetzern der Erkennung stehen; im Fahrzeug ist das noch nicht geprüft.
-- **Tab-Leiste, Statuskarte und Live Activity:** Die Tab-Leiste bleibt außerhalb des Live-Tabs sichtbar, die Statuskarte kürzt die Strecke nicht mehr, und die Live Activity zeigt wieder die Fahrtdauer. Auf dem Gerät noch nicht bestätigt.
+- **Tab-Leiste, Statuskarte und Live Activity:** Die Tab-Leiste bleibt außerhalb des Live-Tabs sichtbar, die Statuskarte kürzt die Strecke nicht mehr, und die Live Activity zeigt wieder die Fahrtdauer. Nach einer Nacht im Aufenthalt stand dort beim Losfahren noch die Zeit seit Mitternacht; das ist in 4.92 (Build 1) behoben, auf dem Gerät aber noch nicht bestätigt.
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 
