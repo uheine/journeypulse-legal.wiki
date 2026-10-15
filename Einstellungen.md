@@ -6,7 +6,7 @@ Der Tab **Einstellungen** gliedert sich in acht Gruppen. Jeder Bereich lässt si
 
 - **Tracking-Profile & Energie:** Hintergrundprofil, Bewegungserkennung, automatische Genauigkeit, Empfindlichkeit. Details: [Energie und Akku](Energie-und-Akku).
 - **Automatik zu Hause:** Die Fahrt startet beim Verlassen des „Zuhause“-Bereichs und endet nach einer einstellbaren Standzeit nach der Rückkehr. Du stellst Radius und Standzeit ein. Der Radius sollte zwischen 100 m und 500 m liegen: Darunter wird der Bereich durch GPS-Rauschen unruhig, darüber startet die Fahrt zu spät. Dafür brauchst du einen Ort mit der Kategorie „Zuhause“ und die Standortfreigabe „Immer“.
-- **Arbeitszeit:** optionale Erfassung mit Nachfrage bei Ankunft oder Verlassen, Standardradius und Aufenthaltsdauer.
+- **Arbeitszeit:** optionale Erfassung mit Nachfrage bei Ankunft oder Verlassen, Standardradius und Aufenthaltsdauer. Kommt die Nachfrage als Mitteilung, kannst du sie lange drücken und direkt starten bzw. beenden, die Ankunfts- bzw. Abfahrtszeit übernehmen oder ignorieren.
 
 In der Automatik gibt es optionale **Beacons** (Fahrzeug und Zuhause), die Fahrtstart und -ende schneller erkennen. Sie brauchen Bluetooth und „Immer“-Standort. Details: [Orte und POIs](Orte-und-POIs#beacon-erkennung).
 
