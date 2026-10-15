@@ -4,6 +4,12 @@
 
 Dieses Wiki erklärt die App aus Anwendersicht: Was kann sie, wo findest du es, und was solltest du beachten?
 
+## Promo-Video
+
+[![JourneyPulse in 30 Sekunden – Video abspielen](https://raw.githubusercontent.com/wiki/uheine/journeypulse-legal/videos/JourneyPulse-Promo.jpg)](https://raw.githubusercontent.com/wiki/uheine/journeypulse-legal/videos/JourneyPulse-Promo.mp4)
+
+JourneyPulse in 30 Sekunden – zum Abspielen aufs Bild tippen.
+
 ## Highlights
 
 - **Fahrten aufzeichnen:** Trips starten von Hand, automatisch am „Zuhause“-Bereich oder per Siri und Kontrollzentrum. Im Verlauf siehst du Karte, Distanz und Dauer.
