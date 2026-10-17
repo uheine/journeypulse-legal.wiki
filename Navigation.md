@@ -42,6 +42,7 @@ JourneyPulse erinnert dich auf Wunsch rechtzeitig an die Abfahrt zu Terminen aus
 - **Fahrzeit:** vom zuletzt bekannten Standort mit der Verkehrsprognose von Apple Karten für die voraussichtliche Abfahrtszeit. Antwortet Apple Karten nicht, schätzt die App aus der Luftlinie. Auf die Fahrzeit kommt ein wählbarer **Zeitpuffer** (kein Puffer, 5, 10, 15 oder 30 Minuten; voreingestellt 10) für Parkplatzsuche oder Fußweg.
 - **Erinnerung:** kommt mit wählbarem **Vorlauf** (5 bis 60 Minuten; voreingestellt 15) vor der berechneten Abfahrt und nennt Termin, Fahrzeit und Abfahrtszeit. Ist der Vorlauf beim Planen schon vorbei, die Abfahrt aber noch nicht, kommt sie sofort. Jede Erinnerung kommt pro Termin nur einmal.
 - **Route:** Ein Tipp auf die Mitteilung öffnet die Routenübersicht zum Terminort.
+- **Fokus:** Die Erinnerung kommt als zeitkritische Mitteilung („Time Sensitive“) und erreicht dich deshalb auch bei aktivem Fokus wie „Fahren“ oder „Nicht stören“ – sofern Mitteilungen für JourneyPulse erlaubt sind und zeitkritische Mitteilungen in den iOS-Einstellungen nicht abgeschaltet wurden.
 - **Aktualisierung:** Die App plant neu beim Start, beim Zurückkehren in die App, wenn sich der Kalender ändert, nach jeder Fahrt und gelegentlich im Hintergrund. So passen Startort und Verkehr möglichst zum Zeitpunkt der Abfahrt.
 - Die Einstellung listet die **geplanten Abfahrten** auf. Fehlt der Kalenderzugriff oder sind Mitteilungen ausgeschaltet, zeigt sie einen Hinweis mit Weg in die Systemeinstellungen.
 
