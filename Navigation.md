@@ -34,6 +34,19 @@ Vor dem Start zeigt die **Routenübersicht** bis zu drei Vorschläge mit Strecke
 
 Zusätzlich gibt es den **Abfahrtszeit-Berater**: Wenn eine Abfahrt bis zu 90 Minuten früher oder später auf derselben Strecke bisher deutlich schneller war, zeigt ihn die Übersicht. Für regelmäßige Fahrten kommt auf Wunsch vorab eine Mitteilung (Einstellungen → Navigation & Ansagen → „Abfahrtszeit-Tipps“). Sie kommt nur an den Wochentagen, an denen du die Strecke tatsächlich fährst, und entfällt, wenn du schon unterwegs bist oder die Strecke 30 Tage nicht gefahren bist. Ein Tipp auf die Mitteilung öffnet die Routenübersicht zum Ziel. Sind Mitteilungen für JourneyPulse ausgeschaltet, zeigt die Einstellung einen Hinweis.
 
+## Termin-Erinnerungen aus dem Kalender
+
+JourneyPulse erinnert dich auf Wunsch rechtzeitig an die Abfahrt zu Terminen aus deinem Kalender und gibt die Route gleich vor (Einstellungen → Navigation & Ansagen → „Termin-Erinnerungen aus dem Kalender“).
+
+- **Welche Termine:** alle Termine mit Ortsangabe in den nächsten 48 Stunden, aus allen Kalendern auf dem Gerät. Übersprungen werden ganztägige und abgesagte Termine, Einladungen, die du abgelehnt hast, sowie reine Online-Termine (Teams, Zoom, Webex, Links, Einwahlnummern). Liegt der Terminort weniger als etwa 800 m von dir entfernt, gibt es keine Erinnerung.
+- **Fahrzeit:** vom zuletzt bekannten Standort mit der Verkehrsprognose von Apple Karten für die voraussichtliche Abfahrtszeit. Antwortet Apple Karten nicht, schätzt die App aus der Luftlinie. Auf die Fahrzeit kommt ein wählbarer **Zeitpuffer** (kein Puffer, 5, 10, 15 oder 30 Minuten; voreingestellt 10) für Parkplatzsuche oder Fußweg.
+- **Erinnerung:** kommt mit wählbarem **Vorlauf** (5 bis 60 Minuten; voreingestellt 15) vor der berechneten Abfahrt und nennt Termin, Fahrzeit und Abfahrtszeit. Ist der Vorlauf beim Planen schon vorbei, die Abfahrt aber noch nicht, kommt sie sofort. Jede Erinnerung kommt pro Termin nur einmal.
+- **Route:** Ein Tipp auf die Mitteilung öffnet die Routenübersicht zum Terminort.
+- **Aktualisierung:** Die App plant neu beim Start, beim Zurückkehren in die App, wenn sich der Kalender ändert, nach jeder Fahrt und gelegentlich im Hintergrund. So passen Startort und Verkehr möglichst zum Zeitpunkt der Abfahrt.
+- Die Einstellung listet die **geplanten Abfahrten** auf. Fehlt der Kalenderzugriff oder sind Mitteilungen ausgeschaltet, zeigt sie einen Hinweis mit Weg in die Systemeinstellungen.
+
+Der Kalenderzugriff ist optional. Du erteilst ihn im Intro oder beim Einschalten der Funktion. JourneyPulse braucht dafür vollen Zugriff, weil iOS das Lesen von Terminen nur so erlaubt; die App schreibt nichts in deinen Kalender.
+
 ## Sprachansagen und Abbiegehinweise
 
 - Die Anweisung oben wird fortlaufend anhand deiner Position aktualisiert. Wie lange sie eingeblendet bleibt, stellst du unter „Anweisung oben halten“ ein.

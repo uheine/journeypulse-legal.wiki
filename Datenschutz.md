@@ -19,7 +19,7 @@ Die verbindliche Erklärung steht in der [Datenschutzerklärung](https://uheine.
 | iCloud-Sync (Fahrten und Orte) | Nur, wenn du ihn aktivierst |
 | Feedback und Meldungen | Per E-Mail an den Entwickler, nur wenn du sie selbst absendest |
 
-Die Sprachfunktion verarbeitet deine Ansage nur während des Sprachstarts. Kontakte werden nur für Namensziele herangezogen, Health-Daten nur lesend und nur, wenn du es erlaubst.
+Die Sprachfunktion verarbeitet deine Ansage nur während des Sprachstarts. Kontakte werden nur für Namensziele herangezogen, Kalendertermine nur für Termin-Erinnerungen und nur auf dem Gerät, Health-Daten nur lesend und nur, wenn du es erlaubst.
 
 ## Externe Dienste
 
@@ -28,6 +28,7 @@ Für einige Funktionen fragt die App externe Dienste ab. Dabei werden Kartenauss
 | Funktion | Dienst |
 |---|---|
 | Routen und Kartenansicht | Apple Karten (MapKit) |
+| Fahrzeit für Termin-Erinnerungen (optional) | Apple Karten (MapKit), nur Start- und Zielkoordinate bzw. der Ortstext des Termins – nie Titel oder andere Termindaten |
 | Gefahrenstellen und Orte in der Nähe aus OpenStreetMap-Daten | Overpass-API (OpenStreetMap) |
 | Verkehrsmeldungen Autobahn | Autobahn GmbH des Bundes (offene Daten) |
 | Baustellen und Ereignisse | Mobilithek (DATEX II) |

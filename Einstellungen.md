@@ -19,7 +19,7 @@ In der Automatik gibt es optionale **Beacons** (Fahrzeug und Zuhause), die Fahrt
 
 ## Navigation und Ansagen
 
-- **Navigation:** Standard-Navigations-App wählen, Dauer der Anweisung oben, automatische Routenoptimierung nach Verkehr, Zielvorhersage, Abfahrtszeit-Tipps, Wetterwarnungen auf der Route, Tempolimit (Anzeige, Warnton, Toleranz). Details: [Navigation](Navigation).
+- **Navigation:** Standard-Navigations-App wählen, Dauer der Anweisung oben, automatische Routenoptimierung nach Verkehr, Zielvorhersage, Abfahrtszeit-Tipps, Termin-Erinnerungen aus dem Kalender (Vorlauf, Zeitpuffer, geplante Abfahrten), Wetterwarnungen auf der Route, Tempolimit (Anzeige, Warnton, Toleranz). Details: [Navigation](Navigation).
 - **Routing & Offline-Karten:** Kartendaten laden und verwalten. Details: [Offline-Karten](Offline-Karten).
 - **Persönliches Routing:** Ankunftszeit aus eigenen Fahrten lernen, neu auswerten oder das Gelernte löschen.
 - **Sprachausgabe:** Stimme, Ansagen auf das Nötigste beschränken, kurze Anweisungen innerorts, Ansage abknickender Vorfahrt, Kurvenwarnungen (optional nur außerorts).

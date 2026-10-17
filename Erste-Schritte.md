@@ -24,10 +24,11 @@ Die App erklärt jede Freigabe, bevor iOS sie abfragt. Ohne Freigabe bleibt die 
 |---|---|---|
 | **Standort („Immer“ und „Genau“)** | Fahrten im Hintergrund aufzeichnen und die Navigation fortsetzen, während die App nicht geöffnet oder CarPlay aktiv ist. „Beim Verwenden“ reicht, um Wege und Geschwindigkeiten zu erfassen. | Ja, für Aufzeichnung und Navigation |
 | **Bewegung & Fitness** | Verbessert die Erkennung (Gehen oder Fahren) und senkt den Energieverbrauch. Ohne sie läuft die Aufzeichnung weiter, reagiert aber weniger sparsam auf Stillstand. | Empfohlen |
-| **Mitteilungen** | Warnungen, Hinweise des Fahrtenbuchs und Abfahrtszeit-Tipps. | Empfohlen |
+| **Mitteilungen** | Warnungen, Hinweise des Fahrtenbuchs, Abfahrtszeit-Tipps und Termin-Erinnerungen. | Empfohlen |
 | **Mikrofon** | Nur wenn du den Sprachstart antippst, um dein Navigationsziel einzusprechen. | Optional |
 | **Spracherkennung** | Wandelt deine Ansage in Text um, damit ein Ziel gesucht werden kann. Die Erkennung auf dem Gerät kannst du in den Einstellungen erzwingen. | Optional |
 | **Kontakte** | Nur auf Wunsch: Adressen aus deinen Kontakten, wenn du per Sprache zu einer Person navigieren möchtest. | Optional |
+| **Kalender** | Nur für Termin-Erinnerungen: Termine mit Ort lesen, rechtzeitig an die Abfahrt erinnern und die Route vorbereiten. Die App schreibt nichts in den Kalender. | Optional |
 | **Bluetooth** | Verbindung zu einem OBD2-Adapter und zu optionalen Beacons. | Optional |
 | **Kamera** | Tankbelege fotografieren und automatisch auslesen. | Optional |
 | **Face ID** | Bestätigung, bevor im Diagnose-Modul etwas ins Steuergerät geschrieben wird. | Optional |

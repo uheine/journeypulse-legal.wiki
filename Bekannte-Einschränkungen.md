@@ -1,6 +1,6 @@
 # Bekannte Einschränkungen
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.93 (Build 1).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.94 (Build 1).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -17,6 +17,7 @@ Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch 
 
 - **Zielvorhersage mit stiller Route:** nicht auf dem Gerät getestet.
 - **Abfahrtszeit-Berater** und Mitteilungen für regelmäßige Fahrten: nicht auf dem Gerät getestet. Die Mitteilung beruht auf deinen bisherigen Fahrten, nicht auf der aktuellen Verkehrslage.
+- **Termin-Erinnerungen aus dem Kalender:** nicht auf dem Gerät getestet. Die Fahrzeit gilt für den Standort beim letzten Planen; wie oft iOS die Hintergrundaktualisierung zulässt, entscheidet das System. Wer erst kurz vor der Abfahrt woanders ist, bekommt die Erinnerung womöglich zu früh oder zu spät. Ortstexte, die Apple Karten nicht findet, bekommen keine Erinnerung.
 - **Siri und Kontrollzentrum:** Kurzbefehle auf Deutsch und Englisch; der Test auf dem Gerät steht aus. Der Umschalter im Kontrollzentrum ersetzt die beiden bisherigen Schalter und muss neu hinzugefügt werden.
 - **Ortung im Stand und nach Fahrtende:** Die App senkt die Genauigkeit im Stand und beendet die Ortung nach einem Fahrtende im Hintergrund. Ob die Spur dabei lückenlos bleibt, ist noch nicht im Fahrzeug geprüft.
 
