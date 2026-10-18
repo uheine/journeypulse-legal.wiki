@@ -1,15 +1,44 @@
 # Neu in der Beta
 
-Diese Seite listet, was sich in der aktuellen Beta gegenüber der letzten veröffentlichten Version geändert hat.
+Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version geändert hat: zuerst, woran gerade gearbeitet wird, dann, was die letzte Beta gebracht hat.
 
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
-| **Aktuelle Beta (TestFlight)** | 4.94 (Build 3) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.94 (Build 3) |
+| **Aktuell in Arbeit** | nächster Beta-Build |
 
-> ⚠️ **Beta:** Diese Änderungen sind noch nicht im Fahrzeug ausgiebig erprobt. Sie können sich bis zur Veröffentlichung ändern.
+> ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## Neue Funktionen
+## Aktuell in Arbeit
+
+Diese Änderungen sind fertig, aber noch in keinem Beta-Build. Sie kommen mit dem nächsten TestFlight-Build.
+
+### Neue Funktionen
+
+- **CarPlay: „Ort merken“:** Die Kartenansicht in CarPlay hat einen Knopf, der den aktuellen Standort als Ort speichert. Ein kurzer Hinweis bestätigt das Speichern oder meldet, dass gerade kein Standort vorliegt.
+
+### Bedienung
+
+- **Statusleiste:** Die kleinen Symbole oben im Live-Tab lassen sich leichter treffen. Navigation beenden, Trip beenden und OBD trennen oder verbinden gehen jetzt auch per Tippen, jeweils mit Rückfrage. Langes Drücken funktioniert weiterhin als Abkürzung.
+- **Live-Tab:** Beim Zurückkehren in die App springt sie nur noch dann in den Live-Tab, wenn eine Fahrt läuft oder navigiert wird. Wer zuletzt in den Einstellungen war, bleibt dort.
+- **Banner nach Wichtigkeit:** Eine Warnung, etwa vor einem Blitzer, muss nicht mehr hinter einer Info wie „Trip gestartet“ warten. Wichtigere Banner verdrängen weniger wichtige sofort, das verdrängte Banner erscheint danach wieder.
+- **Navigation ohne Ziel:** Statt stumm nichts zu tun, wechselt die App in den Tab „Orte“ und weist darauf hin, dass zuerst ein Ziel gewählt werden muss.
+- **Bewegungsfreigabe:** Fehlt die Freigabe für „Bewegung & Fitness“, erscheint einmal je Sitzung ein Hinweis mit direktem Sprung in die Einstellungen.
+- **Fahrten löschen:** Wischen zum Löschen und „Alle löschen“ fragen jetzt vorher nach.
+
+### Korrekturen
+
+- **Lücken in der Aufzeichnung:** Fehlten länger keine Standorte (über 60 Sekunden im Hintergrund, über 90 Sekunden im Vordergrund), sollte die App gezielt einen neuen Standort holen. Das passierte nie, jetzt funktioniert es.
+- **Zuhause-Automatik:** Der Status der Ortungsfreigabe wird wieder richtig erkannt. Vorher konnte die Zuhause-Automatik nie als bereit gelten.
+- **OBD-Diagnose:** Schlägt das Schreiben oder Zurücksetzen eines Werts fehl (Sperre, Expertenmodus, Fahrzeug rollt, Face ID, Prüfung danach), nennt die App jetzt den Grund, statt den Fehler stillschweigend zu übergehen.
+- **Live-Karte:** Die Karte rechnet während der Fahrt weniger, weil OBD-Werte und der Gefahren-Filter nicht mehr bei jedem neuen Standort neu ausgewertet werden.
+
+## Letzte veröffentlichte Beta: 4.94 (Build 3)
+
+Gegenüber der App-Store-Version 4.91 brachten die Betas 4.92 bis 4.94 Folgendes:
+
+### Neue Funktionen
 
 - **Termin-Erinnerungen aus dem Kalender:** Termine mit Ortsangabe in den nächsten 48 Stunden bekommen eine Abfahrtserinnerung. Die Fahrzeit schätzt die App vom aktuellen Standort mit Verkehrsprognose, dazu kommt ein wählbarer Zeitpuffer. Die Mitteilung kommt 5 bis 60 Minuten vor der berechneten Abfahrt, nennt Termin, Fahrzeit und Abfahrtszeit und öffnet beim Antippen die Routenübersicht zum Terminort. Sie wird als zeitkritisch zugestellt und kommt deshalb auch bei aktivem Fokus durch.
   - Ganztägige, abgesagte und reine Online-Termine (Teams, Zoom, Links, Einwahlnummern) werden übersprungen.
@@ -18,13 +47,13 @@ Diese Seite listet, was sich in der aktuellen Beta gegenüber der letzten veröf
   - Während einer Zielführung gibt es keinen Parkmodus. Abschalten lässt er sich zusammen mit „Automatische Genauigkeit“.
 - **Arbeitszeit direkt aus der Mitteilung:** Langes Drücken auf „Arbeitszeit starten?“ oder „Arbeitszeit beenden?“ bietet „Jetzt starten/beenden“, „Ankunft/Abfahrt übernehmen“ und „Ignorieren“. Kurzes Antippen öffnet die Abfrage wie bisher in der App.
 
-## Korrekturen
+### Korrekturen
 
 - **Live Activity:** Nach einer Nacht im Aufenthalt zeigte die Fahrtdauer beim Losfahren die Zeit seit Mitternacht (etwa „7 h 44 min“ statt einer Viertelstunde). Das ist behoben.
 - **Tunnel:** Die Koppelnavigation springt beim Abbremsen ohne Tunnel nicht mehr kurz an. Die längere Wartezeit von 8 Sekunden gilt jetzt, sobald OBD oder GPS unter etwa 20 km/h liegt.
 - **Siri und Fahrzeug-Beacon:** „Gefahr melden“ per Siri und das Merken des Parkplatzes beim Verlassen des Fahrzeugs bekommen wieder einen frischen Standort, statt nach einigen Sekunden ohne Ergebnis abzubrechen.
 
-## Englische Oberfläche
+### Englische Oberfläche
 
 - Das Intro mit allen Berechtigungen und die Berechtigungsübersicht in den Einstellungen gibt es jetzt auf Englisch.
 - Die Termin-Erinnerung ist auch auf Englisch verfügbar.
