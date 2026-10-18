@@ -29,7 +29,7 @@ Diese Änderungen sind fertig, aber noch in keinem Beta-Build. Sie kommen mit de
 
 ### Korrekturen
 
-- **Lücken in der Aufzeichnung:** Fehlten länger keine Standorte (über 60 Sekunden im Hintergrund, über 90 Sekunden im Vordergrund), sollte die App gezielt einen neuen Standort holen. Das passierte nie, jetzt funktioniert es.
+- **Lücken in der Aufzeichnung:** Kamen längere Zeit keine Standorte an (über 60 Sekunden im Hintergrund, über 90 Sekunden im Vordergrund), sollte die App gezielt einen neuen Standort holen. Das passierte nie, jetzt funktioniert es.
 - **Zuhause-Automatik:** Der Status der Ortungsfreigabe wird wieder richtig erkannt. Vorher konnte die Zuhause-Automatik nie als bereit gelten.
 - **OBD-Diagnose:** Schlägt das Schreiben oder Zurücksetzen eines Werts fehl (Sperre, Expertenmodus, Fahrzeug rollt, Face ID, Prüfung danach), nennt die App jetzt den Grund, statt den Fehler stillschweigend zu übergehen.
 - **Live-Karte:** Die Karte rechnet während der Fahrt weniger, weil OBD-Werte und der Gefahren-Filter nicht mehr bei jedem neuen Standort neu ausgewertet werden.
