@@ -30,6 +30,7 @@ JourneyPulse in 30 Sekunden – zum Abspielen aufs Bild tippen.
 | Seite | Inhalt |
 |---|---|
 | [Erste Schritte](Erste-Schritte) | Voraussetzungen, Berechtigungen, Intro |
+| [Neu in der Beta](Neu-in-der-Beta) | Was die aktuelle Beta gegenüber der App-Store-Version ändert |
 | [Fahrten aufzeichnen](Fahrten-aufzeichnen) | Trips, Verlauf, Fahrtenbuch |
 | [Navigation](Navigation) | Routen, Ansagen, Tempolimit, persönliches Routing |
 | [Warnungen](Warnungen) | Gefahrenstellen, Datenquellen, Banner und Töne |

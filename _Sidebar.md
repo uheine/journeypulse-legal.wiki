@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Im App Store laden](https://apps.apple.com/de/app/journeypulse/id6749818889)
 - [Erste Schritte](Erste-Schritte)
+- [Neu in der Beta](Neu-in-der-Beta)
 - [Die Geschichte](Die-Geschichte-von-JourneyPulse)
 
 **Benutzen**
