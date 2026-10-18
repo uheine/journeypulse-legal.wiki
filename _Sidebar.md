@@ -1,6 +1,7 @@
 **JourneyPulse**
 
 - [Home](Home)
+- [Im App Store laden](https://apps.apple.com/de/app/journeypulse/id6749818889)
 - [Erste Schritte](Erste-Schritte)
 - [Die Geschichte](Die-Geschichte-von-JourneyPulse)
 
