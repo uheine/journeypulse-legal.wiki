@@ -27,9 +27,10 @@ Weitere Regler im selben Bereich:
 
 - **Bewegungserkennung für Energiesparen:** nutzt die Bewegungssensoren, um die Ortung bei Stillstand zu drosseln.
 - **Automatische Genauigkeit:** fährt GPS bei Bewegung hoch und bei Stillstand herunter. Steht das Fahrzeug während einer Aufzeichnung länger als eine Minute, verzichtet die App auf die stromhungrige Navigationsgenauigkeit, bis es wieder rollt. Während einer Navigation bleibt die volle Genauigkeit.
+  - **Parkmodus:** Steht das iPhone während einer Aufzeichnung fünf Minuten, ortet die App nur noch über WLAN und Mobilfunk – das GPS ist dann aus. Die Fahrt läuft weiter, Karte und Strecke bekommen in dieser Zeit keine groben Punkte. Sobald das iPhone Gehen, Radfahren oder Autofahren erkennt oder der Standort sich um mehr als etwa 100 m ändert, gilt sofort wieder die volle Genauigkeit. Fährst du los, ohne vorher zu gehen (iPhone liegt schon im Auto), kann der Anfang der Strecke für einige Sekunden fehlen. Bei Navigation gibt es keinen Parkmodus; er endet mit dem Schalter „Automatische Genauigkeit“.
 - **Hohe Präzision auch zu Fuß / auf dem Rad:** sauberere Linie auf Wander- und Radtouren, dafür höherer Akkuverbrauch.
 - **Empfindlichkeit:** bestimmt, wie früh die App bei Bewegung aufwacht (Sehr früh bis Spät). Darunter zeigt die App die aktuelle Aufwach-Geschwindigkeit und die Wartezeit nach einem Stopp an.
-- **Display im Tracking aktiv halten** (*Anzeige & Karte → Display im Tracking*): verhindert den automatischen Standby, solange die App im Vordergrund ist und ein Trip läuft. Das kostet Akku.
+- **Display im Tracking aktiv halten** (*Anzeige & Karte → Display im Tracking*): verhindert den automatischen Standby, solange die App im Vordergrund ist und ein Trip läuft. Das kostet Akku. Im Parkmodus darf das Display trotzdem sperren.
 
 ## Schutz bei niedrigem Akku und Hitze
 

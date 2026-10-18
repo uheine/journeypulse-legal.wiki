@@ -1,6 +1,6 @@
 # Bekannte Einschränkungen
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.94 (Build 2).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.94 (Build 3).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -12,6 +12,11 @@ Neu in 4.91 (Build 7) und 4.92 (Build 1), noch nicht vollständig im Fahrzeug er
 - **Tunnel:** Die Schätzung setzt im Stand nicht mehr ein und wartet bei langsamer Fahrt länger. Auf einer Fahrt mit Build 7 sprang sie beim Abbremsen im Gewerbegebiet noch einmal kurz an, weil das OBD-Tempo dem GPS hinterherhinkt; seit 4.92 (Build 1) entscheidet das langsamere der beiden. Ob das reicht, muss eine Fahrt zeigen.
 - **Abknickende Vorfahrt:** Der Hinweis flackerte in CarPlay im Sekundentakt. Er bleibt jetzt bei kurzen Aussetzern der Erkennung stehen; im Fahrzeug ist das noch nicht geprüft.
 - **Tab-Leiste, Statuskarte und Live Activity:** Die Tab-Leiste bleibt außerhalb des Live-Tabs sichtbar, die Statuskarte kürzt die Strecke nicht mehr, und die Live Activity zeigt wieder die Fahrtdauer. Nach einer Nacht im Aufenthalt stand dort beim Losfahren noch die Zeit seit Mitternacht; das ist in 4.92 (Build 1) behoben, auf dem Gerät aber noch nicht bestätigt.
+
+Neu in 4.94 (Build 3), noch nicht im Fahrzeug erprobt:
+
+- **Parkmodus:** Nach fünf Minuten Stand während einer Aufzeichnung schaltet die App das GPS ab und weckt es über die Bewegungserkennung wieder. Wie schnell das beim Losfahren greift und ob am Fahrtbeginn ein Stück Strecke fehlt, muss eine Fahrt zeigen.
+- **Standort für Siri und Fahrzeug-Beacon:** „Gefahr melden“ und das Merken des Parkplatzes bekommen wieder einen frischen Standort; auf dem Gerät noch nicht bestätigt.
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 
