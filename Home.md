@@ -35,6 +35,7 @@ JourneyPulse in 30 Sekunden – zum Abspielen aufs Bild tippen.
 | [OBD](OBD) | Adapter, Live-Daten, Fehlercodes (Beta) |
 | [Orte und POIs](Orte-und-POIs) | Gespeicherte Orte, Auto-POIs, Radar |
 | [Offline-Karten](Offline-Karten) | Kartendaten für Offline-Routing |
+| [Hardware-Empfehlungen](Hardware-Empfehlungen) | Passende iBeacons und OBD-Adapter |
 | [Energie und Akku](Energie-und-Akku) | Ortungsmodi, Live Activity, Dynamic Island |
 | [Einstellungen](Einstellungen) | Überblick aller Einstellungsbereiche |
 | [Datenschutz](Datenschutz) | Welche Daten wo liegen |

@@ -13,6 +13,7 @@
 - [OBD](OBD)
 - [Orte und POIs](Orte-und-POIs)
 - [Offline-Karten](Offline-Karten)
+- [Hardware-Empfehlungen](Hardware-Empfehlungen)
 
 **Anpassen**
 

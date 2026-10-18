@@ -62,7 +62,9 @@ Mit zwei kleinen iBeacon-Sendern (einer im Fahrzeug, einer in der Wohnung) kann 
 
 - **Fahrzeug-Beacon:** Im Auto erkannt gilt die Fahrt sicher als Autofahrt, sie startet beim Losfahren und endet beim Aussteigen; der Parkplatz wird gemerkt.
 - **Heim-Beacon:** Zweiter Auslöser neben dem Bereich um „Zuhause“, meldet die Ankunft meist schneller und ohne Standzeit.
-- **Beacon-UUIDs:** Die Kennungen deiner Beacons trägst du dort ein.
+- **Beacon-UUIDs:** Die Kennungen deiner Beacons trägst du dort ein. Beide Beacons müssen auf **Major 5 und Minor 6** eingestellt sein.
+
+Welche Beacons sich eignen, steht unter [Hardware-Empfehlungen](Hardware-Empfehlungen#ibeacons).
 
 Voraussetzungen: Bluetooth und die Standortfreigabe **Immer**. Ohne sie bleiben die Beacons stumm und die bisherige Erkennung arbeitet allein weiter. Wird der Fahrzeug-Beacon bei mehreren Autofahrten nicht gesehen, erscheint der Hinweis, die Beacon-Batterie zu prüfen.
 

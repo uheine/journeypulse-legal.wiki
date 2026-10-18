@@ -14,7 +14,7 @@ Erwartet wird ein Adapter mit ELM327-kompatiblen Befehlen über Bluetooth Low En
 - vLinker FS und vLinker MS: Profile vorhanden, noch nicht mit echter Hardware geprüft
 - Generischer ELM327-Klon
 
-Klassische Bluetooth-Adapter (ohne BLE) funktionieren auf dem iPhone nicht.
+Klassische Bluetooth-Adapter (ohne BLE) funktionieren auf dem iPhone nicht. Worauf du beim Kauf achten solltest, steht unter [Hardware-Empfehlungen](Hardware-Empfehlungen#obd-adapter).
 
 ## Verbinden
 
