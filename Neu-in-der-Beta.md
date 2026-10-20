@@ -17,6 +17,7 @@ Diese Änderungen sind fertig, aber noch in keinem Beta-Build. Sie kommen mit de
 ### Neue Funktionen
 
 - **CarPlay: „Ort merken“:** Die Kartenansicht in CarPlay hat einen Knopf, der den aktuellen Standort als Ort speichert. Ein kurzer Hinweis bestätigt das Speichern oder meldet, dass gerade kein Standort vorliegt.
+- **CarPlay: Sparmodus (im Test):** Ein neuer Schalter unter *Einstellungen → CarPlay* senkt die Last auf iPhone und CarPlay. Die Karte ist dann flach statt 3D, und die Einblendungen werden nicht mehr jede Sekunde neu gezeichnet, sondern nur bei Änderungen. Standardmäßig ist er aus. Noch offen ist, ob Warnungen und Anweisungen im Sparmodus im Fahrzeug genauso schnell erscheinen.
 
 ### Bedienung
 
