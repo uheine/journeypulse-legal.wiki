@@ -5,20 +5,16 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.94 (Build 6) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.94 (Build 7) |
 | **Aktuell in Arbeit** | nächster Beta-Build |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
 ## Aktuell in Arbeit
 
-Diese Änderungen sind fertig, aber noch in keinem Beta-Build. Sie kommen mit dem nächsten TestFlight-Build.
+Zurzeit ist nichts offen, das nicht schon in der letzten Beta steckt.
 
-### Korrekturen
-
-- **CarPlay-Dashboard:** Die Live Activity zeigt im CarPlay-Dashboard Tempo und nächste Gefahrenstelle statt eines zweiten Manöverpfeils neben der Navigationsanzeige.
-
-## Letzte veröffentlichte Beta: 4.94 (Build 6)
+## Letzte veröffentlichte Beta: 4.94 (Build 7)
 
 Gegenüber der App-Store-Version 4.91 brachten die Betas 4.92 bis 4.94 Folgendes:
 
@@ -45,6 +41,8 @@ Gegenüber der App-Store-Version 4.91 brachten die Betas 4.92 bis 4.94 Folgendes
 
 ### Korrekturen
 
+- **Auto-POI:** Bei einem Halt während einer laufenden Aufzeichnung entstand kein Ort mehr automatisch, weil der Parkmodus nach fünf Minuten die Standortmeldungen abschaltet. Jetzt wird der Auto-POI beim Eintritt in den Parkmodus angelegt, sobald die eingestellte Aufenthaltsdauer erreicht ist.
+- **CarPlay-Dashboard:** Die Live Activity zeigt dort Tempo und nächste Gefahrenstelle statt eines zweiten Manöverpfeils neben der Navigationsanzeige.
 
 - **Lücken in der Aufzeichnung:** Kamen längere Zeit keine Standorte an (über 60 Sekunden im Hintergrund, über 90 Sekunden im Vordergrund), sollte die App gezielt einen neuen Standort holen. Das passierte nie, jetzt funktioniert es.
 - **Zuhause-Automatik:** Der Status der Ortungsfreigabe wird wieder richtig erkannt. Vorher konnte die Zuhause-Automatik nie als bereit gelten.
