@@ -1,6 +1,6 @@
 # Bekannte Einschränkungen
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.94 (Build 3).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.94 (Build 6).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -17,6 +17,11 @@ Neu in 4.94 (Build 3), noch nicht im Fahrzeug erprobt:
 
 - **Parkmodus:** Nach fünf Minuten Stand während einer Aufzeichnung schaltet die App das GPS ab und weckt es über die Bewegungserkennung wieder. Wie schnell das beim Losfahren greift und ob am Fahrtbeginn ein Stück Strecke fehlt, muss eine Fahrt zeigen.
 - **Standort für Siri und Fahrzeug-Beacon:** „Gefahr melden“ und das Merken des Parkplatzes bekommen wieder einen frischen Standort; auf dem Gerät noch nicht bestätigt.
+Neu in 4.94 (Build 4 bis 6), noch nicht im Fahrzeug erprobt:
+
+- **CarPlay-Sparmodus:** Ob Warnungen und Anweisungen mit flacher Karte und seltenerem Neuzeichnen genauso schnell erscheinen, ist offen.
+- **CarPlay-Kartenleiste:** „Ort merken“ und der gemeinsame Start-/Stopp-Knopf sind nur im Simulator geprüft.
+- **Nachholen des Standorts bei Lücken:** Die App holt nach 60 bzw. 90 Sekunden ohne Standort gezielt einen neuen; auf einer echten Fahrt noch nicht beobachtet.
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 

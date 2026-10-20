@@ -5,7 +5,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.94 (Build 3) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.94 (Build 6) |
 | **Aktuell in Arbeit** | nächster Beta-Build |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
@@ -14,10 +14,25 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 
 Diese Änderungen sind fertig, aber noch in keinem Beta-Build. Sie kommen mit dem nächsten TestFlight-Build.
 
+### Korrekturen
+
+- **CarPlay-Dashboard:** Die Live Activity zeigt im CarPlay-Dashboard Tempo und nächste Gefahrenstelle statt eines zweiten Manöverpfeils neben der Navigationsanzeige.
+
+## Letzte veröffentlichte Beta: 4.94 (Build 6)
+
+Gegenüber der App-Store-Version 4.91 brachten die Betas 4.92 bis 4.94 Folgendes:
+
 ### Neue Funktionen
 
-- **CarPlay: „Ort merken“:** Die Kartenansicht in CarPlay hat einen Knopf, der den aktuellen Standort als Ort speichert. Ein kurzer Hinweis bestätigt das Speichern oder meldet, dass gerade kein Standort vorliegt.
+- **CarPlay: „Ort merken“:** Der oberste Knopf in der rechten Kartenleiste speichert den aktuellen Standort als Ort. Ein kurzer Hinweis bestätigt das Speichern oder meldet, dass gerade kein Standort vorliegt.
+- **CarPlay: ein Knopf für Start und Stopp:** Das Symbol zeigt, was ein Tippen bewirkt: Navigation beenden, Aufnahme stoppen oder Aufnahme starten. Die Abbiegeanweisung steht wieder am oberen Bildrand.
 - **CarPlay: Sparmodus (im Test):** Ein neuer Schalter unter *Einstellungen → CarPlay* senkt die Last auf iPhone und CarPlay. Die Karte ist dann flach statt 3D, und die Einblendungen werden nicht mehr jede Sekunde neu gezeichnet, sondern nur bei Änderungen. Standardmäßig ist er aus. Noch offen ist, ob Warnungen und Anweisungen im Sparmodus im Fahrzeug genauso schnell erscheinen.
+- **Termin-Erinnerungen aus dem Kalender:** Termine mit Ortsangabe in den nächsten 48 Stunden bekommen eine Abfahrtserinnerung. Die Fahrzeit schätzt die App vom aktuellen Standort mit Verkehrsprognose, dazu kommt ein wählbarer Zeitpuffer. Die Mitteilung kommt 5 bis 60 Minuten vor der berechneten Abfahrt, nennt Termin, Fahrzeit und Abfahrtszeit und öffnet beim Antippen die Routenübersicht zum Terminort. Sie wird als zeitkritisch zugestellt und kommt deshalb auch bei aktivem Fokus durch.
+  - Ganztägige, abgesagte und reine Online-Termine (Teams, Zoom, Links, Einwahlnummern) werden übersprungen.
+  - Der Kalenderzugriff ist optional: im Intro oder unter *Einstellungen → Navigation*. Die Termine bleiben auf dem Gerät, Apple Karten erhält für die Fahrzeit nur Start und Ziel.
+- **Parkmodus:** Läuft die Aufzeichnung und das iPhone steht seit fünf Minuten, ortet die App nur noch über WLAN und Mobilfunk. Das GPS ist dann aus, und das Display darf trotz „Display aktiv halten“ wieder sperren. Sobald du losgehst oder losfährst oder sich der Standort deutlich ändert, gilt sofort wieder die volle Genauigkeit, ohne dass die Fahrt unterbrochen wird.
+  - Während einer Zielführung gibt es keinen Parkmodus. Abschalten lässt er sich zusammen mit „Automatische Genauigkeit“.
+- **Arbeitszeit direkt aus der Mitteilung:** Langes Drücken auf „Arbeitszeit starten?“ oder „Arbeitszeit beenden?“ bietet „Jetzt starten/beenden“, „Ankunft/Abfahrt übernehmen“ und „Ignorieren“. Kurzes Antippen öffnet die Abfrage wie bisher in der App.
 
 ### Bedienung
 
@@ -30,26 +45,11 @@ Diese Änderungen sind fertig, aber noch in keinem Beta-Build. Sie kommen mit de
 
 ### Korrekturen
 
+
 - **Lücken in der Aufzeichnung:** Kamen längere Zeit keine Standorte an (über 60 Sekunden im Hintergrund, über 90 Sekunden im Vordergrund), sollte die App gezielt einen neuen Standort holen. Das passierte nie, jetzt funktioniert es.
 - **Zuhause-Automatik:** Der Status der Ortungsfreigabe wird wieder richtig erkannt. Vorher konnte die Zuhause-Automatik nie als bereit gelten.
 - **OBD-Diagnose:** Schlägt das Schreiben oder Zurücksetzen eines Werts fehl (Sperre, Expertenmodus, Fahrzeug rollt, Face ID, Prüfung danach), nennt die App jetzt den Grund, statt den Fehler stillschweigend zu übergehen.
 - **Live-Karte:** Die Karte rechnet während der Fahrt weniger, weil OBD-Werte und der Gefahren-Filter nicht mehr bei jedem neuen Standort neu ausgewertet werden.
-
-## Letzte veröffentlichte Beta: 4.94 (Build 3)
-
-Gegenüber der App-Store-Version 4.91 brachten die Betas 4.92 bis 4.94 Folgendes:
-
-### Neue Funktionen
-
-- **Termin-Erinnerungen aus dem Kalender:** Termine mit Ortsangabe in den nächsten 48 Stunden bekommen eine Abfahrtserinnerung. Die Fahrzeit schätzt die App vom aktuellen Standort mit Verkehrsprognose, dazu kommt ein wählbarer Zeitpuffer. Die Mitteilung kommt 5 bis 60 Minuten vor der berechneten Abfahrt, nennt Termin, Fahrzeit und Abfahrtszeit und öffnet beim Antippen die Routenübersicht zum Terminort. Sie wird als zeitkritisch zugestellt und kommt deshalb auch bei aktivem Fokus durch.
-  - Ganztägige, abgesagte und reine Online-Termine (Teams, Zoom, Links, Einwahlnummern) werden übersprungen.
-  - Der Kalenderzugriff ist optional: im Intro oder unter *Einstellungen → Navigation*. Die Termine bleiben auf dem Gerät, Apple Karten erhält für die Fahrzeit nur Start und Ziel.
-- **Parkmodus:** Läuft die Aufzeichnung und das iPhone steht seit fünf Minuten, ortet die App nur noch über WLAN und Mobilfunk. Das GPS ist dann aus, und das Display darf trotz „Display aktiv halten“ wieder sperren. Sobald du losgehst oder losfährst oder sich der Standort deutlich ändert, gilt sofort wieder die volle Genauigkeit, ohne dass die Fahrt unterbrochen wird.
-  - Während einer Zielführung gibt es keinen Parkmodus. Abschalten lässt er sich zusammen mit „Automatische Genauigkeit“.
-- **Arbeitszeit direkt aus der Mitteilung:** Langes Drücken auf „Arbeitszeit starten?“ oder „Arbeitszeit beenden?“ bietet „Jetzt starten/beenden“, „Ankunft/Abfahrt übernehmen“ und „Ignorieren“. Kurzes Antippen öffnet die Abfrage wie bisher in der App.
-
-### Korrekturen
-
 - **Live Activity:** Nach einer Nacht im Aufenthalt zeigte die Fahrtdauer beim Losfahren die Zeit seit Mitternacht (etwa „7 h 44 min“ statt einer Viertelstunde). Das ist behoben.
 - **Tunnel:** Die Koppelnavigation springt beim Abbremsen ohne Tunnel nicht mehr kurz an. Die längere Wartezeit von 8 Sekunden gilt jetzt, sobald OBD oder GPS unter etwa 20 km/h liegt.
 - **Siri und Fahrzeug-Beacon:** „Gefahr melden“ per Siri und das Merken des Parkplatzes beim Verlassen des Fahrzeugs bekommen wieder einen frischen Standort, statt nach einigen Sekunden ohne Ergebnis abzubrechen.
