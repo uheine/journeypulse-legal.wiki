@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.94 (build 7) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.95 (build 2) |
+| **Currently in progress** | 4.95 (build 3) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -22,6 +22,14 @@ For 4.95 (build 1):
 For 4.95 (build 2):
 
 - **Crash when analysing fixed:** "Analyze now" in personal routing crashed the app as soon as the DACH set was installed — the 6.6 GB file did not fit into the address space iOS grants an app by default. The app may now map large tile sets completely; this also affected offline routing, lane guidance and speed limits across DACH. Confirmed on the device.
+
+For 4.95 (build 3):
+
+- **Faster hazard fetching:** When the Overpass servers are down, the app no longer tries all of them in turn until they time out on every fetch; simultaneous fetches for the same area share one request.
+- **More robust offline maps:** A damaged or incompletely downloaded tile archive is detected before opening instead of crashing the app.
+- **Personal routing:** Trips under 300 m are skipped during analysis.
+
+Not yet tested on the device.
 
 ## Latest released beta: 4.94 (build 7)
 
