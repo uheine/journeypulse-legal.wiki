@@ -30,7 +30,17 @@ Ganz ohne Internet geht es nicht: Für Karten, Routen, Gefahrenstellen und Wette
 
 ## Ein Wort zum Preis
 
-Ich habe einen guten Job, der mich eigentlich auslastet. Trotzdem stecke ich viel Zeit in diese App und auch in andere. Ursprünglich sollte JourneyPulse komplett kostenlos sein. Bei der Zeit, die inzwischen darin steckt, finde ich einen symbolischen Obolus aber fair. Die App ist sehr günstig im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889) erhältlich. Wenn sie dir gefällt, kannst du mir unter *Einstellungen → App → Anleitung & Info → App unterstützen* eine Spende zukommen lassen.
+Ich habe einen guten Job, der mich eigentlich auslastet. Trotzdem stecke ich viel Zeit in diese App und auch in andere. Ursprünglich sollte JourneyPulse komplett kostenlos sein. Bei der Zeit, die inzwischen darin steckt, finde ich einen symbolischen Obolus aber fair. Die App gibt es im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889). Folgende Preisänderungen sind vorgeplant:
+
+| Zeitraum | Preis |
+|---|---|
+| bis 23.12.2026 | 0,99 € |
+| 24.12. bis 26.12.2026 | kostenlos |
+| ab 27.12.2026 | 4,99 € |
+
+Ich denke, dass Funktionsumfang und Aufwand diese Preisänderung rechtfertigen. Wer JourneyPulse einmal gekauft hat, zahlt danach nichts mehr; Updates bleiben kostenlos. Diese Seite wird immer auf dem aktuellen Stand gehalten.
+
+Wenn dir JourneyPulse gefällt, kannst du mir unter *Einstellungen → App → Anleitung & Info → App unterstützen* eine Spende zukommen lassen.
 
 Mein Kater freut sich.
 
