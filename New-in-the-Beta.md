@@ -17,7 +17,7 @@ This page lists what has changed compared to the last released version: first wh
 
 For 4.95 (build 1):
 
-- **Offline maps for multiple regions:** Instead of a single Germany tile set, several regions can be downloaded and deleted separately. First up are **DACH** (Germany, Austria, Switzerland, as one set for cross-border routes) and **Tunisia**. The app picks the right set automatically based on location and destination. An already installed Germany set is kept.
+- **Offline maps for multiple regions:** Instead of a single Germany tile set, each region now has its own set that can be downloaded, updated and deleted. Available are **DACH** (Germany, Austria, Switzerland, as one set for cross-border routes, approx. 6.6 GB) and **Tunisia** (approx. 170 MB); USA will follow. The app picks the right set automatically based on location and destination; outside all areas Apple Maps calculates the route. An already installed Germany set is kept and appears under DACH. Details: [Offline Maps](Offline-Maps). Not yet tested on the device.
 
 ## Latest released beta: 4.94 (build 7)
 

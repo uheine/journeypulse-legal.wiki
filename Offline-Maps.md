@@ -6,31 +6,42 @@ JourneyPulse can calculate routes **without mobile data**. To do so, you downloa
 
 ## What you need
 
-- Free storage: the Germany set takes up **around 4.6 GB**. The app shows the free storage and warns when it's running low (below 6 GB).
+- Free storage: **DACH** takes up around **6.6 GB**, **Tunisia** around **170 MB**. The app shows the free storage.
 - A stable Wi-Fi connection for the download.
-- Space in device storage, not in iCloud: the tile set is not included in the backup.
+- Space in device storage, not in iCloud: tile sets are not included in the backup.
+
+## Regions
+
+From 4.95 (build 1) there is one tile set **per region**:
+
+| Region | Coverage | Size |
+|---|---|---|
+| **DACH** | Germany, Austria, Switzerland as **one** set, so cross-border routes work | approx. 6.6 GB |
+| **Tunisia** | whole country | approx. 170 MB |
+| **USA** | not yet published | – |
+
+The app picks the right set **automatically** based on location and destination. If start and destination are not in an installed area, or in two different ones, the route is calculated with Apple Maps.
 
 ## Downloading map data
 
 Everything is under **Settings → Navigation & Announcements → Routing & Offline Maps**.
 
-1. The download address for the publicly provided **Germany tile set** is already entered. Tap **Load from URL**.
+1. Each region has its own **Load** button. The download address is built in; you don't have to enter anything.
 2. A bar shows progress, percentage and amount of data. You can **Cancel** at any time; cancelled downloads free up their space again.
 3. The set is then installed. With several gigabytes this takes a moment.
 
+Only **one download runs at a time**; load the second region afterwards.
+
 **Important:** The download runs **only in the foreground**. If you switch apps, it stops. Keep the app open and the screen on.
 
-### Alternative: import archive from Files
-With **Import archive from Files** you choose a tar archive (created with `valhalla_build_extract`). The file is **moved** into the app's storage and is no longer at its original location afterwards. This is mainly intended for your own map extracts.
+### Moving on from the Germany set
+If you downloaded the Germany set before 4.95, you keep it: it appears under **DACH** named "Deutschland". **Update** replaces it with the full DACH set.
 
 ### Status and management
-The page shows region, size, data date and installation time. **Delete tile set** removes the data after confirmation; afterwards you have to obtain it again.
+Each region shows size, data date and installation time. **Update** downloads the set again, **Delete** removes it after confirmation.
 
-## Regions
-
-Currently there is **one** tile set for all of Germany.
-
-**In progress (from 4.95):** offline maps for **DACH** (Germany, Austria, Switzerland) and **Tunisia**. Each region is downloaded and deleted separately; the app chooses the right set based on location and destination. See [New in the Beta](New-in-the-Beta).
+### Own archive
+Under **Own archive** you first choose the target region. Then you can **import a tar archive from Files** (created with `valhalla_build_extract`) or **load it from a URL**. When importing, the file is **moved** into the app's storage and is no longer at its original location afterwards.
 
 The map data comes from OpenStreetMap (ODbL licence) and routes are calculated with the Valhalla routing system. It has a **data date** that is not updated automatically.
 

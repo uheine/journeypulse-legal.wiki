@@ -9,7 +9,7 @@ This page walks you through the requirements, setup and the permissions JourneyP
 - JourneyPulse from the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)
 - iPhone with **iOS 26** or later
 - For trips in the background: location access **"Always"** and **"Precise"**
-- Optional: CarPlay-capable vehicle, Bluetooth OBD adapter, offline map data (around 4.6 GB of free storage for Germany)
+- Optional: CarPlay-capable vehicle, Bluetooth OBD adapter, offline map data (around 6.6 GB of free storage for DACH, 170 MB for Tunisia)
 
 ## First launch
 

@@ -9,7 +9,7 @@ Diese Seite führt dich durch Voraussetzungen, Einrichtung und die Berechtigunge
 - JourneyPulse aus dem [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)
 - iPhone mit **iOS 26** oder neuer
 - Für Fahrten im Hintergrund: Standortzugriff **„Immer“** und **„Genau“**
-- Optional: CarPlay-fähiges Fahrzeug, Bluetooth-OBD-Adapter, Offline-Kartendaten (rund 4,6 GB freier Speicher für Deutschland)
+- Optional: CarPlay-fähiges Fahrzeug, Bluetooth-OBD-Adapter, Offline-Kartendaten (rund 6,6 GB freier Speicher für DACH, 170 MB für Tunesien)
 
 ## Ablauf beim ersten Start
 
