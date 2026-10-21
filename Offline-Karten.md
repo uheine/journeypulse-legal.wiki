@@ -26,7 +26,9 @@ Die Seite zeigt Region, Größe, Datenstand und Installationszeitpunkt. **Kachel
 
 ## Regionen
 
-Derzeit gibt es **einen** Kachelsatz für ganz Deutschland; eine Aufteilung in Regionen oder Zonen gibt es nicht. Weitere Länder sind nicht geplant.
+Derzeit gibt es **einen** Kachelsatz für ganz Deutschland.
+
+**In Arbeit (ab 4.95):** Offline-Karten für **DACH** (Deutschland, Österreich, Schweiz) und **Tunesien**. Jede Region wird einzeln geladen und gelöscht, die App wählt den passenden Satz nach Standort und Ziel. Siehe [Neu in der Beta](Neu-in-der-Beta).
 
 Die Kartendaten stammen aus OpenStreetMap (Lizenz ODbL) und werden mit dem Routing-System Valhalla berechnet. Sie haben einen **Datenstand**, der nicht automatisch aktualisiert wird.
 

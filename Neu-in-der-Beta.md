@@ -7,13 +7,15 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.94 (Build 7) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | nächster Beta-Build |
+| **Aktuell in Arbeit** | 4.95 (Build 1) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
 ## Aktuell in Arbeit
 
-Zurzeit ist nichts offen, das nicht schon in der letzten Beta steckt.
+Für 4.95 (Build 1):
+
+- **Offline-Karten für mehrere Regionen:** Statt eines einzigen Deutschland-Kachelsatzes lassen sich künftig mehrere Regionen getrennt laden und löschen. Als Erstes kommen **DACH** (Deutschland, Österreich, Schweiz, als ein Satz für grenzüberschreitende Routen) und **Tunesien**. Die App wählt den passenden Satz automatisch nach Standort und Ziel. Ein schon installierter Deutschland-Satz bleibt erhalten.
 
 ## Letzte veröffentlichte Beta: 4.94 (Build 7)
 
