@@ -6,6 +6,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.94 (Build 7) |
+| **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
 | **Aktuell in Arbeit** | nächster Beta-Build |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
@@ -15,6 +16,8 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 Zurzeit ist nichts offen, das nicht schon in der letzten Beta steckt.
 
 ## Letzte veröffentlichte Beta: 4.94 (Build 7)
+
+Dieser Build ist bei Apple zur Prüfung eingereicht und wird nach der Freigabe die neue App-Store-Version.
 
 Gegenüber der App-Store-Version 4.91 brachten die Betas 4.92 bis 4.94 Folgendes:
 
