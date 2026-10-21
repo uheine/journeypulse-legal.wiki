@@ -1,5 +1,7 @@
 # FAQ
 
+🇬🇧 [English version](FAQ-en)
+
 ## Aufzeichnung
 
 **Meine Fahrt wurde nicht aufgezeichnet. Woran liegt das?**
@@ -59,7 +61,7 @@ Ein Bluetooth-LE-Adapter nach ELM327-Art. Siehe [OBD](OBD). Die Funktion ist im 
 Lokal auf dem Gerät. Siehe [Datenschutz](Datenschutz).
 
 **Kann ich die App auf Englisch nutzen?**
-Ja, unter *Einstellungen → App → Sprache*. Das Wiki ist nur auf Deutsch.
+Ja, unter *Einstellungen → App → Sprache*. Das Wiki gibt es auf Deutsch und Englisch.
 
 **Wie melde ich einen Fehler?**
 Über *Einstellungen → App → Feedback senden* oder per E-Mail an apps@uheine.com. Hilfreich sind die Schritte zum Nachstellen und, falls möglich, das Debug-Protokoll aus der Wartung.

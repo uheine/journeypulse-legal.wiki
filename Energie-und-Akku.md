@@ -1,5 +1,7 @@
 # Energie und Akku
 
+🇬🇧 [English version](Energy-and-Battery)
+
 JourneyPulse passt die Genauigkeit der Ortung an das an, was du gerade tust. Im Stillstand spart die App Strom, beim Fahren oder Navigieren wird die Ortung automatisch genauer.
 
 ## Ortungsmodi

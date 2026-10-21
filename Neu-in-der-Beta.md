@@ -1,5 +1,7 @@
 # Neu in der Beta
 
+🇬🇧 [English version](New-in-the-Beta)
+
 Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version geändert hat: zuerst, woran gerade gearbeitet wird, dann, was die letzte Beta gebracht hat.
 
 | | Version |

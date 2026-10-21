@@ -1,0 +1,67 @@
+# New in the Beta
+
+🇩🇪 [Deutsche Version](Neu-in-der-Beta)
+
+This page lists what has changed compared to the last released version: first what is currently being worked on, then what the latest beta brought.
+
+| | Version |
+|---|---|
+| **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
+| **Latest released beta (TestFlight)** | 4.94 (build 7) |
+| **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
+| **Currently in progress** | 4.95 (build 1) |
+
+> ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
+
+## Currently in progress
+
+For 4.95 (build 1):
+
+- **Offline maps for multiple regions:** Instead of a single Germany tile set, several regions can be downloaded and deleted separately. First up are **DACH** (Germany, Austria, Switzerland, as one set for cross-border routes) and **Tunisia**. The app picks the right set automatically based on location and destination. An already installed Germany set is kept.
+
+## Latest released beta: 4.94 (build 7)
+
+This build has been submitted to Apple for review and will become the new App Store version after approval.
+
+Compared to App Store version 4.91, betas 4.92 to 4.94 brought the following:
+
+### New features
+
+- **CarPlay: "Save place":** The top button in the right-hand map bar saves the current location as a place. A short notice confirms the save or reports that no location is available.
+- **CarPlay: one button for start and stop:** The icon shows what a tap does: end navigation, stop recording or start recording. The turn instruction is back at the top of the screen.
+- **CarPlay: power saving mode (testing):** A new switch under *Settings → CarPlay* reduces the load on iPhone and CarPlay. The map is then flat instead of 3D, and overlays are no longer redrawn every second, only when something changes. It is off by default. It is still open whether warnings and instructions appear just as quickly in the car in power saving mode.
+- **Appointment reminders from the calendar:** Events with a location in the next 48 hours get a departure reminder. The app estimates the travel time from the current location with a traffic forecast, plus a selectable time buffer. The notification arrives 5 to 60 minutes before the calculated departure, names the event, travel time and departure time, and opens the route overview to the event location when tapped. It is delivered as time sensitive and therefore also gets through with an active Focus.
+  - All-day, cancelled and online-only events (Teams, Zoom, links, dial-in numbers) are skipped.
+  - Calendar access is optional: in the intro or under *Settings → Navigation*. Events stay on the device; Apple Maps only receives start and destination for the travel time.
+- **Parking mode:** When recording is running and the iPhone has been stationary for five minutes, the app locates only via Wi-Fi and cellular. GPS is then off, and the screen may lock again despite "Keep display on". As soon as you start walking or driving or the location changes noticeably, full accuracy applies again immediately, without interrupting the trip.
+  - There is no parking mode during route guidance. It can be switched off together with "Automatic accuracy".
+- **Working time straight from the notification:** Long-pressing "Start working time?" or "End working time?" offers "Start/end now", "Use arrival/departure" and "Ignore". A short tap opens the prompt in the app as before.
+
+### Usability
+
+- **Status bar:** The small icons at the top of the Live tab are easier to hit. End navigation, end trip and disconnect or connect OBD now also work with a tap, each with a confirmation. Long press still works as a shortcut.
+- **Live tab:** When you return to the app it only jumps to the Live tab if a trip is running or navigation is active. If you were last in the settings, you stay there.
+- **Banners by importance:** A warning, for example about a speed camera, no longer has to wait behind an info like "Trip started". More important banners immediately push aside less important ones; the pushed-aside banner reappears afterwards.
+- **Navigation without a destination:** Instead of silently doing nothing, the app switches to the "Places" tab and points out that a destination must be chosen first.
+- **Motion permission:** If the "Motion & Fitness" permission is missing, a notice with a direct link to the settings appears once per session.
+- **Deleting trips:** Swipe to delete and "Delete all" now ask for confirmation.
+
+### Fixes
+
+- **Auto-POI:** During a stop while recording, no place was created automatically any more, because parking mode switches off location updates after five minutes. Now the auto-POI is created when parking mode starts, once the configured dwell time has been reached.
+- **CarPlay dashboard:** The Live Activity there shows speed and the next hazard instead of a second maneuver arrow next to the navigation display.
+- **Gaps in the recording:** If no locations arrived for a long time (over 60 seconds in the background, over 90 seconds in the foreground), the app was supposed to request a new location. That never happened; now it works.
+- **Home automation:** The status of the location permission is detected correctly again. Previously the home automation could never be considered ready.
+- **OBD diagnostics:** If writing or resetting a value fails (lock, expert mode, vehicle rolling, Face ID, verification afterwards), the app now names the reason instead of silently ignoring the error.
+- **Live map:** The map computes less while driving, because OBD values and the hazard filter are no longer re-evaluated with every new location.
+- **Live Activity:** After a night at one place, the trip duration when setting off showed the time since midnight (e.g. "7 h 44 min" instead of a quarter of an hour). This is fixed.
+- **Tunnels:** Dead reckoning no longer briefly kicks in when braking without a tunnel. The longer waiting time of 8 seconds now applies as soon as OBD or GPS is below about 20 km/h.
+- **Siri and vehicle beacon:** "Report hazard" via Siri and remembering the parking spot when leaving the vehicle get a fresh location again, instead of giving up after a few seconds without a result.
+
+### English interface
+
+- The intro with all permissions and the permissions overview in the settings are now available in English.
+- The appointment reminder is also available in English.
+- The "Weiter" button is called "Next" in English instead of "Further".
+
+What was new in 4.91 can be found in the release notes on the App Store.

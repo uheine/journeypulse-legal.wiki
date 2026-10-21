@@ -1,5 +1,7 @@
 # Fahrten aufzeichnen
 
+🇬🇧 [English version](Recording-Trips)
+
 JourneyPulse zeichnet deine Strecken als **Fahrten** (in der App auch „Trips“ oder „Aufzeichnungen“) auf. Du startest sie selbst, lässt sie automatisch starten oder nutzt Siri und das Kontrollzentrum. Gespeichert wird alles lokal auf deinem iPhone (siehe [Datenschutz](Datenschutz)).
 
 **Auf dieser Seite:** [Starten und Stoppen](#starten-und-stoppen) · [Automatik](#automatik) · [Verlauf und Fahrtdetails](#verlauf-und-fahrtdetails) · [Fahrtenbuch](#fahrtenbuch) · [Export](#export-und-teilen) · [Tanken und Verbrauch](#tanken-und-verbrauch)

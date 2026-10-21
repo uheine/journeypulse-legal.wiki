@@ -1,29 +1,23 @@
-**JourneyPulse**
+**JourneyPulse** · 🇩🇪 [Deutsch](Home) · 🇬🇧 [English](Home-en)
+
+**Deutsch**
 
 - [Home](Home)
 - [Im App Store laden](https://apps.apple.com/de/app/journeypulse/id6749818889)
 - [Erste Schritte](Erste-Schritte)
 - [Neu in der Beta](Neu-in-der-Beta)
 - [Die Geschichte](Die-Geschichte-von-JourneyPulse)
+- Benutzen: [Fahrten aufzeichnen](Fahrten-aufzeichnen) · [Navigation](Navigation) · [Warnungen](Warnungen) · [CarPlay](CarPlay) · [OBD](OBD) · [Orte und POIs](Orte-und-POIs) · [Offline-Karten](Offline-Karten) · [Hardware-Empfehlungen](Hardware-Empfehlungen)
+- Anpassen: [Energie und Akku](Energie-und-Akku) · [Einstellungen](Einstellungen)
+- Hilfe: [Datenschutz](Datenschutz) · [FAQ](FAQ) · [Bekannte Einschränkungen](Bekannte-Einschränkungen)
 
-**Benutzen**
+**English**
 
-- [Fahrten aufzeichnen](Fahrten-aufzeichnen)
-- [Navigation](Navigation)
-- [Warnungen](Warnungen)
-- [CarPlay](CarPlay)
-- [OBD](OBD)
-- [Orte und POIs](Orte-und-POIs)
-- [Offline-Karten](Offline-Karten)
-- [Hardware-Empfehlungen](Hardware-Empfehlungen)
-
-**Anpassen**
-
-- [Energie und Akku](Energie-und-Akku)
-- [Einstellungen](Einstellungen)
-
-**Hilfe**
-
-- [Datenschutz](Datenschutz)
-- [FAQ](FAQ)
-- [Bekannte Einschränkungen](Bekannte-Einschränkungen)
+- [Home](Home-en)
+- [Get it on the App Store](https://apps.apple.com/app/journeypulse/id6749818889)
+- [Getting Started](Getting-Started)
+- [New in the Beta](New-in-the-Beta)
+- [The Story](The-Story-of-JourneyPulse)
+- Using: [Recording Trips](Recording-Trips) · [Navigation](Navigation-Guide) · [Warnings](Warnings) · [CarPlay](CarPlay-Guide) · [OBD](OBD-Guide) · [Places and POIs](Places-and-POIs) · [Offline Maps](Offline-Maps) · [Hardware Recommendations](Hardware-Recommendations)
+- Customising: [Energy and Battery](Energy-and-Battery) · [Settings](Settings)
+- Help: [Privacy](Privacy) · [FAQ](FAQ-en) · [Known Limitations](Known-Limitations)

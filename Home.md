@@ -1,5 +1,7 @@
 # JourneyPulse
 
+🇬🇧 [English version](Home-en)
+
 **JourneyPulse** ist eine iOS-App für Fahrten, Wege und Navigation. Sie zeichnet deine Strecken auf, führt dich per Sprachansage ans Ziel, warnt vor Gefahrenstellen und arbeitet mit CarPlay zusammen. Deine Bewegungsdaten bleiben auf deinem Gerät.
 
 📲 **[JourneyPulse im App Store laden](https://apps.apple.com/de/app/journeypulse/id6749818889)**

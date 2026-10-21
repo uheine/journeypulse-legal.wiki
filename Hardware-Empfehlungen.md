@@ -1,5 +1,7 @@
 # Hardware-Empfehlungen: Beacons und OBD-Adapter
 
+🇬🇧 [English version](Hardware-Recommendations)
+
 JourneyPulse braucht keine Zusatzhardware. Zwei Funktionen werden mit kleinen Bluetooth-Geräten aber besser: **iBeacons** für die schnellere Fahrterkennung und ein **OBD-Adapter** für Fahrzeugdaten. Diese Seite sagt, worauf du beim Kauf achten solltest.
 
 > ℹ️ **Keine Kaufberatung im engeren Sinn:** Erprobt ist bisher nur ein Teil der genannten Geräte (siehe Kennzeichnung). Herstellernamen sind Beispiele, keine Werbung; JourneyPulse hat mit keinem Hersteller eine Verbindung.

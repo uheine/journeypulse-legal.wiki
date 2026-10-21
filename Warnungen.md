@@ -1,5 +1,7 @@
 # Warnungen
 
+🇬🇧 [English version](Warnings)
+
 JourneyPulse warnt dich unterwegs vor Gefahrenstellen auf deiner Strecke: Stau, Baustellen, Sperrungen, Unfallhäufungen und mehr. Die Warnungen erscheinen im Live-Tab, in [CarPlay](CarPlay) und auf Wunsch als Ton, Sprachansage oder Mitteilung.
 
 ## Warnungen einschalten

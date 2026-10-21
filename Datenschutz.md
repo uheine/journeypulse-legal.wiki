@@ -1,5 +1,7 @@
 # Datenschutz
 
+🇬🇧 [English version](Privacy)
+
 Kurzfassung für Anwender: **Deine Fahrten, Orte und Bewegungsdaten liegen lokal auf deinem Gerät.** JourneyPulse hat kein Nutzerkonto und gibt keine Tracking-, Standort-, Gesundheits- oder Bewegungsdaten an Dritte weiter.
 
 

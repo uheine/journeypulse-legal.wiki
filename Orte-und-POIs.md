@@ -1,5 +1,7 @@
 # Orte und POIs
 
+🇬🇧 [English version](Places-and-POIs)
+
 **POI** steht für „Point of Interest“, also ein Ort, der für dich wichtig ist: Zuhause, Arbeit, ein Kunde, ein Parkplatz. JourneyPulse kennt eigene Orte, findet Orte in deiner Umgebung und kann Orte, an denen du dich länger aufhältst, selbst vorschlagen.
 
 **Auf dieser Seite:** [Gespeicherte Orte](#gespeicherte-orte) · [Suche und Schnellziele](#suche-und-schnellziele) · [Radar](#radar-umgebung) · [Filter](#filter-und-sichtbarkeit) · [Auto-POIs](#auto-pois) · [Beacon-Erkennung](#beacon-erkennung-beta)

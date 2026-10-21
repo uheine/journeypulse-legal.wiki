@@ -1,5 +1,7 @@
 # Navigation
 
+🇬🇧 [English version](Navigation-Guide)
+
 JourneyPulse navigiert dich Schritt für Schritt zum Ziel – mit Sprachansagen, Abbiegehinweisen, Tempolimit-Anzeige und (optional) komplett offline. Die Navigation läuft im **Live**-Tab und in [CarPlay](CarPlay).
 
 ## Navigation starten

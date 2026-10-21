@@ -1,5 +1,7 @@
 # OBD-Adapter und Fahrzeugdaten
 
+🇬🇧 [English version](OBD-Guide)
+
 JourneyPulse kann über einen Bluetooth-OBD-Adapter Daten direkt aus dem Fahrzeug lesen: Geschwindigkeit, Motorwerte, Verbrauch und Fehlercodes. OBD ist **optional**; alle anderen Funktionen laufen auch ohne.
 
 > ⚠️ **Beta:** Der Bereich heißt in der App **OBD-Adapter (Beta)**. Die Adapterprofile und Fahrzeugvorschläge sind noch nicht an allen Fahrzeugen und Adaptern erprobt.

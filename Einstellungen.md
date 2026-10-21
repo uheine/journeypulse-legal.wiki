@@ -1,5 +1,7 @@
 # Einstellungen
 
+🇬🇧 [English version](Settings)
+
 Der Tab **Einstellungen** gliedert sich in acht Gruppen. Jeder Bereich lässt sich aufklappen; es ist immer nur einer gleichzeitig offen.
 
 ## Aufzeichnung und Energie

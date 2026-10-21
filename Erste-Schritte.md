@@ -1,5 +1,7 @@
 # Erste Schritte
 
+🇬🇧 [English version](Getting-Started)
+
 Diese Seite führt dich durch Voraussetzungen, Einrichtung und die Berechtigungen, die JourneyPulse braucht.
 
 ## Voraussetzungen

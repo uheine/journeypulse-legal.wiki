@@ -1,0 +1,70 @@
+# Known Limitations
+
+🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
+
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.94 (build 7).
+
+> ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
+
+## Not yet tested in the car
+
+New in 4.91 (build 7) and 4.92 (build 1), not yet fully tested in the car:
+
+- **Limit announcements to the essentials:** The switch is new. On the motorway the exit is then only announced once shortly before; whether that's enough for changing lanes hasn't been tested.
+- **Tunnels:** The estimate no longer kicks in when stationary and waits longer at low speed. On a trip with build 7 it briefly kicked in once more when braking in an industrial area, because the OBD speed lags behind GPS; since 4.92 (build 1) the slower of the two decides. Whether that's enough has to be shown on a trip.
+- **Turning right-of-way:** The notice flickered in CarPlay every second. It now stays put during short detection dropouts; this hasn't been checked in the car yet.
+- **Tab bar, status card and Live Activity:** The tab bar stays visible outside the Live tab, the status card no longer truncates the distance, and the Live Activity shows the trip duration again. After a night at one place it still showed the time since midnight when setting off; this is fixed in 4.92 (build 1) but not yet confirmed on the device.
+
+New in 4.94 (build 3), not yet tested in the car:
+
+- **Parking mode:** After five minutes stationary during a recording the app switches off GPS and wakes it again via motion detection. How quickly that kicks in when driving off and whether a piece of route is missing at the start has to be shown on a trip.
+- **Location for Siri and vehicle beacon:** "Report hazard" and remembering the parking spot get a fresh location again; not yet confirmed on the device.
+
+New in 4.94 (builds 4 to 7), not yet tested in the car:
+
+- **CarPlay power saving mode:** Whether warnings and instructions appear just as quickly with a flat map and less frequent redrawing is open.
+- **CarPlay map bar:** "Save place" and the combined start/stop button have only been checked in the simulator.
+- **Fetching a location after gaps:** The app requests a new location after 60 or 90 seconds without one; not yet observed on a real trip.
+- **Auto-POI in parking mode:** Covered by automated tests; whether the place is created during a real stop with recording running has to be shown on a trip.
+
+From earlier builds, covered by automated tests but not yet driven in the car:
+
+- **Destination prediction with silent route:** not tested on the device.
+- **Departure time advisor** and notifications for regular trips: not tested on the device. The notification is based on your previous trips, not on current traffic.
+- **Appointment reminders from the calendar:** not tested on the device. The travel time applies to the location at the last planning; how often iOS allows background refresh is up to the system. If you're somewhere else only shortly before departure, you may get the reminder too early or too late. Location texts that Apple Maps can't find get no reminder.
+- **Siri and Control Center:** Shortcuts in German and English; the test on the device is pending. The Control Center toggle replaces the two previous switches and has to be added again.
+- **Location when stationary and after the trip ends:** The app lowers accuracy when stationary and ends location after a trip ends in the background. Whether the track stays gap-free has not yet been checked in the car.
+
+## CarPlay
+
+- A motorway on-ramp is sometimes announced as "turn left/right/left" instead of "follow the on-ramp".
+- iOS determines the width of the turn display. The app can't change it.
+
+See [CarPlay](CarPlay-Guide).
+
+## OBD
+
+- The profile for **vLinker FS/MS** has not yet been checked with real hardware.
+- Access to further control units of older vehicles (K-Line) is **in progress** and not yet usable.
+- Plain-text fault code descriptions: the database of descriptions is still being extended.
+
+See [OBD](OBD-Guide).
+
+## Offline maps
+
+- The tile set for Germany is around **5 GB**. It must be downloaded in the foreground; if you switch apps, the download stops.
+- Without tiles there is no offline routing, no speed limit, no lane guidance and no personal routing.
+- There is only Germany; further countries are not planned for now.
+
+See [Offline Maps](Offline-Maps).
+
+## General
+
+- Background recording needs "Always" location. Closing the app in the app switcher can restrict it. In iOS Low Power Mode the app records with slightly lower accuracy and queries warnings and OBD values less often.
+- The **MCP interface** is beta. It is reachable on the local network but only answers requests with the access token. Don't share the token.
+- Fuel prices require your own Tankerkönig key; the radius search is limited to 25 km on the server side.
+- In-app purchases (tip jar) via Apple are disabled for now. Donations are possible via SumUp, under *Settings → App → Guide & Info → Support the app*.
+
+## Reporting bugs
+
+Via *Settings → App → Send feedback* or by email to apps@uheine.com. See also [FAQ](FAQ-en).

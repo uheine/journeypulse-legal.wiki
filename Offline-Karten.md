@@ -1,5 +1,7 @@
 # Offline-Karten
 
+🇬🇧 [English version](Offline-Maps)
+
 JourneyPulse kann Routen **ohne Mobilfunk** berechnen. Dafür lädst du einmalig einen Kartendatensatz (einen sogenannten **Kachelsatz**) auf dein iPhone. Dieselben Offline-Daten nutzen auch das Tempolimit-Schild, die Spurempfehlung und der Streckenabgleich.
 
 ## Was du dafür brauchst

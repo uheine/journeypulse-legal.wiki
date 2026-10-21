@@ -1,5 +1,7 @@
 # CarPlay
 
+🇬🇧 [English version](CarPlay-Guide)
+
 JourneyPulse läuft auf dem Display deines Fahrzeugs: mit Karte, Routenführung, Warnungen und einem Verbrauchs-/Tempolimit-Overlay. Die App braucht dafür nur eine normale CarPlay-Verbindung (Kabel oder drahtlos), keine zusätzliche Einrichtung im Auto.
 
 ## Einrichten
