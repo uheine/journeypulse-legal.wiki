@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.94 (Build 7) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.95 (Build 1) |
+| **Aktuell in Arbeit** | 4.95 (Build 2) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -18,6 +18,10 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 Für 4.95 (Build 1):
 
 - **Offline-Karten für mehrere Regionen:** Statt eines einzigen Deutschland-Kachelsatzes lässt sich jetzt je Region ein eigener Satz laden, aktualisieren und löschen. Verfügbar sind **DACH** (Deutschland, Österreich, Schweiz, als ein Satz für grenzüberschreitende Routen, ca. 6,6 GB) und **Tunesien** (ca. 170 MB); USA folgt. Die App wählt den passenden Satz automatisch nach Standort und Ziel, außerhalb aller Gebiete routet Apple Maps. Ein schon installierter Deutschland-Satz bleibt erhalten und erscheint unter DACH. Details: [Offline-Karten](Offline-Karten). Auf dem Gerät noch nicht erprobt.
+
+Für 4.95 (Build 2):
+
+- **Absturz beim Auswerten behoben:** „Jetzt auswerten“ im persönlichen Routing brachte die App zum Absturz, sobald der DACH-Satz installiert war — die 6,6 GB große Datei passte nicht in den Adressraum, den iOS einer App standardmäßig zugesteht. Die App darf große Kachelsätze jetzt vollständig einbinden; das betraf ebenso Offline-Routing, Spurempfehlung und Tempolimit über DACH. Auf dem Gerät bestätigt.
 
 ## Letzte veröffentlichte Beta: 4.94 (Build 7)
 

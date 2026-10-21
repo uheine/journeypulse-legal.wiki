@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.94 (build 7) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.95 (build 1) |
+| **Currently in progress** | 4.95 (build 2) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -18,6 +18,10 @@ This page lists what has changed compared to the last released version: first wh
 For 4.95 (build 1):
 
 - **Offline maps for multiple regions:** Instead of a single Germany tile set, each region now has its own set that can be downloaded, updated and deleted. Available are **DACH** (Germany, Austria, Switzerland, as one set for cross-border routes, approx. 6.6 GB) and **Tunisia** (approx. 170 MB); USA will follow. The app picks the right set automatically based on location and destination; outside all areas Apple Maps calculates the route. An already installed Germany set is kept and appears under DACH. Details: [Offline Maps](Offline-Maps). Not yet tested on the device.
+
+For 4.95 (build 2):
+
+- **Crash when analysing fixed:** "Analyze now" in personal routing crashed the app as soon as the DACH set was installed — the 6.6 GB file did not fit into the address space iOS grants an app by default. The app may now map large tile sets completely; this also affected offline routing, lane guidance and speed limits across DACH. Confirmed on the device.
 
 ## Latest released beta: 4.94 (build 7)
 
