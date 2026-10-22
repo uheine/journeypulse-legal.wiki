@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 3) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.95 (Build 4) |
+| **Aktuell in Arbeit** | 4.95 (Build 4 und 5) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -19,6 +19,12 @@ Für 4.95 (Build 4):
 
 - **Sicherung in iCloud und Wiederherstellung:** Unter *Einstellungen* sichert „In iCloud sichern“ Fahrten mit allen Punkten, Orte, Fahrtenbuch, Arbeitszeiten, OBD-Daten und alle Einstellungen in deinem iCloud Drive; eine neue Sicherung ersetzt die vorherige. „Aus iCloud wiederherstellen“ holt alles nach einer Neuinstallation oder auf einem neuen iPhone zurück, danach die App einmal neu starten. Die bisherige iCloud-Synchronisierung entfällt. Durch automatische Tests abgedeckt, auf dem Gerät noch nicht erprobt.
 - **Einstellungen:** Stehen zwei Schaltflächen in einer Zeile, löst ein Tipp nur noch die getippte aus. Bisher konnte etwa „Aktualisieren“ bei den Offline-Karten die Löschabfrage öffnen oder „In iCloud sichern“ die Wiederherstellung.
+
+Für 4.95 (Build 5):
+
+- **Ruhigere Aufzeichnung zuhause:** Mit *Lückenlos aufzeichnen* entsteht keine Mini-„Fahrt“ mit 0 m mehr zwischen den „Zuhause“-Abschnitten, wenn Geofence oder Heim-Beacon kurz ein Verlassen melden, obwohl das iPhone liegen bleibt. Eine Fahrt beginnt erst, wenn eine genaue Position klar außerhalb des Heim-Radius liegt. Auf dem Gerät noch nicht erprobt.
+- **KI-Zusammenfassung einer Fahrt:** sachlicher Stil, Zahlen werden unverändert übernommen, keine erfundenen Angaben mehr. Kurze Fußwege zählen als Aufenthalt, besuchte Orte erscheinen mit Dauer.
+- **Neue Logo-Animation** beim Start; bei „Bewegung reduzieren“ nur ruhiges Ein- und Ausblenden.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 3)
 

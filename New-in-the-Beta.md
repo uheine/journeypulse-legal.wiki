@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 3) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.95 (build 4) |
+| **Currently in progress** | 4.95 (builds 4 and 5) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -19,6 +19,12 @@ For 4.95 (build 4):
 
 - **iCloud backup and restore:** Under *Settings*, "Back up to iCloud" stores trips with all points, places, logbook, working times, OBD data and all settings in your iCloud Drive; a new backup replaces the previous one. "Restore from iCloud" brings everything back after a reinstall or on a new iPhone; restart the app once afterwards. The previous iCloud sync is removed. Covered by automated tests, not yet tested on the device.
 - **Settings:** When two buttons share a row, a tap now only triggers the one tapped. Previously, for example, "Update" in offline maps could open the delete prompt, or "Back up to iCloud" could open the restore.
+
+For 4.95 (build 5):
+
+- **Calmer recording at home:** With *Record without gaps*, no more tiny 0 m "trips" appear between the "Home" sections when the geofence or home beacon briefly reports leaving while the iPhone stays put. A trip now only starts once an accurate position is clearly outside the home radius. Not yet tested on the device.
+- **AI trip summary:** factual style, numbers are taken over unchanged, no more invented details. Short walks count as a stay, visited places appear with their duration.
+- **New logo animation** at launch; with "Reduce Motion" only a calm fade in and out.
 
 ## Latest released beta: 4.95 (build 3)
 

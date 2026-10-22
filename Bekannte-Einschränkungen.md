@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.95 (Build 3).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.95 (Build 5).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -34,6 +34,10 @@ Neu in 4.95 (Build 1 bis 3), noch nicht im Fahrzeug erprobt:
 Neu in 4.95 (Build 4), noch nicht auf dem Gerät erprobt:
 
 - **Sicherung in iCloud und Wiederherstellung:** durch automatische Tests abgedeckt, mit echtem iCloud Drive und einer Neuinstallation noch nicht geprüft. Nach dem Wiederherstellen muss die App einmal neu gestartet werden.
+
+Neu in 4.95 (Build 5), noch nicht auf dem Gerät erprobt:
+
+- **Lückenlose Aufzeichnung zuhause:** Ein Verlassen des Heim-Bereichs gilt erst, wenn eine genaue Position klar außerhalb des Radius liegt. Dadurch beginnt eine echte Fahrt etwas später, meist wenige Sekunden nach dem Verlassen. Bereits gespeicherte Mini-Fahrten bleiben erhalten und lassen sich per Wischen löschen.
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 

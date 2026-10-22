@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.95 (build 3).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.95 (build 5).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -35,6 +35,10 @@ New in 4.95 (builds 1 to 3), not yet tested in the car:
 New in 4.95 (build 4), not yet tested on the device:
 
 - **iCloud backup and restore:** covered by automated tests, not yet checked with a real iCloud Drive and a reinstall. After restoring, the app must be restarted once.
+
+New in 4.95 (build 5), not yet tested on the device:
+
+- **Recording without gaps at home:** Leaving the home area only counts once an accurate position is clearly outside the radius. A real trip therefore starts slightly later, usually a few seconds after leaving. Tiny trips already saved remain and can be deleted by swiping.
 
 From earlier builds, covered by automated tests but not yet driven in the car:
 
