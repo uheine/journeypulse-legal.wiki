@@ -42,7 +42,7 @@ Details: [Places and POIs](Places-and-POIs).
 
 ## Data and backup
 
-- **iCloud Sync:** optional sync; shows when it last synced.
+- **iCloud backup (from 4.95 build 4):** "Back up to iCloud" stores a backup of all data (trips with points, places, logbook, working times, OBD data, settings) in your iCloud Drive; a new one replaces the previous one. "Restore from iCloud" brings it back after a reinstall; restart the app once afterwards. The date of the last backup is shown. Replaces the former iCloud sync.
 - **Back up data / Import:** export and import of places (JSON), trips (JSON, GPX), all data (JSON) and working times (CSV). A snapshot export is intended for the Mac evaluation tool "JourneyPulse Analyzer".
 
 ## Vehicle and interfaces

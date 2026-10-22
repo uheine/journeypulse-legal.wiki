@@ -18,7 +18,7 @@ Die verbindliche Erklärung steht in der [Datenschutzerklärung](https://uheine.
 | Fahrtenbuch, Tankungen, Arbeitszeiten, OBD-Daten | Lokal auf dem iPhone |
 | Einstellungen | Lokal auf dem iPhone |
 | Backup und Export | Nur, wenn du sie bewusst startest |
-| iCloud-Sync (Fahrten und Orte) | Nur, wenn du ihn aktivierst |
+| iCloud-Sicherung (alle Daten, in deinem iCloud Drive) | Nur, wenn du sicherst |
 | Feedback und Meldungen | Per E-Mail an den Entwickler, nur wenn du sie selbst absendest |
 
 Die Sprachfunktion verarbeitet deine Ansage nur während des Sprachstarts. Kontakte werden nur für Namensziele herangezogen, Kalendertermine nur für Termin-Erinnerungen und nur auf dem Gerät, Health-Daten nur lesend und nur, wenn du es erlaubst.

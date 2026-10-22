@@ -31,9 +31,9 @@ Neu in 4.95 (Build 1 bis 3), noch nicht im Fahrzeug erprobt:
 - **Offline-Karten DACH und Tunesien:** Laden, Aktualisieren und automatische Wahl des Satzes sind auf dem Gerät noch nicht vollständig erprobt; der Tunesien-Satz ist noch nicht vor Ort gefahren.
 - **Overpass-Ausfälle und beschädigte Kachelarchive:** durch automatische Tests abgedeckt, im Alltag noch nicht beobachtet.
 
-In Arbeit, noch nicht im Build:
+Neu in 4.95 (Build 4), noch nicht auf dem Gerät erprobt:
 
-- **Sicherung in iCloud und Wiederherstellung:** löst die bisherige Synchronisierung ab.
+- **Sicherung in iCloud und Wiederherstellung:** durch automatische Tests abgedeckt, mit echtem iCloud Drive und einer Neuinstallation noch nicht geprüft. Nach dem Wiederherstellen muss die App einmal neu gestartet werden.
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 

@@ -16,7 +16,7 @@ The binding statement is the [privacy policy](https://uheine.github.io/journeypu
 | Logbook, refuelling records, working times, OBD data | Locally on the iPhone |
 | Settings | Locally on the iPhone |
 | Backup and export | Only when you deliberately start them |
-| iCloud sync (trips and places) | Only if you enable it |
+| iCloud backup (all data, in your iCloud Drive) | Only when you back up |
 | Feedback and reports | By email to the developer, only when you send them yourself |
 
 The voice feature only processes what you say during voice start. Contacts are only used for name destinations, calendar events only for appointment reminders and only on the device, health data only read-only and only if you allow it.

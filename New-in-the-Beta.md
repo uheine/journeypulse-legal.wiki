@@ -15,7 +15,9 @@ This page lists what has changed compared to the last released version: first wh
 
 ## Currently in progress
 
-- **iCloud backup and restore:** Under *Settings* all data (settings, trips, places and POIs, logbook, working times) can be backed up to iCloud and restored after a reinstall or on a new iPhone. This replaces the previous sync. Still in development, not included in the build.
+For 4.95 (build 4):
+
+- **iCloud backup and restore:** Under *Settings*, "Back up to iCloud" stores trips with all points, places, logbook, working times, OBD data and all settings in your iCloud Drive; a new backup replaces the previous one. "Restore from iCloud" brings everything back after a reinstall or on a new iPhone; restart the app once afterwards. The previous iCloud sync is removed. Covered by automated tests, not yet tested on the device.
 
 ## Latest released beta: 4.95 (build 3)
 

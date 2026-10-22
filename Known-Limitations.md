@@ -32,9 +32,9 @@ New in 4.95 (builds 1 to 3), not yet tested in the car:
 - **Offline maps DACH and Tunisia:** Downloading, updating and automatic choice of the set have not yet been fully tested on the device; the Tunisia set has not yet been driven on site.
 - **Overpass outages and damaged tile archives:** covered by automated tests, not yet observed in everyday use.
 
-In progress, not yet in the build:
+New in 4.95 (build 4), not yet tested on the device:
 
-- **iCloud backup and restore:** replaces the previous sync.
+- **iCloud backup and restore:** covered by automated tests, not yet checked with a real iCloud Drive and a reinstall. After restoring, the app must be restarted once.
 
 From earlier builds, covered by automated tests but not yet driven in the car:
 

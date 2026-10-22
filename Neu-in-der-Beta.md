@@ -15,7 +15,9 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 
 ## Aktuell in Arbeit
 
-- **Sicherung in iCloud und Wiederherstellung:** Unter *Einstellungen* lassen sich alle Daten (Einstellungen, Fahrten, Orte und POIs, Fahrtenbuch, Arbeitszeiten) in iCloud sichern und nach einer Neuinstallation oder auf einem neuen iPhone wiederherstellen. Das ersetzt die bisherige Synchronisierung. Noch in Entwicklung, nicht im Build enthalten.
+Für 4.95 (Build 4):
+
+- **Sicherung in iCloud und Wiederherstellung:** Unter *Einstellungen* sichert „In iCloud sichern“ Fahrten mit allen Punkten, Orte, Fahrtenbuch, Arbeitszeiten, OBD-Daten und alle Einstellungen in deinem iCloud Drive; eine neue Sicherung ersetzt die vorherige. „Aus iCloud wiederherstellen“ holt alles nach einer Neuinstallation oder auf einem neuen iPhone zurück, danach die App einmal neu starten. Die bisherige iCloud-Synchronisierung entfällt. Durch automatische Tests abgedeckt, auf dem Gerät noch nicht erprobt.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 3)
 
