@@ -18,6 +18,7 @@ This page lists what has changed compared to the last released version: first wh
 For 4.95 (build 4):
 
 - **iCloud backup and restore:** Under *Settings*, "Back up to iCloud" stores trips with all points, places, logbook, working times, OBD data and all settings in your iCloud Drive; a new backup replaces the previous one. "Restore from iCloud" brings everything back after a reinstall or on a new iPhone; restart the app once afterwards. The previous iCloud sync is removed. Covered by automated tests, not yet tested on the device.
+- **Settings:** When two buttons share a row, a tap now only triggers the one tapped. Previously, for example, "Update" in offline maps could open the delete prompt, or "Back up to iCloud" could open the restore.
 
 ## Latest released beta: 4.95 (build 3)
 

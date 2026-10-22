@@ -18,6 +18,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 Für 4.95 (Build 4):
 
 - **Sicherung in iCloud und Wiederherstellung:** Unter *Einstellungen* sichert „In iCloud sichern“ Fahrten mit allen Punkten, Orte, Fahrtenbuch, Arbeitszeiten, OBD-Daten und alle Einstellungen in deinem iCloud Drive; eine neue Sicherung ersetzt die vorherige. „Aus iCloud wiederherstellen“ holt alles nach einer Neuinstallation oder auf einem neuen iPhone zurück, danach die App einmal neu starten. Die bisherige iCloud-Synchronisierung entfällt. Durch automatische Tests abgedeckt, auf dem Gerät noch nicht erprobt.
+- **Einstellungen:** Stehen zwei Schaltflächen in einer Zeile, löst ein Tipp nur noch die getippte aus. Bisher konnte etwa „Aktualisieren“ bei den Offline-Karten die Löschabfrage öffnen oder „In iCloud sichern“ die Wiederherstellung.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 3)
 
