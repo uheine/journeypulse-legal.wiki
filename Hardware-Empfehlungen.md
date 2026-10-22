@@ -15,7 +15,7 @@ Wozu sie dienen, steht unter [Orte und POIs › Beacon-Erkennung](Orte-und-POIs#
 ### Das muss der Beacon können
 
 - **iBeacon-Format** (Apples Standard). Beacons, die nur Eddystone oder ein eigenes Herstellerformat senden, erkennt iOS im Hintergrund nicht.
-- **UUID, Major und Minor frei einstellbar**, meist über die App des Herstellers. JourneyPulse erwartet bei beiden Beacons **Major 5 und Minor 6**. Die UUID trägst du in der App ein (**Einstellungen › Automatik zu Hause › Beacon-UUIDs**). Ein Beacon mit anderer Major- oder Minor-Nummer bleibt unsichtbar, auch wenn die UUID stimmt.
+- **UUID, Major und Minor frei einstellbar**, meist über die App des Herstellers. JourneyPulse erwartet bei beiden Beacons **Major 5 und Minor 6**. Die UUID trägst du in der App ein (**Einstellungen › Automatik zu Hause**, Feld „UUID“ unter dem jeweiligen Beacon-Schalter). Ein Beacon mit anderer Major- oder Minor-Nummer bleibt unsichtbar, auch wenn die UUID stimmt.
 - **Eigene UUID je Beacon:** Fahrzeug und Zuhause brauchen unterschiedliche UUIDs. Die vorbelegten Werte sind die verbreiteten Beispiel-UUIDs vieler Hersteller; wer sie ändert, vermeidet Verwechslungen mit fremden Beacons in der Nachbarschaft.
 - **Sendeintervall einstellbar:** Etwa 300 bis 1000 Millisekunden sind ein guter Mittelweg. Kürzere Intervalle melden sich etwas schneller, leeren die Batterie aber stärker.
 - **Sendeleistung einstellbar:** Im Auto reicht eine niedrige Stufe; der Beacon soll nur im und direkt am Fahrzeug zu sehen sein, nicht in der Wohnung nebenan.

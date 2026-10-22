@@ -24,7 +24,8 @@ For 4.95 (build 5):
 
 - **Calmer recording at home:** With *Record without gaps*, no more tiny 0 m "trips" appear between the "Home" sections when the geofence or home beacon briefly reports leaving while the iPhone stays put. A trip now only starts once an accurate position is clearly outside the home radius. Not yet tested on the device.
 - **AI trip summary:** factual style, numbers are taken over unchanged, no more invented details. Short walks count as a stay, visited places appear with their duration.
-- **New logo animation** at launch; with "Reduce Motion" only a calm fade in and out.
+- **New logo animation** at launch; with "Reduce Motion" only a calm fade in and out. *Settings › About › View logo* plays it and lets you replay it.
+- **Beacon UUIDs:** The UUID now sits directly below *Vehicle beacon* or *Home beacon* and only appears while that switch is on.
 
 ## Latest released beta: 4.95 (build 3)
 

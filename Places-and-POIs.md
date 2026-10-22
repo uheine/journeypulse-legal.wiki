@@ -64,7 +64,7 @@ With two small iBeacon transmitters (one in the vehicle, one at home) JourneyPul
 
 - **Vehicle beacon:** When detected in the car, the trip counts as a car trip for sure; it starts when you drive off and ends when you get out; the parking spot is remembered.
 - **Home beacon:** A second trigger besides the area around "Home"; usually reports arrival faster and without standstill time.
-- **Beacon UUIDs:** Enter the identifiers of your beacons there. Both beacons must be set to **major 5 and minor 6**.
+- **Beacon UUIDs:** Enter the identifier in the "UUID" field directly below the respective beacon switch; it appears once the switch is on. Both beacons must be set to **major 5 and minor 6**.
 
 Which beacons are suitable is described under [Hardware Recommendations](Hardware-Recommendations#ibeacons).
 

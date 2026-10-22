@@ -15,7 +15,7 @@ What they're for is described under [Places and POIs › Beacon detection](Place
 ### What the beacon must support
 
 - **iBeacon format** (Apple's standard). Beacons that only send Eddystone or a proprietary format are not detected by iOS in the background.
-- **Freely configurable UUID, major and minor**, usually via the manufacturer's app. JourneyPulse expects **major 5 and minor 6** for both beacons. You enter the UUID in the app (**Settings › Home automation › Beacon UUIDs**). A beacon with a different major or minor number stays invisible, even if the UUID is correct.
+- **Freely configurable UUID, major and minor**, usually via the manufacturer's app. JourneyPulse expects **major 5 and minor 6** for both beacons. You enter the UUID in the app (**Settings › Home automation**, "UUID" field below the respective beacon switch). A beacon with a different major or minor number stays invisible, even if the UUID is correct.
 - **Own UUID per beacon:** vehicle and home need different UUIDs. The pre-set values are the common example UUIDs of many manufacturers; changing them avoids confusion with other beacons in the neighbourhood.
 - **Adjustable advertising interval:** about 300 to 1000 milliseconds is a good compromise. Shorter intervals report slightly faster but drain the battery more.
 - **Adjustable transmit power:** in the car a low level is enough; the beacon should only be visible in and right next to the vehicle, not in the flat next door.

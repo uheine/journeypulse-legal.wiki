@@ -24,7 +24,8 @@ Für 4.95 (Build 5):
 
 - **Ruhigere Aufzeichnung zuhause:** Mit *Lückenlos aufzeichnen* entsteht keine Mini-„Fahrt“ mit 0 m mehr zwischen den „Zuhause“-Abschnitten, wenn Geofence oder Heim-Beacon kurz ein Verlassen melden, obwohl das iPhone liegen bleibt. Eine Fahrt beginnt erst, wenn eine genaue Position klar außerhalb des Heim-Radius liegt. Auf dem Gerät noch nicht erprobt.
 - **KI-Zusammenfassung einer Fahrt:** sachlicher Stil, Zahlen werden unverändert übernommen, keine erfundenen Angaben mehr. Kurze Fußwege zählen als Aufenthalt, besuchte Orte erscheinen mit Dauer.
-- **Neue Logo-Animation** beim Start; bei „Bewegung reduzieren“ nur ruhiges Ein- und Ausblenden.
+- **Neue Logo-Animation** beim Start; bei „Bewegung reduzieren“ nur ruhiges Ein- und Ausblenden. *Einstellungen › Über › Logo ansehen* spielt sie ab und lässt sie wiederholen.
+- **Beacon-UUIDs:** Die UUID steht jetzt direkt unter *Fahrzeug-Beacon* bzw. *Heim-Beacon* und erscheint nur, solange der Schalter an ist.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 3)
 

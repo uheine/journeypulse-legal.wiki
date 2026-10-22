@@ -64,7 +64,7 @@ Mit zwei kleinen iBeacon-Sendern (einer im Fahrzeug, einer in der Wohnung) kann 
 
 - **Fahrzeug-Beacon:** Im Auto erkannt gilt die Fahrt sicher als Autofahrt, sie startet beim Losfahren und endet beim Aussteigen; der Parkplatz wird gemerkt.
 - **Heim-Beacon:** Zweiter Auslöser neben dem Bereich um „Zuhause“, meldet die Ankunft meist schneller und ohne Standzeit.
-- **Beacon-UUIDs:** Die Kennungen deiner Beacons trägst du dort ein. Beide Beacons müssen auf **Major 5 und Minor 6** eingestellt sein.
+- **Beacon-UUIDs:** Die Kennung trägst du im Feld „UUID“ direkt unter dem jeweiligen Beacon-Schalter ein; es erscheint, sobald der Schalter an ist. Beide Beacons müssen auf **Major 5 und Minor 6** eingestellt sein.
 
 Welche Beacons sich eignen, steht unter [Hardware-Empfehlungen](Hardware-Empfehlungen#ibeacons).
 
