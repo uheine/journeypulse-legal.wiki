@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.94 (build 7).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.95 (build 3).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -26,6 +26,15 @@ New in 4.94 (builds 4 to 7), not yet tested in the car:
 - **CarPlay map bar:** "Save place" and the combined start/stop button have only been checked in the simulator.
 - **Fetching a location after gaps:** The app requests a new location after 60 or 90 seconds without one; not yet observed on a real trip.
 - **Auto-POI in parking mode:** Covered by automated tests; whether the place is created during a real stop with recording running has to be shown on a trip.
+
+New in 4.95 (builds 1 to 3), not yet tested in the car:
+
+- **Offline maps DACH and Tunisia:** Downloading, updating and automatic choice of the set have not yet been fully tested on the device; the Tunisia set has not yet been driven on site.
+- **Overpass outages and damaged tile archives:** covered by automated tests, not yet observed in everyday use.
+
+In progress, not yet in the build:
+
+- **iCloud backup and restore:** replaces the previous sync.
 
 From earlier builds, covered by automated tests but not yet driven in the car:
 

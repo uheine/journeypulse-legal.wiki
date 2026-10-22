@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.94 (Build 7).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.95 (Build 3).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -25,6 +25,15 @@ Neu in 4.94 (Build 4 bis 7), noch nicht im Fahrzeug erprobt:
 - **CarPlay-Kartenleiste:** „Ort merken“ und der gemeinsame Start-/Stopp-Knopf sind nur im Simulator geprüft.
 - **Nachholen des Standorts bei Lücken:** Die App holt nach 60 bzw. 90 Sekunden ohne Standort gezielt einen neuen; auf einer echten Fahrt noch nicht beobachtet.
 - **Auto-POI im Parkmodus:** Durch automatische Tests abgedeckt; ob der Ort bei einem echten Halt mit laufender Aufzeichnung entsteht, muss eine Fahrt zeigen.
+
+Neu in 4.95 (Build 1 bis 3), noch nicht im Fahrzeug erprobt:
+
+- **Offline-Karten DACH und Tunesien:** Laden, Aktualisieren und automatische Wahl des Satzes sind auf dem Gerät noch nicht vollständig erprobt; der Tunesien-Satz ist noch nicht vor Ort gefahren.
+- **Overpass-Ausfälle und beschädigte Kachelarchive:** durch automatische Tests abgedeckt, im Alltag noch nicht beobachtet.
+
+In Arbeit, noch nicht im Build:
+
+- **Sicherung in iCloud und Wiederherstellung:** löst die bisherige Synchronisierung ab.
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 

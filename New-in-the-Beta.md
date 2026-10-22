@@ -7,13 +7,19 @@ This page lists what has changed compared to the last released version: first wh
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
-| **Latest released beta (TestFlight)** | 4.94 (build 7) |
+| **Latest released beta (TestFlight)** | 4.95 (build 3) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.95 (build 3) |
+| **Currently in progress** | 4.95 (build 4) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
 ## Currently in progress
+
+- **iCloud backup and restore:** Under *Settings* all data (settings, trips, places and POIs, logbook, working times) can be backed up to iCloud and restored after a reinstall or on a new iPhone. This replaces the previous sync. Still in development, not included in the build.
+
+## Latest released beta: 4.95 (build 3)
+
+Compared to 4.94 (build 7), betas 4.95 (builds 1 to 3) brought the following.
 
 For 4.95 (build 1):
 
@@ -31,7 +37,7 @@ For 4.95 (build 3):
 
 Not yet tested on the device.
 
-## Latest released beta: 4.94 (build 7)
+## In review at Apple: 4.94 (build 7)
 
 This build has been submitted to Apple for review and will become the new App Store version after approval.
 
