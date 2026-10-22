@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 3) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.95 (Build 4 und 5) |
+| **Aktuell in Arbeit** | 4.95 (Build 4 bis 6) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -26,6 +26,13 @@ Für 4.95 (Build 5):
 - **KI-Zusammenfassung einer Fahrt:** sachlicher Stil, Zahlen werden unverändert übernommen, keine erfundenen Angaben mehr. Kurze Fußwege zählen als Aufenthalt, besuchte Orte erscheinen mit Dauer.
 - **Neue Logo-Animation** beim Start; bei „Bewegung reduzieren“ nur ruhiges Ein- und Ausblenden. *Einstellungen › Über › Logo ansehen* spielt sie ab und lässt sie wiederholen.
 - **Beacon-UUIDs:** Die UUID steht jetzt direkt unter *Fahrzeug-Beacon* bzw. *Heim-Beacon* und erscheint nur, solange der Schalter an ist.
+
+Für 4.95 (Build 6):
+
+- **CarPlay-Neuverbindung:** Trennt sich CarPlay zwischendurch und verbindet sich wieder, laufen Ansagen und Musik danach normal weiter. Bisher konnte die Wiedergabe nach der ersten Ansage stehen bleiben.
+- **Audioausgabe-Profile:** Unter *Einstellungen › Sprachausgabe › Audioausgabe* stehen neben „Automatisch“ (wie bisher) zwei neue Profile: **iPhone-Lautsprecher** spielt Ansagen immer über das iPhone, auch bei verbundenem Auto oder Kopfhörer, mit eigener Ansagelautstärke. **Freisprecheinrichtung** nutzt den Sprachkanal der Freisprechanlage wie ein Telefonat; eine einstellbare Pause (0–5 s) vor jeder Ansage gibt der Verbindung Zeit, damit der Anfang nicht verloren geht.
+
+Im Fahrzeug noch nicht erprobt.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 3)
 

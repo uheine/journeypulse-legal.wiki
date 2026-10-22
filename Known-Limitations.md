@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.95 (build 5).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.95 (build 6).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -39,6 +39,11 @@ New in 4.95 (build 4), not yet tested on the device:
 New in 4.95 (build 5), not yet tested on the device:
 
 - **Recording without gaps at home:** Leaving the home area only counts once an accurate position is clearly outside the radius. A real trip therefore starts slightly later, usually a few seconds after leaving. Tiny trips already saved remain and can be deleted by swiping.
+
+New in 4.95 (build 6), not yet tested in the car:
+
+- **CarPlay reconnect:** The fix for playback stopping after the first announcement can't be reproduced by automated tests and has to prove itself on a drive with a dropped connection.
+- **Audio output profiles:** How well "iPhone speaker" takes effect with CarPlay connected, and how long a pause your hands-free system needs, depends on the vehicle. If the beginning of an announcement is cut off, increase the pause.
 
 From earlier builds, covered by automated tests but not yet driven in the car:
 

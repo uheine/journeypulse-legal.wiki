@@ -61,7 +61,7 @@ Der Kalenderzugriff ist optional. Du erteilst ihn im Intro oder beim Einschalten
 - **Kurvenwarnung:** Vor scharfen Kurven außerorts gibt es eine Warnung („Achtung, scharfe Kurve rechts“). Innerorts, im Kreisverkehr und bei normalen Abbiegungen bleibt sie stumm.
 - **Ansagen auf das Nötigste beschränken:** Mit diesem Schalter spricht die App nur noch die Abbiegeanweisung direkt vor dem Manöver und abknickende Vorfahrten. Vorankündigungen, Kurvenwarnungen, Gefahren entlang der Route und der Hinweis auf eine Neuberechnung bleiben stumm; Banner und Anzeige ändern sich nicht. Der Schalter ist standardmäßig aus.
 - Stimme, Sprachstil und Kurvenwarnungen stellst du unter **Einstellungen → Navigation & Ansagen → Sprachausgabe** ein. Wählst du eine englische Stimme, kommen auch die Ansagen auf Englisch – Abbiegehinweise ebenso wie Gefahren-, Tank- und Wetteransagen.
-- Die Audio-Verbindung über Bluetooth und CarPlay wird warmgehalten, damit auch die erste Ansage nach längerer Stille hörbar ist. Laufende Musik wird nur kurz während einer Ansage leiser.
+- Die Audio-Verbindung über Bluetooth und CarPlay wird warmgehalten, damit auch die erste Ansage nach längerer Stille hörbar ist. Laufende Musik wird nur kurz während einer Ansage leiser. Unter **Audioausgabe** lassen sich Ansagen fest auf den iPhone-Lautsprecher oder auf die Freisprecheinrichtung legen.
 
 Weichst du dauerhaft von der Route ab, berechnet die App sie neu und sagt das kurz an („Route wird neu berechnet“). Der Positionspfeil bleibt dabei auf der Route, statt bei jedem ungenauen GPS-Punkt daneben zu springen – erst bei echter Abweichung zeigt die Karte wieder deine rohe Position.
 

@@ -61,7 +61,7 @@ Calendar access is optional. You grant it in the intro or when switching on the 
 - **Bend warning:** Before sharp bends outside towns there is a warning ("Caution, sharp bend to the right"). In towns, in roundabouts and at normal turns it stays silent.
 - **Limit announcements to the essentials:** With this switch the app only speaks the turn instruction right before the maneuver and turning right-of-way roads. Advance notices, bend warnings, hazards along the route and the rerouting notice stay silent; banners and display don't change. The switch is off by default.
 - Voice, speaking style and bend warnings are set under **Settings → Navigation & Announcements → Voice output**. If you choose an English voice, the announcements are in English too — turn instructions as well as hazard, fuel and weather announcements.
-- The audio connection via Bluetooth and CarPlay is kept warm so that even the first announcement after a long silence is audible. Music playing is only lowered briefly during an announcement.
+- The audio connection via Bluetooth and CarPlay is kept warm so that even the first announcement after a long silence is audible. Music playing is only lowered briefly during an announcement. Under **Audio output** you can route announcements to the iPhone speaker or the hands-free kit instead.
 
 If you permanently leave the route, the app recalculates it and briefly announces this ("Recalculating route"). The position arrow stays on the route instead of jumping beside it with every inaccurate GPS point — only on a real deviation does the map show your raw position again.
 

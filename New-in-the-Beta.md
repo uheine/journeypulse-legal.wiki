@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 3) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.95 (builds 4 and 5) |
+| **Currently in progress** | 4.95 (builds 4 to 6) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -26,6 +26,13 @@ For 4.95 (build 5):
 - **AI trip summary:** factual style, numbers are taken over unchanged, no more invented details. Short walks count as a stay, visited places appear with their duration.
 - **New logo animation** at launch; with "Reduce Motion" only a calm fade in and out. *Settings › About › View logo* plays it and lets you replay it.
 - **Beacon UUIDs:** The UUID now sits directly below *Vehicle beacon* or *Home beacon* and only appears while that switch is on.
+
+For 4.95 (build 6):
+
+- **CarPlay reconnect:** If CarPlay disconnects and reconnects during a drive, announcements and music now carry on normally. Previously playback could stop after the first announcement.
+- **Audio output profiles:** Under *Settings › Voice output › Audio output* there are two new profiles next to "Automatic" (as before): **iPhone speaker** always plays announcements from the iPhone, even with a car or headphones connected, with its own announcement volume. **Hands-free kit** uses the hands-free system's voice channel like a phone call; an adjustable pause (0–5 s) before each announcement gives the connection time so the beginning isn't lost.
+
+Not yet tested in the car.
 
 ## Latest released beta: 4.95 (build 3)
 
