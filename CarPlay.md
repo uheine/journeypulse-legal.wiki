@@ -11,8 +11,6 @@ Die Einstellungen findest du in der App unter **Einstellungen › CarPlay**:
 | Einstellung | Bedeutung |
 |---|---|
 | **CarPlay aktivieren** | Aus: CarPlay bleibt verbunden, zeigt aber nur einen Hinweisbildschirm. |
-| **Beim Verbinden Modus auswählen** | Fragt bei jeder Verbindung, ob Karte oder Widget gezeigt werden soll. |
-| **Modus** (Karte / Widget) | *Karte* zeigt Route, aktuellen Track, Warnungen und Status-Overlay. *Widget* zeigt das kompakte JourneyPulse-Widget. Bei aktivierter Nachfrage gilt der Modus als Standard. |
 | **Trip Start/Stop** | Schaltflächen zum Starten und Beenden einer Aufzeichnung in CarPlay. |
 | **POI speichern** | Erlaubt das Speichern eines Ortes aus CarPlay. |
 | **Hazard melden** | Erlaubt das Melden einer Gefahrenstelle aus CarPlay. |
@@ -36,7 +34,7 @@ Die Einstellungen findest du in der App unter **Einstellungen › CarPlay**:
 
 ## Gefahr melden
 
-Tippe in der Kartenansicht auf das Warndreieck. Es öffnet eine Liste mit diesen Typen: Blitzer, Stau, Verkehrsberuhigung, Baustelle, Sperrung, Unfallhäufung, Sonstiges. Der zuletzt gemeldete Typ steht oben, weil oft dasselbe mehrfach gemeldet wird. Im Widget-Modus heißt die Schaltfläche **Hazard melden**.
+Tippe in der Kartenansicht auf das Warndreieck. Es öffnet eine Liste mit diesen Typen: Blitzer, Stau, Verkehrsberuhigung, Baustelle, Sperrung, Unfallhäufung, Sonstiges. Der zuletzt gemeldete Typ steht oben, weil oft dasselbe mehrfach gemeldet wird. Kann das Fahrzeug die Karte nicht anzeigen, erscheint stattdessen ein kompaktes Bedienfeld (Tracking Start/Stop, Hazard melden, App öffnen); dort heißt die Schaltfläche **Hazard melden**.
 
 Weitere Schaltflächen der Karte: Tracking starten, Tracking stoppen, App öffnen (nur wenn in den Einstellungen aktiviert).
 

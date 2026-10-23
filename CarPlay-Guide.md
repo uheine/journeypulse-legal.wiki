@@ -11,8 +11,6 @@ The settings are in the app under **Settings › CarPlay**:
 | Setting | Meaning |
 |---|---|
 | **Enable CarPlay** | Off: CarPlay stays connected but only shows a notice screen. |
-| **Choose mode when connecting** | Asks on every connection whether to show the map or the widget. |
-| **Mode** (map / widget) | *Map* shows route, current track, warnings and status overlay. *Widget* shows the compact JourneyPulse widget. When asking is enabled, the mode is the default. |
 | **Trip start/stop** | Buttons to start and end a recording in CarPlay. |
 | **Save POI** | Allows saving a place from CarPlay. |
 | **Report hazard** | Allows reporting a hazard from CarPlay. |
@@ -36,7 +34,7 @@ The settings are in the app under **Settings › CarPlay**:
 
 ## Reporting a hazard
 
-Tap the warning triangle in the map view. It opens a list with these types: speed camera, traffic jam, traffic calming, roadworks, closure, accident hotspot, other. The type reported last is at the top, because the same thing is often reported several times. In widget mode the button is called **Report hazard**.
+Tap the warning triangle in the map view. It opens a list with these types: speed camera, traffic jam, traffic calming, roadworks, closure, accident hotspot, other. The type reported last is at the top, because the same thing is often reported several times. If the car cannot display the map, a compact control panel appears instead (tracking start/stop, report hazard, open app); there the button is called **Report hazard**.
 
 Other map buttons: start tracking, stop tracking, open app (only if enabled in the settings).
 

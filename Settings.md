@@ -47,7 +47,7 @@ Details: [Places and POIs](Places-and-POIs).
 
 ## Vehicle and interfaces
 
-- **CarPlay:** enable, choose mode when connecting, trip start/stop, save POI, report hazard, maneuver preview, consumption display. Details: [CarPlay](CarPlay-Guide).
+- **CarPlay:** enable, trip start/stop, save POI, report hazard, maneuver preview, consumption display. Details: [CarPlay](CarPlay-Guide).
 - **OBD Adapter (Beta):** see [OBD](OBD-Guide).
 - **MCP interface (Beta):** starts a local server through which AI tools can query trips, places and status. The server is reachable on the local network but only answers requests with an access token. The token is shown hidden in the settings; you can copy and renew it; after renewing, connected clients must enter the new token. Only enable it if you want to, and don't share the token.
 
