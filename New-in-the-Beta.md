@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 3) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.95 (builds 4 to 6) |
+| **Currently in progress** | 4.95 (builds 4 to 7) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -31,6 +31,11 @@ For 4.95 (build 6):
 
 - **CarPlay reconnect:** If CarPlay disconnects and reconnects during a drive, announcements and music now carry on normally. Previously playback could stop after the first announcement.
 - **Audio output profiles:** Under *Settings › Voice output › Audio output* there are two new profiles next to "Automatic" (as before): **iPhone speaker** always plays announcements from the iPhone, even with a car or headphones connected, with its own announcement volume. **Hands-free kit** uses the hands-free system's voice channel like a phone call; an adjustable pause (0–5 s) before each announcement gives the connection time so the beginning isn't lost.
+
+For 4.95 (build 7):
+
+- **Your own reports are kept and trigger warnings:** Speed cameras and hazards you report are now stored on the device and trigger warnings just like reports from other sources. Previously they were lost after a short while. Manage them under *Settings › Warnings › My reports*: switch them on or off, change type and note, or delete them. A reported traffic jam expires after two hours; right after reporting, your own report stays silent for five minutes. Reports are included in the iCloud backup and the JSON export.
+- **New alert tones** for hazards and speed limits: easier to hear in the car, consistent loudness, shorter warning tone.
 
 Not yet tested in the car.
 

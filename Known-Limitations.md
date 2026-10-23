@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.95 (build 6).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.95 (build 7).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -44,6 +44,10 @@ New in 4.95 (build 6), not yet tested in the car:
 
 - **CarPlay reconnect:** The fix for playback stopping after the first announcement can't be reproduced by automated tests and has to prove itself on a drive with a dropped connection.
 - **Audio output profiles:** How well "iPhone speaker" takes effect with CarPlay connected, and how long a pause your hands-free system needs, depends on the vehicle. If the beginning of an announcement is cut off, increase the pause.
+
+New in 4.95 (build 7), not yet tested in the car:
+
+- **Your own reports:** Storing, managing and including them in warnings are covered by automated tests. Whether the warning for your own report arrives in time on the next drive still has to prove itself in the car.
 
 From earlier builds, covered by automated tests but not yet driven in the car:
 

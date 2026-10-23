@@ -86,6 +86,8 @@ Im Tab **Orte** im Bereich **Hazards** meldest du mit „Hazard melden“ (Menü
 
 Dafür braucht die App deinen Standort. Ein Banner bestätigt die Meldung. Auch per Siri/Kurzbefehl („Gefahr melden“) und in CarPlay (Dashboard-Schaltfläche, wenn aktiviert) geht es.
 
+Eigene Meldungen werden auf dem Gerät gespeichert und lösen später Warnungen aus wie Meldungen anderer Quellen; an derselben Stelle hat die eigene Meldung Vorrang. Unter *Einstellungen › Warnungen › Eigene Meldungen* siehst du alle Meldungen, schaltest einzelne aus, änderst Art und Notiz oder löschst sie. Ein gemeldeter Stau läuft nach zwei Stunden ab, alles andere bleibt, bis du es löschst. Direkt nach dem Melden warnt die eigene Meldung fünf Minuten lang nicht. Eigene Blitzer warnen nur, wenn Blitzerwarnungen eingeschaltet sind. Die Meldungen sind in iCloud-Sicherung und JSON-Export enthalten.
+
 ## Blitzer (optional)
 
 Blitzerwarnungen haben einen **eigenen Hauptschalter**. Beim Einschalten erscheint ein Hinweis: Nutze sie nur dort, wo es rechtlich zulässig ist. JourneyPulse liefert Hinweise; die Verantwortung für die Nutzung liegt bei dir.

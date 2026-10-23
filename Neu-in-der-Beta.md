@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 3) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.95 (Build 4 bis 6) |
+| **Aktuell in Arbeit** | 4.95 (Build 4 bis 7) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -31,6 +31,11 @@ Für 4.95 (Build 6):
 
 - **CarPlay-Neuverbindung:** Trennt sich CarPlay zwischendurch und verbindet sich wieder, laufen Ansagen und Musik danach normal weiter. Bisher konnte die Wiedergabe nach der ersten Ansage stehen bleiben.
 - **Audioausgabe-Profile:** Unter *Einstellungen › Sprachausgabe › Audioausgabe* stehen neben „Automatisch“ (wie bisher) zwei neue Profile: **iPhone-Lautsprecher** spielt Ansagen immer über das iPhone, auch bei verbundenem Auto oder Kopfhörer, mit eigener Ansagelautstärke. **Freisprecheinrichtung** nutzt den Sprachkanal der Freisprechanlage wie ein Telefonat; eine einstellbare Pause (0–5 s) vor jeder Ansage gibt der Verbindung Zeit, damit der Anfang nicht verloren geht.
+
+Für 4.95 (Build 7):
+
+- **Eigene Meldungen bleiben erhalten und warnen:** Selbst gemeldete Blitzer und Gefahren werden auf dem Gerät gespeichert und lösen Warnungen aus wie Meldungen anderer Quellen. Bisher gingen sie nach kurzer Zeit verloren. Verwaltet werden sie unter *Einstellungen › Warnungen › Eigene Meldungen*: ein- und ausschalten, Art und Notiz ändern, löschen. Ein gemeldeter Stau läuft nach zwei Stunden ab; direkt nach dem Melden warnt die eigene Meldung fünf Minuten lang nicht. Die Meldungen sind in iCloud-Sicherung und JSON-Export enthalten.
+- **Neue Hinweistöne** für Gefahren und Tempolimit: besser hörbar im Auto, einheitlich laut, Warnton kürzer.
 
 Im Fahrzeug noch nicht erprobt.
 

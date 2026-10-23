@@ -86,6 +86,8 @@ In the **Places** tab, in the **Hazards** section, you report a spot at your cur
 
 The app needs your location for this. A banner confirms the report. It also works via Siri/Shortcuts ("Report hazard") and in CarPlay (dashboard button, if enabled).
 
+Your own reports are stored on the device and later trigger warnings just like reports from other sources; at the same spot your own report takes precedence. Under *Settings › Warnings › My reports* you see all reports, can switch individual ones off, change type and note, or delete them. A reported traffic jam expires after two hours; everything else stays until you delete it. Right after reporting, your own report stays silent for five minutes. Your own speed cameras only warn when speed camera warnings are switched on. Reports are included in the iCloud backup and the JSON export.
+
 ## Speed cameras (optional)
 
 Speed camera warnings have their **own main switch**. When you switch it on, a notice appears: only use them where it is legally permitted. JourneyPulse provides hints; you are responsible for how you use them.
