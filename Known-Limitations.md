@@ -48,6 +48,7 @@ New in 4.95 (build 6), not yet tested in the car:
 New in 4.95 (build 7), not yet tested in the car:
 
 - **Your own reports:** Storing, managing and including them in warnings are covered by automated tests. Whether the warning for your own report arrives in time on the next drive still has to prove itself in the car.
+- **Silence during the hands-free pause:** Whether your hands-free system keeps the connection open while silence is playing depends on the vehicle and has to prove itself on a drive.
 
 From earlier builds, covered by automated tests but not yet driven in the car:
 

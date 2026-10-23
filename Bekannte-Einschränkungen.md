@@ -47,6 +47,7 @@ Neu in 4.95 (Build 6), noch nicht im Fahrzeug erprobt:
 Neu in 4.95 (Build 7), noch nicht im Fahrzeug erprobt:
 
 - **Eigene Meldungen:** Speichern, Verwaltung und Einbindung in die Warnungen sind durch automatische Tests abgedeckt. Ob die Warnung vor einer eigenen Meldung auf der nächsten Fahrt rechtzeitig kommt, muss sich im Fahrzeug zeigen.
+- **Stille in der Freisprech-Pause:** Ob die eigene Freisprechanlage die Verbindung mit abgespielter Stille offen hält, ist fahrzeugabhängig und muss sich auf einer Fahrt zeigen.
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 

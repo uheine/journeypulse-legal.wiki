@@ -36,6 +36,8 @@ Für 4.95 (Build 7):
 
 - **Eigene Meldungen bleiben erhalten und warnen:** Selbst gemeldete Blitzer und Gefahren werden auf dem Gerät gespeichert und lösen Warnungen aus wie Meldungen anderer Quellen. Bisher gingen sie nach kurzer Zeit verloren. Verwaltet werden sie unter *Einstellungen › Warnungen › Eigene Meldungen*: ein- und ausschalten, Art und Notiz ändern, löschen. Ein gemeldeter Stau läuft nach zwei Stunden ab; direkt nach dem Melden warnt die eigene Meldung fünf Minuten lang nicht. Die Meldungen sind in iCloud-Sicherung und JSON-Export enthalten.
 - **Neue Hinweistöne** für Gefahren und Tempolimit: besser hörbar im Auto, einheitlich laut, Warnton kürzer.
+- **Freisprecheinrichtung:** In der Pause vor einer Ansage spielt die App jetzt Stille ab. So bleibt die Verbindung offen, statt vor der Ansage wieder getrennt zu werden.
+- **Einstellungen › Warnungen & Töne:** Ein Tipp auf „Datenquellen & Filter“, „Eigene Meldungen“ oder „Audio-Diagnose“ öffnet nur noch diese Seite statt alle nacheinander.
 
 Im Fahrzeug noch nicht erprobt.
 

@@ -36,6 +36,8 @@ For 4.95 (build 7):
 
 - **Your own reports are kept and trigger warnings:** Speed cameras and hazards you report are now stored on the device and trigger warnings just like reports from other sources. Previously they were lost after a short while. Manage them under *Settings › Warnings › My reports*: switch them on or off, change type and note, or delete them. A reported traffic jam expires after two hours; right after reporting, your own report stays silent for five minutes. Reports are included in the iCloud backup and the JSON export.
 - **New alert tones** for hazards and speed limits: easier to hear in the car, consistent loudness, shorter warning tone.
+- **Hands-free kit:** During the pause before an announcement the app now plays silence. This keeps the connection open instead of dropping it before the announcement.
+- **Settings › Warnings & tones:** Tapping "Data sources & filters", "My reports" or "Audio diagnostics" now opens only that page instead of all of them in turn.
 
 Not yet tested in the car.
 
