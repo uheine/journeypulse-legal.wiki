@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 3) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.95 (builds 4 to 7) |
+| **Currently in progress** | 4.95 (builds 4 to 8) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -38,6 +38,10 @@ For 4.95 (build 7):
 - **New alert tones** for hazards and speed limits: easier to hear in the car, consistent loudness, shorter warning tone.
 - **Hands-free kit:** During the pause before an announcement the app now plays silence. This keeps the connection open instead of dropping it before the announcement.
 - **Settings › Warnings & tones:** Tapping "Data sources & filters", "My reports" or "Audio diagnostics" now opens only that page instead of all of them in turn.
+
+For 4.95 (build 8):
+
+- **Waypoints during navigation:** If you pick another place while navigating, the app asks whether it should become the **new destination** or a **waypoint**. With several waypoints you choose between **optimal route** (shortest total distance as the crow flies, the final destination stays last) and **manual order**. The button with the count in the navigation banner opens the list: move waypoints, swipe to delete, or "Sort optimally". The route is recalculated after a change; waypoints survive an app restart. iPhone only, not yet in CarPlay.
 
 Not yet tested in the car.
 

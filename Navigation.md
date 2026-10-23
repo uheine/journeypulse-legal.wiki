@@ -23,7 +23,12 @@ Nach dem Start wechselt die App automatisch in den Live-Tab. Dort siehst du Rout
 
 In der Routenübersicht und ohne Navigation sieht der Live-Tab aus wie gewohnt.
 
-**Zwischenziel:** Die Route kann über einen Zwischenstopp führen. Nach der Ankunft dort geht es automatisch zum Endziel weiter.
+**Zwischenziele:** Die Route kann über mehrere Zwischenstopps führen. Nach der Ankunft an einem geht es automatisch zum nächsten und zuletzt zum Endziel weiter.
+
+- **Während der Navigation hinzufügen:** Wählst du einen weiteren Ort (etwa aus der Suche oder unter *Orte*), fragt die App: **Neues Ziel** ersetzt die laufende Navigation, **Zwischenziel hinzufügen** nimmt den Ort vor dem Endziel dazu.
+- **Reihenfolge:** Gibt es mehrere Zwischenziele, wählst du **Optimale Route** (kürzeste Gesamtstrecke nach Luftlinie, das Endziel bleibt am Ende) oder **Manuelle Reihenfolge**.
+- **Verschieben und löschen:** Der Knopf mit der Anzahl im Navigationsbanner öffnet die Liste. Dort verschiebst du Zwischenziele, löschst sie per Wischen oder sortierst sie mit „Optimal sortieren“ neu. Mit „Fertig“ wird übernommen und bei Bedarf neu geroutet.
+- Die Zwischenziele bleiben nach einem Neustart der App erhalten. Bisher nur auf dem iPhone, nicht in CarPlay.
 
 ## Routenübersicht
 

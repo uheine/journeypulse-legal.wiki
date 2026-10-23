@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.95 (Build 7).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.95 (Build 8).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -44,10 +44,11 @@ Neu in 4.95 (Build 6), noch nicht im Fahrzeug erprobt:
 - **CarPlay-Neuverbindung:** Die Behebung des Wiedergabe-Stopps nach der ersten Ansage ist durch automatische Tests nicht nachstellbar und muss sich auf einer Fahrt mit Verbindungsabbruch zeigen.
 - **Audioausgabe-Profile:** Wie gut „iPhone-Lautsprecher“ bei verbundenem CarPlay greift und welche Pause die eigene Freisprechanlage braucht, ist fahrzeugabhängig. Wird der Anfang einer Ansage abgeschnitten, die Pause verlängern.
 
-Neu in 4.95 (Build 7), noch nicht im Fahrzeug erprobt:
+Neu in 4.95 (Build 7 und 8), noch nicht im Fahrzeug erprobt:
 
 - **Eigene Meldungen:** Speichern, Verwaltung und Einbindung in die Warnungen sind durch automatische Tests abgedeckt. Ob die Warnung vor einer eigenen Meldung auf der nächsten Fahrt rechtzeitig kommt, muss sich im Fahrzeug zeigen.
 - **Stille in der Freisprech-Pause:** Ob die eigene Freisprechanlage die Verbindung mit abgespielter Stille offen hält, ist fahrzeugabhängig und muss sich auf einer Fahrt zeigen.
+- **Zwischenziele (Build 8):** Die Sortierung „Optimale Route“ rechnet nach Luftlinie, nicht nach echter Fahrzeit; bei Umwegen durch Flüsse oder Gebirge kann eine andere Reihenfolge schneller sein. Zwischenziele gibt es nur auf dem iPhone, nicht in CarPlay, und sie erscheinen nur in der Liste, nicht auf der Karte. Solange Zwischenziele aktiv sind, macht die App keinen Tankstopp-Vorschlag. Auf dem Gerät nicht getestet.
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 

@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 3) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.95 (Build 4 bis 7) |
+| **Aktuell in Arbeit** | 4.95 (Build 4 bis 8) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -38,6 +38,10 @@ Für 4.95 (Build 7):
 - **Neue Hinweistöne** für Gefahren und Tempolimit: besser hörbar im Auto, einheitlich laut, Warnton kürzer.
 - **Freisprecheinrichtung:** In der Pause vor einer Ansage spielt die App jetzt Stille ab. So bleibt die Verbindung offen, statt vor der Ansage wieder getrennt zu werden.
 - **Einstellungen › Warnungen & Töne:** Ein Tipp auf „Datenquellen & Filter“, „Eigene Meldungen“ oder „Audio-Diagnose“ öffnet nur noch diese Seite statt alle nacheinander.
+
+Für 4.95 (Build 8):
+
+- **Zwischenziele bei laufender Navigation:** Wählst du während der Navigation einen weiteren Ort, fragt die App, ob er das **neue Ziel** oder ein **Zwischenziel** werden soll. Gibt es mehrere Zwischenziele, wählst du zwischen **optimaler Route** (kürzeste Gesamtstrecke nach Luftlinie, das Endziel bleibt am Ende) und **manueller Reihenfolge**. Über den Knopf mit der Anzahl im Navigationsbanner öffnest du die Liste: Zwischenziele verschieben, per Wischen löschen oder „Optimal sortieren“. Nach einer Änderung wird neu geroutet; die Zwischenziele bleiben nach einem App-Neustart erhalten. Nur auf dem iPhone, noch nicht in CarPlay.
 
 Im Fahrzeug noch nicht erprobt.
 

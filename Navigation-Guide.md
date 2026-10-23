@@ -23,7 +23,12 @@ After starting, the app automatically switches to the Live tab. There you see th
 
 In the route overview and without navigation the Live tab looks as usual.
 
-**Intermediate stop:** The route can go via a stopover. After arriving there it automatically continues to the final destination.
+**Waypoints:** The route can go via several stopovers. After arriving at one it automatically continues to the next and finally to the final destination.
+
+- **Adding during navigation:** If you pick another place (for example from search or under *Places*), the app asks: **New destination** replaces the running navigation, **Add waypoint** inserts the place before the final destination.
+- **Order:** With several waypoints you choose **Optimal route** (shortest total distance as the crow flies, the final destination stays last) or **Manual order**.
+- **Move and delete:** The button with the count in the navigation banner opens the list. There you move waypoints, swipe to delete them, or re-sort them with "Sort optimally". "Done" applies the changes and reroutes if needed.
+- Waypoints survive an app restart. iPhone only so far, not in CarPlay.
 
 ## Route overview
 
