@@ -46,7 +46,7 @@ Die **Fahrzeugtyp-Schnelleinrichtung** fragt Marke, Modell und Baujahr ab und sc
 
 **Einstellungen › OBD-Adapter › Live-Daten** zeigt Kacheln für die Werte, die dein Fahrzeug tatsächlich unterstützt (die App fragt das beim Verbinden ab), u. a. Drehzahl, Geschwindigkeit, Kühlmittel-, Ansaug- und Außentemperatur, Motorlast, Drosselklappenstellung, Ansaugdruck, Luftmassenstrom, Kraftstoffdruck, Tankstand und Batteriespannung. Das Abfrageintervall ist einstellbar. Unter **Fahrzeug-Info** kannst du die Fahrgestellnummer (VIN) auslesen; nicht jedes Fahrzeug liefert sie.
 
-**Verbrauch:** Die App schätzt Verbrauch und CO2 aus dem Luftmassenstrom. Aus deinen Tankungen lernt sie einen Korrekturfaktor. Autos ohne Tankstandsensor zeigen die Reichweite aus der Tankhistorie. Der Ø-Verbrauch erscheint auch im [CarPlay](CarPlay)-Overlay. Bei stark abweichendem OBD- und GPS-Tempo (z. B. Tunnel) wird eine Abweichung gemeldet.
+**Verbrauch:** Die App schätzt Verbrauch und CO2 aus dem Luftmassenstrom. Aus deinen Tankungen lernt sie einen Korrekturfaktor. Autos ohne Tankstandsensor zeigen die Reichweite aus der Tankhistorie. Der Ø-Verbrauch erscheint auch im [CarPlay](CarPlay)-Overlay. Der Luftmassenstrom wird in jeder Abfragerunde gelesen, die übrigen Werte seltener; die Strecke kommt vom GPS und nur bei schwachem Empfang aus dem Fahrzeug. Bei stark abweichendem OBD- und GPS-Tempo (z. B. Tunnel) wird eine Abweichung gemeldet.
 
 ## Fehlercodes in Klartext und Protokoll
 

@@ -46,7 +46,7 @@ The **vehicle type quick setup** asks for make, model and year and suggests prof
 
 **Settings › OBD Adapter › Live data** shows tiles for the values your vehicle actually supports (the app queries this when connecting), including RPM, speed, coolant, intake and ambient temperature, engine load, throttle position, intake pressure, mass air flow, fuel pressure, fuel level and battery voltage. The query interval is adjustable. Under **Vehicle info** you can read the vehicle identification number (VIN); not every vehicle provides it.
 
-**Consumption:** The app estimates consumption and CO2 from the mass air flow. It learns a correction factor from your refuelling records. Cars without a fuel level sensor show the range from the refuelling history. The average consumption also appears in the [CarPlay](CarPlay-Guide) overlay. If OBD and GPS speed differ greatly (e.g. tunnel), a deviation is reported.
+**Consumption:** The app estimates consumption and CO2 from the mass air flow. It learns a correction factor from your refuelling records. Cars without a fuel level sensor show the range from the refuelling history. The average consumption also appears in the [CarPlay](CarPlay-Guide) overlay. Mass air flow is read in every query round, the other values less often; the distance comes from GPS and only from the vehicle when reception is weak. If OBD and GPS speed differ greatly (e.g. tunnel), a deviation is reported.
 
 ## Fault codes in plain text and log
 
