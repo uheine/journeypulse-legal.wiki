@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 3) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.95 (Build 4 bis 8) |
+| **Aktuell in Arbeit** | 4.95 (Build 4 bis 9) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -42,6 +42,12 @@ Für 4.95 (Build 7):
 Für 4.95 (Build 8):
 
 - **Zwischenziele bei laufender Navigation:** Wählst du während der Navigation einen weiteren Ort, fragt die App, ob er das **neue Ziel** oder ein **Zwischenziel** werden soll. Gibt es mehrere Zwischenziele, wählst du zwischen **optimaler Route** (kürzeste Gesamtstrecke nach Luftlinie, das Endziel bleibt am Ende) und **manueller Reihenfolge**. Über den Knopf mit der Anzahl im Navigationsbanner öffnest du die Liste: Zwischenziele verschieben, per Wischen löschen oder „Optimal sortieren“. Nach einer Änderung wird neu geroutet; die Zwischenziele bleiben nach einem App-Neustart erhalten. Nur auf dem iPhone, noch nicht in CarPlay.
+
+Für 4.95 (Build 9):
+
+- **CarPlay: Tacho und Tempolimit sofort:** Die Einblendungen werden nur noch neu gezeichnet, wenn sich ein angezeigter Wert ändert, statt jede Sekunde. Dadurch reagieren Tacho und Tempolimit auch im Sparmodus ohne Verzögerung. Der *Sparmodus* schaltet jetzt nur noch auf die flache Karte.
+- **Klarere Ansagen:** Ansagen melden sich als Navigationsansage an. Hörbücher und Podcasts pausieren, Musik wird leiser, und das Auto behandelt die Ansage nicht mehr als Nebenton. Gefahrenwarnungen sprechen mit derselben Stimme wie die Navigation. Tipp: unter *iOS-Einstellungen › Bedienungshilfen › Gesprochene Inhalte* die Stimme in „Premium“ oder „Erweitert“ laden. Das Profil „Freisprecheinrichtung“ klingt technisch bedingt wie ein Telefonat; im Auto „Automatisch“ verwenden.
+- **Weniger Akkuverbrauch beim Navigieren:** Gefahrenmeldungen werden nach Strecke nachgeladen (etwa alle 1,25 km, spätestens nach einer Minute, im Stand gar nicht) statt alle paar Sekunden. Während der Fahrt pausieren die Suche nach Orten in der Nähe und die Adressabfrage. Mit verbundenem CarPlay darf das iPhone-Display ausgehen, und die iPhone-Karte läuft flach und ruhiger. Das Tempolimit wird beim Wechsel auf den nächsten Straßenabschnitt abgefragt statt alle 3 Sekunden; die Live-Aktivität aktualisiert sich höchstens alle 10 Sekunden.
 
 Im Fahrzeug noch nicht erprobt.
 

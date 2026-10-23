@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 3) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.95 (builds 4 to 8) |
+| **Currently in progress** | 4.95 (builds 4 to 9) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -42,6 +42,12 @@ For 4.95 (build 7):
 For 4.95 (build 8):
 
 - **Waypoints during navigation:** If you pick another place while navigating, the app asks whether it should become the **new destination** or a **waypoint**. With several waypoints you choose between **optimal route** (shortest total distance as the crow flies, the final destination stays last) and **manual order**. The button with the count in the navigation banner opens the list: move waypoints, swipe to delete, or "Sort optimally". The route is recalculated after a change; waypoints survive an app restart. iPhone only, not yet in CarPlay.
+
+For 4.95 (build 9):
+
+- **CarPlay: speedometer and speed limit react instantly:** Overlays are now redrawn only when a displayed value changes instead of every second. Speedometer and speed limit therefore react without delay, also in power saving mode. *Power saving mode* now only switches to the flat map.
+- **Clearer announcements:** Announcements now register as navigation prompts. Audiobooks and podcasts pause, music is lowered, and the car no longer treats the announcement as a secondary sound. Hazard warnings use the same voice as navigation. Tip: download the voice in "Premium" or "Enhanced" under *iOS Settings › Accessibility › Spoken Content*. The "Hands-free kit" profile sounds like a phone call for technical reasons; use "Automatic" in the car.
+- **Less battery drain while navigating:** Hazard reports are reloaded by distance (about every 1.25 km, at the latest after one minute, never while standing) instead of every few seconds. Nearby-place search and address lookup pause while driving. With CarPlay connected the iPhone display may turn off, and the iPhone map runs flat and calmer. The speed limit is queried when entering the next road segment instead of every 3 seconds; the Live Activity updates at most every 10 seconds.
 
 Not yet tested in the car.
 

@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.95 (build 8).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.95 (build 9).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -22,7 +22,7 @@ New in 4.94 (build 3), not yet tested in the car:
 
 New in 4.94 (builds 4 to 7), not yet tested in the car:
 
-- **CarPlay power saving mode:** Whether warnings and instructions appear just as quickly with a flat map and less frequent redrawing is open.
+- **CarPlay power saving mode:** Since 4.95 (build 9) it only switches to the flat map; in both modes overlays are redrawn only when something changes. Whether speedometer, speed limit and instructions appear instantly in the car is still open.
 - **CarPlay map bar:** "Save place" and the combined start/stop button have only been checked in the simulator.
 - **Fetching a location after gaps:** The app requests a new location after 60 or 90 seconds without one; not yet observed on a real trip.
 - **Auto-POI in parking mode:** Covered by automated tests; whether the place is created during a real stop with recording running has to be shown on a trip.
@@ -50,6 +50,11 @@ New in 4.95 (builds 7 and 8), not yet tested in the car:
 - **Your own reports:** Storing, managing and including them in warnings are covered by automated tests. Whether the warning for your own report arrives in time on the next drive still has to prove itself in the car.
 - **Silence during the hands-free pause:** Whether your hands-free system keeps the connection open while silence is playing depends on the vehicle and has to prove itself on a drive.
 - **Waypoints (build 8):** "Optimal route" sorts by straight-line distance, not real travel time; with detours around rivers or mountains another order may be faster. Waypoints exist on the iPhone only, not in CarPlay, and show only in the list, not on the map. While waypoints are active the app makes no fuel stop suggestion. Not tested on the device.
+
+New in 4.95 (build 9), not yet tested in the car:
+
+- **Battery drain while navigating:** Whether the throttled queries (hazard reports by distance, speed limit per road segment, display off with CarPlay) noticeably ease the battery while charging has to show on a longer drive. A hazard report that appears only after the last reload now shows up to about 1.25 km or one minute later.
+- **Announcement sound:** Registering as a navigation prompt depends on the car. Whether announcements sound clearer in CarPlay and over Bluetooth audio has to show in the car.
 
 From earlier builds, covered by automated tests but not yet driven in the car:
 
