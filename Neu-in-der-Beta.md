@@ -9,13 +9,19 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 9) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | – |
+| **Aktuell in Arbeit** | 4.96 (Build 1) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
 ## Aktuell in Arbeit
 
-Derzeit nichts. Neue Änderungen erscheinen hier, sobald am nächsten Build gearbeitet wird.
+Für 4.96 (Build 1):
+
+- **Elektroauto:** Unter *Einstellungen → E-Auto & Laden* das Fahrzeug als Elektroauto einstellen und aus 37 Modellen wählen (Akku, Verbrauch, Ladekurve) oder ein eigenes Profil anlegen. Die Werte sind Richtwerte; ein Verbrauchsfaktor gleicht Winter oder Anhänger aus.
+- **Ladesäulensuche:** Liste oder Karte mit Steckern, Leistung und geschätzter Ladezeit für dein Auto, auch in CarPlay. Grundlage ist das Ladesäulenregister der Bundesnetzagentur (einmalig ca. 25 MB), fürs Ausland optional OpenChargeMap mit eigenem kostenlosem Key. Die Belegung (frei/besetzt) gibt es noch nicht.
+- **Ladeplanung:** Beim Navigationsstart fragt die App nach dem Akkustand und schlägt einen oder mehrere Ladestopps vor, so dass Fahren und Laden zusammen möglichst kurz sind und an Säule und Ziel der eingestellte Mindest-Akkustand bleibt. „Übernehmen“ macht die Säulen zu Zwischenzielen. Unterwegs wird der Akkustand hochgerechnet; weicht er spürbar ab, kommt ein neuer Vorschlag.
+- **Ankunftszeit bis zum Endziel:** Bei Zwischenzielen zählen Folgeetappen und Ladezeiten mit, im Banner, in CarPlay und in der Live-Aktivität.
+- **CarPlay:** Mit Elektroauto ersetzt der Ladesäulen-Knopf den Knopf „Auf iPhone öffnen“; der Tankstopp-Planer ist dann aus.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 9)
 

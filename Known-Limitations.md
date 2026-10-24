@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.95 (build 9).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.96 (build 1).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -55,6 +55,10 @@ New in 4.95 (build 9), not yet tested in the car:
 
 - **Battery drain while navigating:** Whether the throttled queries (hazard reports by distance, speed limit per road segment, display off with CarPlay) noticeably ease the battery while charging has to show on a longer drive. A hazard report that appears only after the last reload now shows up to about 1.25 km or one minute later.
 - **Announcement sound:** Registering as a navigation prompt depends on the car. Whether announcements sound clearer in CarPlay and over Bluetooth audio has to show in the car.
+
+New in 4.96 (build 1), not yet tested in the car:
+
+- **Electric vehicle and charge planning:** Planner, charging time and search are covered by automated tests but have not yet been driven with a real EV. Consumption and charging curves in the model list are guide values. Charger availability (free/occupied) is still missing. While you charge at a station, the remaining charging time no longer counts towards the arrival time. Only a few vehicles report the battery level via OBD (PID 5B).
 
 From earlier builds, covered by automated tests but not yet driven in the car:
 

@@ -9,13 +9,19 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 9) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | – |
+| **Currently in progress** | 4.96 (build 1) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
 ## Currently in progress
 
-Nothing at the moment. New changes will appear here as soon as work on the next build starts.
+For 4.96 (build 1):
+
+- **Electric vehicle:** Under *Settings → EV & Charging*, mark the vehicle as electric and choose from 37 models (battery, consumption, charging curve) or create a custom profile. The values are guide values; a consumption factor accounts for winter or a trailer.
+- **Charging station search:** List or map with connectors, power and estimated charging time for your car, also in CarPlay. Based on the Bundesnetzagentur charging station register (one-time download of approx. 25 MB), optionally OpenChargeMap abroad with your own free key. Availability (free/occupied) is not available yet.
+- **Charge planning:** When navigation starts, the app asks for the battery level and suggests one or more charging stops so that driving and charging together take as little time as possible while keeping the minimum battery level at chargers and destination. "Accept" turns the chargers into waypoints. On the way the battery level is estimated; if it deviates noticeably, a new plan is suggested.
+- **Arrival time to the final destination:** With waypoints, following legs and charging times are included, in the banner, in CarPlay and in the Live Activity.
+- **CarPlay:** With an electric vehicle, the charging button replaces the "Open on iPhone" button; the fuel stop planner is then off.
 
 ## Latest released beta: 4.95 (build 9)
 

@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.95 (Build 9).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.96 (Build 1).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -54,6 +54,10 @@ Neu in 4.95 (Build 9), noch nicht im Fahrzeug erprobt:
 
 - **Akkuverbrauch beim Navigieren:** Ob die gedrosselten Abfragen (Gefahrenmeldungen nach Strecke, Tempolimit je Straßenabschnitt, Display aus bei CarPlay) den Akku beim Laden spürbar entlasten, muss eine längere Fahrt zeigen. Eine Gefahrenmeldung, die erst nach dem letzten Nachladen auftaucht, erscheint jetzt bis zu etwa 1,25 km bzw. eine Minute später.
 - **Ansageklang:** Die Anmeldung als Navigationsansage ist fahrzeugabhängig. Ob Ansagen in CarPlay und über Bluetooth-Audio klarer klingen, muss sich im Auto zeigen.
+
+Neu in 4.96 (Build 1), noch nicht im Fahrzeug erprobt:
+
+- **Elektroauto und Ladeplanung:** Planer, Ladezeit und Suche sind durch automatische Tests abgedeckt, mit einem echten E-Auto aber noch nicht gefahren. Verbrauch und Ladekurven der Modellliste sind Richtwerte. Die Belegung der Säulen (frei/besetzt) fehlt noch. Während du an einer Säule lädst, zählt die restliche Ladezeit nicht mehr in die Ankunftszeit. Der Akkustand per OBD (PID 5B) melden nur wenige Fahrzeuge.
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
 
