@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 9) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.96 (Build 1) |
+| **Aktuell in Arbeit** | 4.96 (Build 2) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -24,6 +24,11 @@ Für 4.96 (Build 1):
 - **Ladeplanung:** Beim Navigationsstart fragt die App nach dem Akkustand und schlägt einen oder mehrere Ladestopps vor, so dass Fahren und Laden zusammen möglichst kurz sind und an Säule und Ziel der eingestellte Mindest-Akkustand bleibt. „Übernehmen“ macht die Säulen zu Zwischenzielen. Unterwegs wird der Akkustand hochgerechnet; weicht er spürbar ab, kommt ein neuer Vorschlag.
 - **Ankunftszeit bis zum Endziel:** Bei Zwischenzielen zählen Folgeetappen und Ladezeiten mit, im Banner, in CarPlay und in der Live-Aktivität.
 - **CarPlay:** Mit Elektroauto ersetzt der Ladesäulen-Knopf den Knopf „Auf iPhone öffnen“; der Tankstopp-Planer ist dann aus.
+
+Für 4.96 (Build 2):
+
+- **Ladesäulenliste bleibt stehen:** Liste und Karte springen bei GPS-Updates nicht mehr an den Anfang bzw. zum Standort. Neu gesucht wird beim Ändern der Filter, beim Herunterziehen der Liste oder wenn du mehr als 2 km weitergefahren bist.
+- **Einstellungen „E-Auto & Laden“:** Ein Tipp irgendwo im Bereich öffnet nicht mehr die Fahrzeugauswahl; die Werte neben den Plus/Minus-Knöpfen sind wieder vollständig lesbar.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 9)
 

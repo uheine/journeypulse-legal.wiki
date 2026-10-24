@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 9) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.96 (build 1) |
+| **Currently in progress** | 4.96 (build 2) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -24,6 +24,11 @@ For 4.96 (build 1):
 - **Charge planning:** When navigation starts, the app asks for the battery level and suggests one or more charging stops so that driving and charging together take as little time as possible while keeping the minimum battery level at chargers and destination. "Accept" turns the chargers into waypoints. On the way the battery level is estimated; if it deviates noticeably, a new plan is suggested.
 - **Arrival time to the final destination:** With waypoints, following legs and charging times are included, in the banner, in CarPlay and in the Live Activity.
 - **CarPlay:** With an electric vehicle, the charging button replaces the "Open on iPhone" button; the fuel stop planner is then off.
+
+For 4.96 (build 2):
+
+- **Charging station list stays put:** The list no longer jumps back to the top and the map no longer follows your position on every GPS update. A new search runs when you change the filters, pull down the list, or have driven more than 2 km.
+- **"EV & Charging" settings:** Tapping anywhere in the section no longer opens the vehicle picker; the values next to the plus/minus buttons are fully readable again.
 
 ## Latest released beta: 4.95 (build 9)
 
