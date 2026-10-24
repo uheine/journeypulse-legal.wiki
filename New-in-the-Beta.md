@@ -7,13 +7,33 @@ This page lists what has changed compared to the last released version: first wh
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
-| **Latest released beta (TestFlight)** | 4.95 (build 3) |
+| **Latest released beta (TestFlight)** | 4.95 (build 9) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.95 (builds 4 to 9) |
+| **Currently in progress** | – |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
 ## Currently in progress
+
+Nothing at the moment. New changes will appear here as soon as work on the next build starts.
+
+## Latest released beta: 4.95 (build 9)
+
+Compared to 4.94 (build 7), betas 4.95 (builds 1 to 9) brought the following.
+
+For 4.95 (build 1):
+
+- **Offline maps for multiple regions:** Instead of a single Germany tile set, each region now has its own set that can be downloaded, updated and deleted. Available are **DACH** (Germany, Austria, Switzerland, as one set for cross-border routes, approx. 6.6 GB) and **Tunisia** (approx. 170 MB); USA will follow. The app picks the right set automatically based on location and destination; outside all areas Apple Maps calculates the route. An already installed Germany set is kept and appears under DACH. Details: [Offline Maps](Offline-Maps). Not yet tested on the device.
+
+For 4.95 (build 2):
+
+- **Crash when analysing fixed:** "Analyze now" in personal routing crashed the app as soon as the DACH set was installed — the 6.6 GB file did not fit into the address space iOS grants an app by default. The app may now map large tile sets completely; this also affected offline routing, lane guidance and speed limits across DACH. Confirmed on the device.
+
+For 4.95 (build 3):
+
+- **Faster hazard fetching:** When the Overpass servers are down, the app no longer tries all of them in turn until they time out on every fetch; simultaneous fetches for the same area share one request.
+- **More robust offline maps:** A damaged or incompletely downloaded tile archive is detected before opening instead of crashing the app.
+- **Personal routing:** Trips under 300 m are skipped during analysis.
 
 For 4.95 (build 4):
 
@@ -52,26 +72,6 @@ For 4.95 (build 9):
 - **More accurate OBD consumption:** Mass air flow is read in every query round, RPM, engine load and throttle only every third round. The speed for the consumption distance comes from GPS; only with weak GPS (e.g. tunnels) does the app query it via OBD in every round. Query rounds are shorter and consumption samples denser. Short dropouts of up to 30 seconds are bridged with the mean of the neighbouring values instead of being missing from the average.
 
 Not yet tested in the car.
-
-## Latest released beta: 4.95 (build 3)
-
-Compared to 4.94 (build 7), betas 4.95 (builds 1 to 3) brought the following.
-
-For 4.95 (build 1):
-
-- **Offline maps for multiple regions:** Instead of a single Germany tile set, each region now has its own set that can be downloaded, updated and deleted. Available are **DACH** (Germany, Austria, Switzerland, as one set for cross-border routes, approx. 6.6 GB) and **Tunisia** (approx. 170 MB); USA will follow. The app picks the right set automatically based on location and destination; outside all areas Apple Maps calculates the route. An already installed Germany set is kept and appears under DACH. Details: [Offline Maps](Offline-Maps). Not yet tested on the device.
-
-For 4.95 (build 2):
-
-- **Crash when analysing fixed:** "Analyze now" in personal routing crashed the app as soon as the DACH set was installed — the 6.6 GB file did not fit into the address space iOS grants an app by default. The app may now map large tile sets completely; this also affected offline routing, lane guidance and speed limits across DACH. Confirmed on the device.
-
-For 4.95 (build 3):
-
-- **Faster hazard fetching:** When the Overpass servers are down, the app no longer tries all of them in turn until they time out on every fetch; simultaneous fetches for the same area share one request.
-- **More robust offline maps:** A damaged or incompletely downloaded tile archive is detected before opening instead of crashing the app.
-- **Personal routing:** Trips under 300 m are skipped during analysis.
-
-Not yet tested on the device.
 
 ## In review at Apple: 4.94 (build 7)
 

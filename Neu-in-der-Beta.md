@@ -7,13 +7,33 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 3) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 9) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.95 (Build 4 bis 9) |
+| **Aktuell in Arbeit** | – |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
 ## Aktuell in Arbeit
+
+Derzeit nichts. Neue Änderungen erscheinen hier, sobald am nächsten Build gearbeitet wird.
+
+## Letzte veröffentlichte Beta: 4.95 (Build 9)
+
+Gegenüber 4.94 (Build 7) brachten die Betas 4.95 (Build 1 bis 9) Folgendes.
+
+Für 4.95 (Build 1):
+
+- **Offline-Karten für mehrere Regionen:** Statt eines einzigen Deutschland-Kachelsatzes lässt sich jetzt je Region ein eigener Satz laden, aktualisieren und löschen. Verfügbar sind **DACH** (Deutschland, Österreich, Schweiz, als ein Satz für grenzüberschreitende Routen, ca. 6,6 GB) und **Tunesien** (ca. 170 MB); USA folgt. Die App wählt den passenden Satz automatisch nach Standort und Ziel, außerhalb aller Gebiete routet Apple Maps. Ein schon installierter Deutschland-Satz bleibt erhalten und erscheint unter DACH. Details: [Offline-Karten](Offline-Karten). Auf dem Gerät noch nicht erprobt.
+
+Für 4.95 (Build 2):
+
+- **Absturz beim Auswerten behoben:** „Jetzt auswerten“ im persönlichen Routing brachte die App zum Absturz, sobald der DACH-Satz installiert war — die 6,6 GB große Datei passte nicht in den Adressraum, den iOS einer App standardmäßig zugesteht. Die App darf große Kachelsätze jetzt vollständig einbinden; das betraf ebenso Offline-Routing, Spurempfehlung und Tempolimit über DACH. Auf dem Gerät bestätigt.
+
+Für 4.95 (Build 3):
+
+- **Schnellere Gefahrenabrufe:** Fallen die Overpass-Server aus, probiert die App nicht mehr bei jedem Abruf alle nacheinander bis in die Zeitüberschreitung; gleichzeitige Abrufe für dasselbe Gebiet teilen sich eine Anfrage.
+- **Robustere Offline-Karten:** Ein beschädigtes oder unvollständig geladenes Kachelarchiv wird vor dem Öffnen erkannt, statt die App abstürzen zu lassen.
+- **Persönliches Routing:** Fahrten unter 300 m werden bei der Auswertung übersprungen.
 
 Für 4.95 (Build 4):
 
@@ -52,26 +72,6 @@ Für 4.95 (Build 9):
 - **Genauerer OBD-Verbrauch:** Der Luftmassenstrom wird in jeder Abfragerunde gelesen, Drehzahl, Motorlast und Drosselklappe nur noch jede dritte Runde. Die Geschwindigkeit für die Verbrauchsstrecke kommt vom GPS; nur bei schwachem GPS (z. B. Tunnel) fragt die App sie in jeder Runde per OBD ab. So sind die Abfragerunden kürzer und die Verbrauchswerte dichter. Kurze Aussetzer bis 30 Sekunden werden mit dem Mittel der Nachbarwerte überbrückt, statt im Ø-Verbrauch zu fehlen.
 
 Im Fahrzeug noch nicht erprobt.
-
-## Letzte veröffentlichte Beta: 4.95 (Build 3)
-
-Gegenüber 4.94 (Build 7) brachten die Betas 4.95 (Build 1 bis 3) Folgendes.
-
-Für 4.95 (Build 1):
-
-- **Offline-Karten für mehrere Regionen:** Statt eines einzigen Deutschland-Kachelsatzes lässt sich jetzt je Region ein eigener Satz laden, aktualisieren und löschen. Verfügbar sind **DACH** (Deutschland, Österreich, Schweiz, als ein Satz für grenzüberschreitende Routen, ca. 6,6 GB) und **Tunesien** (ca. 170 MB); USA folgt. Die App wählt den passenden Satz automatisch nach Standort und Ziel, außerhalb aller Gebiete routet Apple Maps. Ein schon installierter Deutschland-Satz bleibt erhalten und erscheint unter DACH. Details: [Offline-Karten](Offline-Karten). Auf dem Gerät noch nicht erprobt.
-
-Für 4.95 (Build 2):
-
-- **Absturz beim Auswerten behoben:** „Jetzt auswerten“ im persönlichen Routing brachte die App zum Absturz, sobald der DACH-Satz installiert war — die 6,6 GB große Datei passte nicht in den Adressraum, den iOS einer App standardmäßig zugesteht. Die App darf große Kachelsätze jetzt vollständig einbinden; das betraf ebenso Offline-Routing, Spurempfehlung und Tempolimit über DACH. Auf dem Gerät bestätigt.
-
-Für 4.95 (Build 3):
-
-- **Schnellere Gefahrenabrufe:** Fallen die Overpass-Server aus, probiert die App nicht mehr bei jedem Abruf alle nacheinander bis in die Zeitüberschreitung; gleichzeitige Abrufe für dasselbe Gebiet teilen sich eine Anfrage.
-- **Robustere Offline-Karten:** Ein beschädigtes oder unvollständig geladenes Kachelarchiv wird vor dem Öffnen erkannt, statt die App abstürzen zu lassen.
-- **Persönliches Routing:** Fahrten unter 300 m werden bei der Auswertung übersprungen.
-
-Auf dem Gerät noch nicht erprobt.
 
 ## Zur Prüfung bei Apple: 4.94 (Build 7)
 
