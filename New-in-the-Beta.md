@@ -17,7 +17,9 @@ This page lists what has changed compared to the last released version: first wh
 
 For 4.96 (build 1):
 
-- **Electric vehicle:** Under *Settings → EV & Charging*, mark the vehicle as electric and choose from 37 models (battery, consumption, charging curve) or create a custom profile. The values are guide values; a consumption factor accounts for winter or a trailer.
+> ℹ️ **Developed without an EV:** I do not own an electric car myself and therefore cannot test the EV features live. I rely on your feedback: please report anything unusual and send the debug logs (Settings → Maintenance & Debug, enable "Verbose debug logs", take a drive, send the log by mail).
+
+- **Electric vehicle:** Under *Settings → EV & Charging*, mark the vehicle as electric and choose from 38 models (battery, consumption, charging curve) or create a custom profile. New in the list: Mercedes CLA 250+ EQ. The values are guide values; a consumption factor accounts for winter or a trailer.
 - **Charging station search:** List or map with connectors, power and estimated charging time for your car, also in CarPlay. Based on the Bundesnetzagentur charging station register (one-time download of approx. 25 MB), optionally OpenChargeMap abroad with your own free key. Availability (free/occupied) is not available yet.
 - **Charge planning:** When navigation starts, the app asks for the battery level and suggests one or more charging stops so that driving and charging together take as little time as possible while keeping the minimum battery level at chargers and destination. "Accept" turns the chargers into waypoints. On the way the battery level is estimated; if it deviates noticeably, a new plan is suggested.
 - **Arrival time to the final destination:** With waypoints, following legs and charging times are included, in the banner, in CarPlay and in the Live Activity.

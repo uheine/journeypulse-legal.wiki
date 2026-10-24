@@ -17,7 +17,9 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 
 Für 4.96 (Build 1):
 
-- **Elektroauto:** Unter *Einstellungen → E-Auto & Laden* das Fahrzeug als Elektroauto einstellen und aus 37 Modellen wählen (Akku, Verbrauch, Ladekurve) oder ein eigenes Profil anlegen. Die Werte sind Richtwerte; ein Verbrauchsfaktor gleicht Winter oder Anhänger aus.
+> ℹ️ **Ohne E-Auto entwickelt:** Ich besitze selbst kein Elektroauto und kann die Elektro-Funktionen deshalb nicht live testen. Ich bin auf dein Feedback angewiesen: Bitte melde Auffälligkeiten und schicke die Debug-Logs mit (Einstellungen → Wartung & Debug, „Verbose Debug-Logs“ einschalten, Fahrt machen, Log per Mail senden).
+
+- **Elektroauto:** Unter *Einstellungen → E-Auto & Laden* das Fahrzeug als Elektroauto einstellen und aus 38 Modellen wählen (Akku, Verbrauch, Ladekurve) oder ein eigenes Profil anlegen. Neu in der Liste: Mercedes CLA 250+ EQ. Die Werte sind Richtwerte; ein Verbrauchsfaktor gleicht Winter oder Anhänger aus.
 - **Ladesäulensuche:** Liste oder Karte mit Steckern, Leistung und geschätzter Ladezeit für dein Auto, auch in CarPlay. Grundlage ist das Ladesäulenregister der Bundesnetzagentur (einmalig ca. 25 MB), fürs Ausland optional OpenChargeMap mit eigenem kostenlosem Key. Die Belegung (frei/besetzt) gibt es noch nicht.
 - **Ladeplanung:** Beim Navigationsstart fragt die App nach dem Akkustand und schlägt einen oder mehrere Ladestopps vor, so dass Fahren und Laden zusammen möglichst kurz sind und an Säule und Ziel der eingestellte Mindest-Akkustand bleibt. „Übernehmen“ macht die Säulen zu Zwischenzielen. Unterwegs wird der Akkustand hochgerechnet; weicht er spürbar ab, kommt ein neuer Vorschlag.
 - **Ankunftszeit bis zum Endziel:** Bei Zwischenzielen zählen Folgeetappen und Ladezeiten mit, im Banner, in CarPlay und in der Live-Aktivität.

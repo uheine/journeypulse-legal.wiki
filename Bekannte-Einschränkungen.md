@@ -57,6 +57,8 @@ Neu in 4.95 (Build 9), noch nicht im Fahrzeug erprobt:
 
 Neu in 4.96 (Build 1), noch nicht im Fahrzeug erprobt:
 
+> ℹ️ **Ohne E-Auto entwickelt:** Ich besitze selbst kein Elektroauto und kann die Elektro-Funktionen deshalb nicht live testen. Ich bin auf dein Feedback angewiesen: Bitte melde Auffälligkeiten und schicke die Debug-Logs mit (Einstellungen → Wartung & Debug, „Verbose Debug-Logs“ einschalten, Fahrt machen, Log per Mail senden).
+
 - **Elektroauto und Ladeplanung:** Planer, Ladezeit und Suche sind durch automatische Tests abgedeckt, mit einem echten E-Auto aber noch nicht gefahren. Verbrauch und Ladekurven der Modellliste sind Richtwerte. Die Belegung der Säulen (frei/besetzt) fehlt noch. Während du an einer Säule lädst, zählt die restliche Ladezeit nicht mehr in die Ankunftszeit. Der Akkustand per OBD (PID 5B) melden nur wenige Fahrzeuge.
 
 Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch nicht gefahren:
