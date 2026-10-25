@@ -32,7 +32,7 @@ Für 4.96 (Build 2):
 
 Für 4.96 (Build 3):
 
-- **Ladesäulenliste beim Scrollen ruhig:** Die Liste wird nicht mehr im Hintergrund neu aufgebaut. Die geschätzte Ladezeit je Säule gilt für den Akkustand zum Zeitpunkt der Suche. Über *Orte → Laden* geöffnet, schließt sich die Ansicht nicht mehr von selbst.
+- **Ladesäulenliste beim Scrollen ruhig:** Die Liste wird nicht mehr im Hintergrund neu aufgebaut. Die geschätzte Ladezeit je Säule gilt für den Akkustand zum Zeitpunkt der Suche. Über *Orte → Laden* geöffnet, schließt sich die Ansicht nicht mehr von selbst; auf dem Gerät bestätigt.
 - **Weniger Last mit OBD-Adapter:** Statusleiste, Karte und CarPlay werden während der Live-Abfrage nicht mehr mehrmals pro Sekunde neu gezeichnet. Das Adapter-Protokoll aktualisiert nur noch die Diagnoseansicht. Im Fahrzeug noch nicht erprobt.
 - **Gespeicherte Orte:** Die Liste sortiert erst nach 50 m Bewegung neu nach Entfernung und springt nicht mehr bei jedem GPS-Update.
 - **Persönliches Routing:** Die Auswertung im Hintergrund wird nicht mehr bei jedem Öffnen der App verschoben und läuft dadurch wieder regelmäßig.

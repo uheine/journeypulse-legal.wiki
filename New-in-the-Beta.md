@@ -32,7 +32,7 @@ For 4.96 (build 2):
 
 For 4.96 (build 3):
 
-- **Charging station list stays calm while scrolling:** The list is no longer rebuilt in the background. The estimated charging time per station refers to the battery level at the time of the search. Opened via *Places → Charging*, the view no longer closes by itself.
+- **Charging station list stays calm while scrolling:** The list is no longer rebuilt in the background. The estimated charging time per station refers to the battery level at the time of the search. Opened via *Places → Charging*, the view no longer closes by itself; confirmed on the device.
 - **Less load with an OBD adapter:** The status bar, map and CarPlay are no longer redrawn several times per second during live polling. The adapter log now only updates the diagnostics view. Not yet tested in the car.
 - **Saved places:** The list only re-sorts by distance after 50 m of movement and no longer jumps on every GPS update.
 - **Personal routing:** The background analysis is no longer postponed every time the app is opened and therefore runs regularly again.
