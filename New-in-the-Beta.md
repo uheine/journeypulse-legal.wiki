@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 9) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.96 (build 2) |
+| **Currently in progress** | 4.96 (build 3) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -29,6 +29,14 @@ For 4.96 (build 2):
 
 - **Charging station list stays put:** The list no longer jumps back to the top and the map no longer follows your position on every GPS update. A new search runs when you change the filters, pull down the list, or have driven more than 2 km.
 - **"EV & Charging" settings:** Tapping anywhere in the section no longer opens the vehicle picker; the values next to the plus/minus buttons are fully readable again.
+
+For 4.96 (build 3):
+
+- **Charging station list stays calm while scrolling:** The list is no longer rebuilt in the background. The estimated charging time per station refers to the battery level at the time of the search. Opened via *Places → Charging*, the view no longer closes by itself.
+- **Less load with an OBD adapter:** The status bar, map and CarPlay are no longer redrawn several times per second during live polling. The adapter log now only updates the diagnostics view. Not yet tested in the car.
+- **Saved places:** The list only re-sorts by distance after 50 m of movement and no longer jumps on every GPS update.
+- **Personal routing:** The background analysis is no longer postponed every time the app is opened and therefore runs regularly again.
+- **Cleanup:** about 1,200 lines of unused code removed.
 
 ## Latest released beta: 4.95 (build 9)
 

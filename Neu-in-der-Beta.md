@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 9) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.96 (Build 2) |
+| **Aktuell in Arbeit** | 4.96 (Build 3) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -29,6 +29,14 @@ Für 4.96 (Build 2):
 
 - **Ladesäulenliste bleibt stehen:** Liste und Karte springen bei GPS-Updates nicht mehr an den Anfang bzw. zum Standort. Neu gesucht wird beim Ändern der Filter, beim Herunterziehen der Liste oder wenn du mehr als 2 km weitergefahren bist.
 - **Einstellungen „E-Auto & Laden“:** Ein Tipp irgendwo im Bereich öffnet nicht mehr die Fahrzeugauswahl; die Werte neben den Plus/Minus-Knöpfen sind wieder vollständig lesbar.
+
+Für 4.96 (Build 3):
+
+- **Ladesäulenliste beim Scrollen ruhig:** Die Liste wird nicht mehr im Hintergrund neu aufgebaut. Die geschätzte Ladezeit je Säule gilt für den Akkustand zum Zeitpunkt der Suche. Über *Orte → Laden* geöffnet, schließt sich die Ansicht nicht mehr von selbst.
+- **Weniger Last mit OBD-Adapter:** Statusleiste, Karte und CarPlay werden während der Live-Abfrage nicht mehr mehrmals pro Sekunde neu gezeichnet. Das Adapter-Protokoll aktualisiert nur noch die Diagnoseansicht. Im Fahrzeug noch nicht erprobt.
+- **Gespeicherte Orte:** Die Liste sortiert erst nach 50 m Bewegung neu nach Entfernung und springt nicht mehr bei jedem GPS-Update.
+- **Persönliches Routing:** Die Auswertung im Hintergrund wird nicht mehr bei jedem Öffnen der App verschoben und läuft dadurch wieder regelmäßig.
+- **Aufgeräumt:** rund 1.200 Zeilen ungenutzter Code entfernt.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 9)
 
