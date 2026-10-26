@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 9) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.96 (build 4) |
+| **Currently in progress** | 4.96 (build 5) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -44,6 +44,13 @@ For 4.96 (build 4):
 - **Fewer outliers at home:** The coarse Wi-Fi/cell location that ends park mode no longer enters the recording. No more jumps of 100 m or more and no phantom trips at home. Not yet confirmed on the device.
 - **No kilometres while staying put:** When standing still, GPS noise within the location accuracy no longer counts as distance; a stay at home now shows a few metres instead of kilometres. Walking and driving are still counted in full. Trips already saved stay unchanged.
 - **Honest HealthKit status:** *Settings → HealthKit* shows Denied / Not requested / Restricted instead of always "Enabled".
+
+For 4.96 (build 5):
+
+- **Clearer history:** Each row shows times and duration instead of the full date twice; distance, transport and purpose fit on one line. Trips are named after start and destination (e.g. "Home → Office") when both ends are at saved places; stays no longer show a means of transport.
+- **Decimal format:** Distances follow the app language (21.83 km in English, 21,83 km in German), also in CarPlay and navigation.
+- **Settings:** Search across all areas, several sections open at once, new order with the *Maintenance* area at the bottom. "Reset settings" asks first, voice output has its own screen, the display switch is directly visible.
+- **Accessibility:** Fonts in the intro, voice start and language picker grow with your text size.
 
 ## Latest released beta: 4.95 (build 9)
 
