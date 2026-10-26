@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 9) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.96 (Build 4) |
+| **Aktuell in Arbeit** | 4.96 (Build 5) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -44,6 +44,13 @@ Für 4.96 (Build 4):
 - **Weniger Ausreißer zu Hause:** Der grobe WLAN-/Funkzellen-Standort, der den Parkmodus beendet, gelangt nicht mehr in die Aufzeichnung. Keine Sprünge von 100 m und mehr und keine Schein-Fahrten mehr am Zuhause-Ort. Auf dem Gerät noch nicht bestätigt.
 - **Keine Kilometer im Aufenthalt:** Im Stand zählt GPS-Rauschen innerhalb der Ortungsungenauigkeit nicht mehr als Strecke; ein Aufenthalt zu Hause zeigt nur noch wenige Meter statt Kilometer. Gehen und Fahren werden weiter vollständig gezählt. Bereits gespeicherte Fahrten bleiben unverändert.
 - **HealthKit-Status ehrlich:** *Einstellungen → HealthKit* zeigt Gesperrt / Nicht angefragt / Eingeschränkt statt pauschal „Aktiviert“.
+
+Für 4.96 (Build 5):
+
+- **Verlauf übersichtlicher:** Jede Zeile zeigt Uhrzeiten und Dauer statt zweimal das volle Datum, Strecke, Verkehrsmittel und Zweck stehen in einer Zeile. Fahrten heißen nach Start und Ziel (z. B. „Zuhause → Büro“), wenn beide Enden an gespeicherten Orten liegen; Aufenthalte zeigen kein Verkehrsmittel mehr.
+- **Dezimalkomma:** Strecken erscheinen auf Deutsch mit Komma (21,83 km), auch in CarPlay und Navigation.
+- **Einstellungen:** Suche über alle Bereiche, mehrere Abschnitte gleichzeitig offen, neue Reihenfolge mit dem Bereich *Wartung* ganz unten. „Einstellungen zurücksetzen“ fragt nach, die Sprachausgabe hat einen eigenen Bildschirm, der Display-Schalter ist direkt sichtbar.
+- **Barrierefreiheit:** Schriften in Intro, Sprachstart und Sprachwahl wachsen mit der Textgröße.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 9)
 
