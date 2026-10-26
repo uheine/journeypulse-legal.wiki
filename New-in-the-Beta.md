@@ -42,6 +42,7 @@ For 4.96 (build 4):
 
 - **"Keep display on while tracking" works again:** After standing still for a while, park mode released the display lock, so the screen still turned off at home.
 - **Fewer outliers at home:** The coarse Wi-Fi/cell location that ends park mode no longer enters the recording. No more jumps of 100 m or more and no phantom trips at home. Not yet confirmed on the device.
+- **No kilometres while staying put:** When standing still, GPS noise within the location accuracy no longer counts as distance; a stay at home now shows a few metres instead of kilometres. Walking and driving are still counted in full. Trips already saved stay unchanged.
 - **Honest HealthKit status:** *Settings → HealthKit* shows Denied / Not requested / Restricted instead of always "Enabled".
 
 ## Latest released beta: 4.95 (build 9)

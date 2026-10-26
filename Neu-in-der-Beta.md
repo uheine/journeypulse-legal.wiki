@@ -42,6 +42,7 @@ Für 4.96 (Build 4):
 
 - **„Display im Tracking aktiv halten“ wirkt wieder:** Nach längerem Stand schaltete der Parkmodus die Display-Sperre ab, sodass das Display zu Hause trotzdem ausging.
 - **Weniger Ausreißer zu Hause:** Der grobe WLAN-/Funkzellen-Standort, der den Parkmodus beendet, gelangt nicht mehr in die Aufzeichnung. Keine Sprünge von 100 m und mehr und keine Schein-Fahrten mehr am Zuhause-Ort. Auf dem Gerät noch nicht bestätigt.
+- **Keine Kilometer im Aufenthalt:** Im Stand zählt GPS-Rauschen innerhalb der Ortungsungenauigkeit nicht mehr als Strecke; ein Aufenthalt zu Hause zeigt nur noch wenige Meter statt Kilometer. Gehen und Fahren werden weiter vollständig gezählt. Bereits gespeicherte Fahrten bleiben unverändert.
 - **HealthKit-Status ehrlich:** *Einstellungen → HealthKit* zeigt Gesperrt / Nicht angefragt / Eingeschränkt statt pauschal „Aktiviert“.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 9)
