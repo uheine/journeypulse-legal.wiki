@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 9) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.96 (build 3) |
+| **Currently in progress** | 4.96 (build 4) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -37,6 +37,12 @@ For 4.96 (build 3):
 - **Saved places:** The list only re-sorts by distance after 50 m of movement and no longer jumps on every GPS update.
 - **Personal routing:** The background analysis is no longer postponed every time the app is opened and therefore runs regularly again.
 - **Cleanup:** about 1,200 lines of unused code removed.
+
+For 4.96 (build 4):
+
+- **"Keep display on while tracking" works again:** After standing still for a while, park mode released the display lock, so the screen still turned off at home.
+- **Fewer outliers at home:** The coarse Wi-Fi/cell location that ends park mode no longer enters the recording. No more jumps of 100 m or more and no phantom trips at home. Not yet confirmed on the device.
+- **Honest HealthKit status:** *Settings → HealthKit* shows Denied / Not requested / Restricted instead of always "Enabled".
 
 ## Latest released beta: 4.95 (build 9)
 
