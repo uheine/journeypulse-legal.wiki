@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 9) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.961 (Build 1) |
+| **Aktuell in Arbeit** | 4.961 (Build 2) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -57,6 +57,14 @@ Für 4.961 (Build 1):
 - **Fremdes Fahrzeug:** Neuer Schalter unter *Mehr → Tanken*. Solange er an ist, zählen neue und die laufende Fahrt nicht in Kilometerstand und Verbrauch. Einzelne Fahrten lassen sich im Fahrtdetail unter „Fahrtenbuch“ nachträglich umstellen.
 - **Display während der Navigation:** „Display aktiv halten“ gilt jetzt während der ganzen Navigation, auch mit CarPlay. Bei reiner Aufzeichnung mit CarPlay darf das iPhone-Display weiterhin ausgehen.
 - **Hazards direkt melden:** Der orange Warnknopf unten links in der Live-Karte meldet Blitzer, Stau, Baustelle, Sperrung und andere Gefahren an der aktuellen Position. Blitzer lassen sich jetzt auch im Orte-Tab unter „Hazard melden“ melden.
+
+Für 4.961 (Build 2):
+
+- **Kreisverkehr mit Richtung:** Die Ansage nennt Ausfahrt und Richtung („an der zweiten Ausfahrt den Kreisverkehr verlassen Richtung …“). Das Symbol zeigt die Fahrtrichtung gegen den Uhrzeigersinn, passend zum Rechtsverkehr.
+- **Verlauf:** Fahrten heißen wieder nach dem richtigen Startort, auch wenn der erste Spurpunkt erst ein Stück hinter dem Zuhause liegt. Längere Fahrten erscheinen nicht mehr fälschlich als „Zu Fuß“.
+- **Absturz beim Start behoben:** Betraf „Display aktiv halten“ während der Navigation.
+- **Einstellungen:** Es ist immer nur ein Abschnitt gleichzeitig aufgeklappt.
+- **Prozentangaben:** Ladestände im E-Auto-Bereich erscheinen in der App-Sprache (Deutsch „80 %“, Englisch „80%“).
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 9)
 

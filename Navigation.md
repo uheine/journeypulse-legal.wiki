@@ -61,7 +61,7 @@ Der Kalenderzugriff ist optional. Du erteilst ihn im Intro oder beim Einschalten
 - Ansagen kommen geschwindigkeitsabhängig: Bei höherem Tempo früher, in der Stadt kurz vor dem Manöver. Auf der Autobahn gibt es zusätzliche Hinweise in größerem Abstand (z. B. 2,5 km und 1 km vorher).
 - Enge Folge-Manöver werden zusammengefasst („jetzt rechts abbiegen, direkt danach links abbiegen“).
 - In der Stadt nennt die App Orientierungspunkte, z. B. „an der Ampel links abbiegen“.
-- **Kreisverkehre:** Die Ansage nennt die Ausfahrt („an der 2. Ausfahrt den Kreisverkehr verlassen“).
+- **Kreisverkehre:** Die Ansage nennt Ausfahrt und Richtung („an der zweiten Ausfahrt den Kreisverkehr verlassen Richtung …“). Das Symbol zeigt die Fahrtrichtung gegen den Uhrzeigersinn, passend zum Rechtsverkehr.
 - **Ausfahrten und Autobahnkreuze** nennen Nummer, Straße und Ziel wie auf dem Schild, z. B. „Ausfahrt 102 · A 3 · Nürnberg · München“.
 - **Kurvenwarnung:** Vor scharfen Kurven außerorts gibt es eine Warnung („Achtung, scharfe Kurve rechts“). Innerorts, im Kreisverkehr und bei normalen Abbiegungen bleibt sie stumm.
 - **Ansagen auf das Nötigste beschränken:** Mit diesem Schalter spricht die App nur noch die Abbiegeanweisung direkt vor dem Manöver und abknickende Vorfahrten. Vorankündigungen, Kurvenwarnungen, Gefahren entlang der Route und der Hinweis auf eine Neuberechnung bleiben stumm; Banner und Anzeige ändern sich nicht. Der Schalter ist standardmäßig aus.

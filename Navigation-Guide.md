@@ -61,7 +61,7 @@ Calendar access is optional. You grant it in the intro or when switching on the 
 - Announcements depend on speed: earlier at higher speeds, just before the maneuver in town. On the motorway there are additional notices further ahead (e.g. 2.5 km and 1 km before).
 - Closely spaced maneuvers are combined ("turn right now, then immediately turn left").
 - In town the app names landmarks, e.g. "turn left at the traffic lights".
-- **Roundabouts:** The announcement names the exit ("take the 2nd exit at the roundabout").
+- **Roundabouts:** The announcement names the exit and the direction ("take the second exit at the roundabout towards …"). The icon shows the direction of travel anticlockwise, matching right-hand traffic.
 - **Exits and motorway junctions** name number, road and destination as on the sign, e.g. "Exit 102 · A 3 · Nürnberg · München".
 - **Bend warning:** Before sharp bends outside towns there is a warning ("Caution, sharp bend to the right"). In towns, in roundabouts and at normal turns it stays silent.
 - **Limit announcements to the essentials:** With this switch the app only speaks the turn instruction right before the maneuver and turning right-of-way roads. Advance notices, bend warnings, hazards along the route and the rerouting notice stay silent; banners and display don't change. The switch is off by default.

@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 9) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.961 (build 1) |
+| **Currently in progress** | 4.961 (build 2) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -57,6 +57,14 @@ For 4.961 (build 1):
 - **Other vehicle:** New switch under *More → Fuel*. While it is on, new trips and the current trip do not count towards odometer and consumption. Individual trips can be changed later in the trip details under “Logbook”.
 - **Display during navigation:** “Keep display active” now applies throughout navigation, including with CarPlay. During plain recording with CarPlay, the iPhone display may still turn off.
 - **Report hazards directly:** The orange warning button at the bottom left of the live map reports speed cameras, traffic jams, roadworks, closures and other hazards at your current position. Speed cameras can now also be reported in the Places tab under "Report hazard".
+
+For 4.961 (build 2):
+
+- **Roundabout with direction:** The announcement names the exit and the direction ("take the second exit at the roundabout towards …"). The icon shows the direction of travel anticlockwise, matching right-hand traffic.
+- **History:** Trips are named after the correct start place again, even when the first track point lies some way past home. Longer trips no longer wrongly appear as "On foot".
+- **Crash at launch fixed:** It affected “Keep display active” during navigation.
+- **Settings:** Only one section is expanded at a time.
+- **Percentages:** Battery levels in the EV section appear in the app language (German "80 %", English "80%").
 
 ## Latest released beta: 4.95 (build 9)
 
