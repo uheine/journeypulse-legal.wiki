@@ -75,8 +75,9 @@ That way you don't get car warnings at your desk or on foot.
 
 ## Reporting a hazard yourself
 
-In the **Places** tab, in the **Hazards** section, you report a spot at your current location with "Report hazard" (menu at the top right):
+In the **Places** tab, in the **Hazards** section, you report a spot at your current location with "Report hazard" (menu at the top right), and likewise with the orange warning button at the bottom left of the live map:
 
+- Speed camera
 - Traffic jam
 - Traffic calming
 - Roadworks

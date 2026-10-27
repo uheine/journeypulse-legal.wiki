@@ -75,8 +75,9 @@ So bekommst du am Schreibtisch oder zu Fuß keine Autowarnungen.
 
 ## Gefahr selbst melden
 
-Im Tab **Orte** im Bereich **Hazards** meldest du mit „Hazard melden“ (Menü oben rechts) eine Stelle an deinem aktuellen Standort:
+Im Tab **Orte** im Bereich **Hazards** meldest du mit „Hazard melden“ (Menü oben rechts) eine Stelle an deinem aktuellen Standort, ebenso über den orangen Warnknopf unten links in der Live-Karte:
 
+- Blitzer
 - Stau
 - Verkehrsberuhigung
 - Baustelle
