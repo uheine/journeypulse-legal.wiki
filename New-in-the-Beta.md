@@ -54,7 +54,7 @@ For 4.96 (build 5):
 
 For 4.961 (build 1):
 
-- **Other vehicle:** New switch in the Fuel tab. While it is on, new trips and the current trip do not count towards odometer and consumption. Individual trips can be changed later in the trip details under “Logbook”.
+- **Other vehicle:** New switch under *More → Fuel*. While it is on, new trips and the current trip do not count towards odometer and consumption. Individual trips can be changed later in the trip details under “Logbook”.
 - **Display during navigation:** “Keep display active” now applies throughout navigation, including with CarPlay. During plain recording with CarPlay, the iPhone display may still turn off.
 - **Report hazards directly:** The orange warning button at the bottom left of the live map reports traffic jams, roadworks, closures and other hazards at your current position.
 

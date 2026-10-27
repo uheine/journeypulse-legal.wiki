@@ -54,7 +54,7 @@ Für 4.96 (Build 5):
 
 Für 4.961 (Build 1):
 
-- **Fremdes Fahrzeug:** Neuer Schalter im Tank-Tab. Solange er an ist, zählen neue und die laufende Fahrt nicht in Kilometerstand und Verbrauch. Einzelne Fahrten lassen sich im Fahrtdetail unter „Fahrtenbuch“ nachträglich umstellen.
+- **Fremdes Fahrzeug:** Neuer Schalter unter *Mehr → Tanken*. Solange er an ist, zählen neue und die laufende Fahrt nicht in Kilometerstand und Verbrauch. Einzelne Fahrten lassen sich im Fahrtdetail unter „Fahrtenbuch“ nachträglich umstellen.
 - **Display während der Navigation:** „Display aktiv halten“ gilt jetzt während der ganzen Navigation, auch mit CarPlay. Bei reiner Aufzeichnung mit CarPlay darf das iPhone-Display weiterhin ausgehen.
 - **Hazards direkt melden:** Der orange Warnknopf unten links in der Live-Karte meldet Stau, Baustelle, Sperrung und andere Gefahren an der aktuellen Position.
 
