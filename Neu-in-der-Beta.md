@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 9) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.96 (Build 5) |
+| **Aktuell in Arbeit** | 4.961 (Build 1) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -51,6 +51,12 @@ Für 4.96 (Build 5):
 - **Dezimalkomma:** Strecken erscheinen auf Deutsch mit Komma (21,83 km), auch in CarPlay und Navigation.
 - **Einstellungen:** Suche über alle Bereiche, mehrere Abschnitte gleichzeitig offen, neue Reihenfolge mit dem Bereich *Wartung* ganz unten. „Einstellungen zurücksetzen“ fragt nach, die Sprachausgabe hat einen eigenen Bildschirm, der Display-Schalter ist direkt sichtbar.
 - **Barrierefreiheit:** Schriften in Intro, Sprachstart und Sprachwahl wachsen mit der Textgröße.
+
+Für 4.961 (Build 1):
+
+- **Fremdes Fahrzeug:** Neuer Schalter im Tank-Tab. Solange er an ist, zählen neue und die laufende Fahrt nicht in Kilometerstand und Verbrauch. Einzelne Fahrten lassen sich im Fahrtdetail unter „Fahrtenbuch“ nachträglich umstellen.
+- **Display während der Navigation:** „Display aktiv halten“ gilt jetzt während der ganzen Navigation, auch mit CarPlay. Bei reiner Aufzeichnung mit CarPlay darf das iPhone-Display weiterhin ausgehen.
+- **Hazards direkt melden:** Der orange Warnknopf unten links in der Live-Karte meldet Stau, Baustelle, Sperrung und andere Gefahren an der aktuellen Position.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 9)
 

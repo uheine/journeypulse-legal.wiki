@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 9) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.96 (build 5) |
+| **Currently in progress** | 4.961 (build 1) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -51,6 +51,12 @@ For 4.96 (build 5):
 - **Decimal format:** Distances follow the app language (21.83 km in English, 21,83 km in German), also in CarPlay and navigation.
 - **Settings:** Search across all areas, several sections open at once, new order with the *Maintenance* area at the bottom. "Reset settings" asks first, voice output has its own screen, the display switch is directly visible.
 - **Accessibility:** Fonts in the intro, voice start and language picker grow with your text size.
+
+For 4.961 (build 1):
+
+- **Other vehicle:** New switch in the Fuel tab. While it is on, new trips and the current trip do not count towards odometer and consumption. Individual trips can be changed later in the trip details under “Logbook”.
+- **Display during navigation:** “Keep display active” now applies throughout navigation, including with CarPlay. During plain recording with CarPlay, the iPhone display may still turn off.
+- **Report hazards directly:** The orange warning button at the bottom left of the live map reports traffic jams, roadworks, closures and other hazards at your current position.
 
 ## Latest released beta: 4.95 (build 9)
 
