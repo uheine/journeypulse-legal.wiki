@@ -68,7 +68,7 @@ Für 4.961 (Build 2):
 
 Für 4.961 (Build 3):
 
-- **Fahrterkennung ohne Beacon:** Unterwegs trennt die lückenlose Aufzeichnung Fahrt und Aufenthalt jetzt allein aus GPS und Bewegungserkennung. Sobald gefahren wird, endet ein Aufenthalt. Steht das Fahrzeug fünf Minuten und meldet die Bewegungserkennung kein Auto mehr, wird aus der Fahrt ein Aufenthalt; ein Stau trennt die Fahrt nicht. Der Fahrzeug-Beacon ist nur noch eine optionale Verbesserung.
+- **Fahrterkennung ohne Beacon:** Unterwegs trennt die lückenlose Aufzeichnung Fahrt und Aufenthalt jetzt allein aus GPS und Bewegungserkennung. Sobald gefahren wird, endet ein Aufenthalt. Steht das Fahrzeug fünf Minuten und meldet die Bewegungserkennung kein Auto mehr, wird aus der Fahrt ein Aufenthalt; ein Stau trennt die Fahrt nicht. Der Fahrzeug-Beacon ist nur noch eine optionale Verbesserung. Die neue Fahrt beginnt am Parkplatz des Aufenthalts, nicht erst dort, wo das Fahrtempo bemerkt wurde.
 - **Fahrzeug-Beacon robuster:** Ein kurzer Funkausfall während der Fahrt beendet sie nicht mehr; erst zwei Minuten Stillstand zählen als Aussteigen. Fährt das Auto nach längerem Stehen los, wird der Beacon wieder scharf geschaltet.
 - **Verlauf:** Beginnt oder endet eine Fahrt am Abschnitt „Zuhause“, heißt Start bzw. Ziel jetzt immer Zuhause, auch wenn ein anderer gespeicherter Ort näher am Rand des Zuhause-Bereichs liegt.
 - **Lückenlos aufzeichnen ab Werk an:** Bei Neuinstallationen ist der Schalter eingeschaltet, damit Arbeitstage mit Zwischenzielen vollständig als Fahrten und Aufenthalte erscheinen. Eine bestehende Einstellung bleibt unverändert.
