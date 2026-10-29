@@ -41,7 +41,7 @@ Under **Settings → Home automation**: when you leave the area around your "Hom
 - A saved place with the category **Home** (see [Places and POIs](Places-and-POIs)).
 - Location permission **Always**.
 
-You can set the **radius** (below 100 m the area becomes jittery due to GPS noise, above 500 m the trip starts too late) and the **standstill time until the trip ends**. With **Record without gaps** (on by default) a recording is always running: at home a "Home" section begins, and a new trip starts when you drive off. The split only happens once an accurate position is clearly outside the radius, so brief false reports from GPS or the home beacon don't create tiny trips. On the road, recording switches between trip and stay even without a beacon: driving speed ends a stay, five minutes without driving speed (and without "car" in motion detection) end a trip.
+You can set the **radius** (below 100 m the area becomes jittery due to GPS noise, above 500 m the trip starts too late) and the **standstill time until the trip ends**. With **Record without gaps** (on by default) a recording is always running: at home a "Home" section begins, and a new trip starts when you drive off. The split only happens once an accurate position is clearly outside the radius, so brief false reports from GPS or the home beacon don't create tiny trips. On the road, recording switches between trip and stay even without a beacon: driving speed ends a stay, five minutes without driving speed (and without "car" in motion detection) end a trip. The next trip starts at the parking spot of the stay, not only where driving speed was noticed.
 
 Optional detection via Bluetooth beacon (vehicle and home beacon) is described in [Places and POIs](Places-and-POIs#beacon-detection).
 
