@@ -9,7 +9,7 @@ Diese Seite listet, was sich gegenüber der letzten veröffentlichten Version ge
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.91 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.95 (Build 9) |
 | **Zur Prüfung bei Apple** | 4.94 (Build 7), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.961 (Build 2) |
+| **Aktuell in Arbeit** | 4.961 (Build 3) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
@@ -65,6 +65,13 @@ Für 4.961 (Build 2):
 - **Absturz beim Start behoben:** Betraf „Display aktiv halten“ während der Navigation.
 - **Einstellungen:** Es ist immer nur ein Abschnitt gleichzeitig aufgeklappt.
 - **Prozentangaben:** Ladestände im E-Auto-Bereich erscheinen in der App-Sprache (Deutsch „80 %“, Englisch „80%“).
+
+Für 4.961 (Build 3):
+
+- **Fahrterkennung ohne Beacon:** Unterwegs trennt die lückenlose Aufzeichnung Fahrt und Aufenthalt jetzt allein aus GPS und Bewegungserkennung. Sobald gefahren wird, endet ein Aufenthalt. Steht das Fahrzeug fünf Minuten und meldet die Bewegungserkennung kein Auto mehr, wird aus der Fahrt ein Aufenthalt; ein Stau trennt die Fahrt nicht. Der Fahrzeug-Beacon ist nur noch eine optionale Verbesserung.
+- **Fahrzeug-Beacon robuster:** Ein kurzer Funkausfall während der Fahrt beendet sie nicht mehr; erst zwei Minuten Stillstand zählen als Aussteigen. Fährt das Auto nach längerem Stehen los, wird der Beacon wieder scharf geschaltet.
+- **Verlauf:** Beginnt oder endet eine Fahrt am Abschnitt „Zuhause“, heißt Start bzw. Ziel jetzt immer Zuhause, auch wenn ein anderer gespeicherter Ort näher am Rand des Zuhause-Bereichs liegt.
+- **Live-Karte:** Der Hazard-Knopf sitzt rechts über dem Tab-Knopf, links bleibt Platz für das Tempolimit.
 
 ## Letzte veröffentlichte Beta: 4.95 (Build 9)
 

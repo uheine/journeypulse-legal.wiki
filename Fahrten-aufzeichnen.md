@@ -41,7 +41,7 @@ Unter **Einstellungen → Automatik zu Hause**: Verlässt du den Bereich um dein
 - Ein gespeicherter Ort mit der Kategorie **Zuhause** (siehe [Orte und POIs](Orte-und-POIs)).
 - Standortfreigabe **Immer**.
 
-Einstellbar sind **Radius** (unter 100 m wird der Bereich durch GPS-Rauschen unruhig, über 500 m startet die Fahrt zu spät) und **Standzeit bis Fahrtende**. Mit **Lückenlos aufzeichnen** läuft immer eine Aufzeichnung: Zuhause beginnt ein Abschnitt „Zuhause“, beim Losfahren eine neue Fahrt. Getrennt wird erst, wenn eine genaue Position klar außerhalb des Radius liegt; kurze Fehlmeldungen von GPS oder Heim-Beacon erzeugen so keine Mini-Fahrten.
+Einstellbar sind **Radius** (unter 100 m wird der Bereich durch GPS-Rauschen unruhig, über 500 m startet die Fahrt zu spät) und **Standzeit bis Fahrtende**. Mit **Lückenlos aufzeichnen** läuft immer eine Aufzeichnung: Zuhause beginnt ein Abschnitt „Zuhause“, beim Losfahren eine neue Fahrt. Getrennt wird erst, wenn eine genaue Position klar außerhalb des Radius liegt; kurze Fehlmeldungen von GPS oder Heim-Beacon erzeugen so keine Mini-Fahrten. Unterwegs wechselt die Aufzeichnung auch ohne Beacon zwischen Fahrt und Aufenthalt: Fahrtempo beendet einen Aufenthalt, fünf Minuten ohne Fahrtempo (und ohne „Auto“ in der Bewegungserkennung) beenden eine Fahrt.
 
 Die optionale Erkennung per Bluetooth-Beacon (Fahrzeug- und Heim-Beacon) ist in [Orte und POIs](Orte-und-POIs#beacon-erkennung-beta) beschrieben.
 

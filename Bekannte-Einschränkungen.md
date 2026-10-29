@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.961 (Build 2).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.961 (Build 3).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -68,6 +68,7 @@ Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch 
 - **Termin-Erinnerungen aus dem Kalender:** nicht auf dem Gerät getestet. Die Fahrzeit gilt für den Standort beim letzten Planen; wie oft iOS die Hintergrundaktualisierung zulässt, entscheidet das System. Wer erst kurz vor der Abfahrt woanders ist, bekommt die Erinnerung womöglich zu früh oder zu spät. Ortstexte, die Apple Karten nicht findet, bekommen keine Erinnerung.
 - **Siri und Kontrollzentrum:** Kurzbefehle auf Deutsch und Englisch; der Test auf dem Gerät steht aus. Der Umschalter im Kontrollzentrum ersetzt die beiden bisherigen Schalter und muss neu hinzugefügt werden.
 - **Ortung im Stand und nach Fahrtende:** Die App senkt die Genauigkeit im Stand und beendet die Ortung nach einem Fahrtende im Hintergrund. Ob die Spur dabei lückenlos bleibt, ist noch nicht im Fahrzeug geprüft.
+- **Fahrt und Aufenthalt unterwegs ohne Beacon (seit 4.961 Build 3):** Die Schwellen (15 km/h, fünf Minuten ohne Fahrttempo) sind aus einem Debug-Log abgeleitet und noch nicht im Fahrzeug erprobt. Wer mit dem Fahrrad zügig fährt, bekommt womöglich eine „Fahrt“; ein langer Stillstand mit abgeschaltetem Motor im Stau kann die Fahrt teilen.
 
 ## CarPlay
 

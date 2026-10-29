@@ -62,7 +62,7 @@ This feature is off by default and only intended for users who use their own Blu
 
 With two small iBeacon transmitters (one in the vehicle, one at home) JourneyPulse can detect trip start and end as well as the mode of transport more reliably. You'll find the switches under **Settings → Home automation**:
 
-- **Vehicle beacon:** When detected in the car, the trip counts as a car trip for sure; it starts when you drive off and ends when you get out; the parking spot is remembered.
+- **Vehicle beacon:** When detected in the car, the trip counts as a car trip for sure; it starts when you drive off and ends when you get out; the parking spot is remembered. A brief signal dropout while driving does not end the trip. Without a beacon the app detects trips from GPS and motion data; the beacon just makes it faster and more reliable.
 - **Home beacon:** A second trigger besides the area around "Home"; usually reports arrival faster and without standstill time.
 - **Beacon UUIDs:** Enter the identifier in the "UUID" field directly below the respective beacon switch; it appears once the switch is on. Both beacons must be set to **major 5 and minor 6**.
 

@@ -9,7 +9,7 @@ This page lists what has changed compared to the last released version: first wh
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.91 |
 | **Latest released beta (TestFlight)** | 4.95 (build 9) |
 | **In review at Apple** | 4.94 (build 7), will appear on the App Store after approval |
-| **Currently in progress** | 4.961 (build 2) |
+| **Currently in progress** | 4.961 (build 3) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
@@ -65,6 +65,13 @@ For 4.961 (build 2):
 - **Crash at launch fixed:** It affected “Keep display active” during navigation.
 - **Settings:** Only one section is expanded at a time.
 - **Percentages:** Battery levels in the EV section appear in the app language (German "80 %", English "80%").
+
+For 4.961 (build 3):
+
+- **Trip detection without a beacon:** On the road, gap-free recording now separates trips and stays from GPS and motion detection alone. As soon as you drive, a stay ends. If the vehicle stands still for five minutes and motion detection no longer reports a car, the trip becomes a stay; a traffic jam does not split the trip. The vehicle beacon is now just an optional improvement.
+- **More robust vehicle beacon:** A brief signal dropout while driving no longer ends the trip; only two minutes of standstill count as getting out. If the car drives off after standing for a while, the beacon is armed again.
+- **History:** When a trip starts or ends at a "Home" section, the start or destination is now always Home, even if another saved place lies closer to the edge of the home area.
+- **Live map:** The hazard button sits on the right above the tab button, leaving room on the left for the speed limit.
 
 ## Latest released beta: 4.95 (build 9)
 

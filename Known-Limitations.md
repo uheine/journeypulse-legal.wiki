@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.961 (build 2).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.961 (build 3).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -69,6 +69,7 @@ From earlier builds, covered by automated tests but not yet driven in the car:
 - **Appointment reminders from the calendar:** not tested on the device. The travel time applies to the location at the last planning; how often iOS allows background refresh is up to the system. If you're somewhere else only shortly before departure, you may get the reminder too early or too late. Location texts that Apple Maps can't find get no reminder.
 - **Siri and Control Center:** Shortcuts in German and English; the test on the device is pending. The Control Center toggle replaces the two previous switches and has to be added again.
 - **Location when stationary and after the trip ends:** The app lowers accuracy when stationary and ends location after a trip ends in the background. Whether the track stays gap-free has not yet been checked in the car.
+- **Trip and stay on the road without a beacon (since 4.961 build 3):** The thresholds (15 km/h, five minutes without driving speed) are derived from a debug log and not yet tested in the car. Cycling briskly may produce a "trip"; a long standstill in a jam with the engine off can split the trip.
 
 ## CarPlay
 

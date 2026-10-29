@@ -62,7 +62,7 @@ Diese Funktion ist standardmäßig aus und nur für Nutzer gedacht, die eigene B
 
 Mit zwei kleinen iBeacon-Sendern (einer im Fahrzeug, einer in der Wohnung) kann JourneyPulse Fahrtbeginn und -ende sowie die Fortbewegungsart zuverlässiger erkennen. Du findest die Schalter unter **Einstellungen → Automatik zu Hause**:
 
-- **Fahrzeug-Beacon:** Im Auto erkannt gilt die Fahrt sicher als Autofahrt, sie startet beim Losfahren und endet beim Aussteigen; der Parkplatz wird gemerkt.
+- **Fahrzeug-Beacon:** Im Auto erkannt gilt die Fahrt sicher als Autofahrt, sie startet beim Losfahren und endet beim Aussteigen; der Parkplatz wird gemerkt. Ein kurzer Funkausfall während der Fahrt beendet sie nicht. Ohne Beacon erkennt die App Fahrten aus GPS und Bewegungsdaten, der Beacon macht es nur schneller und sicherer.
 - **Heim-Beacon:** Zweiter Auslöser neben dem Bereich um „Zuhause“, meldet die Ankunft meist schneller und ohne Standzeit.
 - **Beacon-UUIDs:** Die Kennung trägst du im Feld „UUID“ direkt unter dem jeweiligen Beacon-Schalter ein; es erscheint, sobald der Schalter an ist. Beide Beacons müssen auf **Major 5 und Minor 6** eingestellt sein.
 
