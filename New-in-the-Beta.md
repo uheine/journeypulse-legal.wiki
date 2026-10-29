@@ -71,6 +71,7 @@ For 4.961 (build 3):
 - **Trip detection without a beacon:** On the road, gap-free recording now separates trips and stays from GPS and motion detection alone. As soon as you drive, a stay ends. If the vehicle stands still for five minutes and motion detection no longer reports a car, the trip becomes a stay; a traffic jam does not split the trip. The vehicle beacon is now just an optional improvement.
 - **More robust vehicle beacon:** A brief signal dropout while driving no longer ends the trip; only two minutes of standstill count as getting out. If the car drives off after standing for a while, the beacon is armed again.
 - **History:** When a trip starts or ends at a "Home" section, the start or destination is now always Home, even if another saved place lies closer to the edge of the home area.
+- **Record without gaps on by default:** On new installs the switch is on, so workdays with stops along the way appear completely as trips and stays. An existing setting stays unchanged.
 - **Live map:** The hazard button sits on the right above the tab button, leaving room on the left for the speed limit.
 
 ## Latest released beta: 4.95 (build 9)
