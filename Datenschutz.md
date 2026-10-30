@@ -19,9 +19,10 @@ Die verbindliche Erklärung steht in der [Datenschutzerklärung](https://uheine.
 | Einstellungen | Lokal auf dem iPhone |
 | Backup und Export | Nur, wenn du sie bewusst startest |
 | iCloud-Sicherung (alle Daten, in deinem iCloud Drive) | Nur, wenn du sicherst |
-| Feedback und Meldungen | Per E-Mail an den Entwickler, nur wenn du sie selbst absendest |
+| Feedback und Meldungen | Per E-Mail an den Entwickler, nur wenn du sie selbst absendest. Die Feedback-Mail enthält iOS-Version und Gerätemodell. |
+| Debug-Protokoll | Lokal; an den Entwickler nur, wenn du es selbst per E-Mail sendest. Es kann Koordinaten und Ortsnamen enthalten. Der Entwickler bewahrt es auf, bis der gemeldete Fehler behoben ist. |
 
-Die Sprachfunktion verarbeitet deine Ansage nur während des Sprachstarts. Kontakte werden nur für Namensziele herangezogen, Kalendertermine nur für Termin-Erinnerungen und nur auf dem Gerät, Health-Daten nur lesend und nur, wenn du es erlaubst.
+Die Kamera dient nur dazu, Tankbelege zu fotografieren und auf dem Gerät auszulesen. Die Sprachfunktion verarbeitet deine Ansage nur während des Sprachstarts. Kontakte werden nur für Namensziele herangezogen, Kalendertermine nur für Termin-Erinnerungen und nur auf dem Gerät, Health-Daten nur lesend und nur, wenn du es erlaubst.
 
 ## Externe Dienste
 
@@ -31,16 +32,19 @@ Für einige Funktionen fragt die App externe Dienste ab. Dabei werden Kartenauss
 |---|---|
 | Routen und Kartenansicht | Apple Karten (MapKit) |
 | Fahrzeit für Termin-Erinnerungen (optional) | Apple Karten (MapKit), nur Start- und Zielkoordinate bzw. der Ortstext des Termins – nie Titel oder andere Termindaten |
-| Gefahrenstellen und Orte in der Nähe aus OpenStreetMap-Daten | Overpass-API (OpenStreetMap) |
+| Gefahrenstellen und Orte in der Nähe aus OpenStreetMap-Daten | Overpass-API (OpenStreetMap): overpass-api.de sowie die Spiegelserver kumi.systems und private.coffee |
 | Verkehrsmeldungen Autobahn | Autobahn GmbH des Bundes (offene Daten) |
 | Baustellen und Ereignisse | Mobilithek (DATEX II) |
 | Unfallhäufungen | Unfallatlas (ArcGIS) |
 | Wetterwarnungen auf der Route | Deutscher Wetterdienst |
 | Live-Verkehr (optional) | HERE Traffic, nur mit deinem eigenen Schlüssel |
 | Spritpreise und Tankstellen (optional) | Tankerkönig, nur mit deinem eigenen Schlüssel |
+| Ladesäulen, auch im Ausland (optional) | Open Charge Map, nur mit deinem eigenen Schlüssel; übermittelt wird der Kartenausschnitt |
 | Offline-Kartendaten | Download von der in den Einstellungen eingetragenen Adresse (voreingestellt: öffentliches Hugging-Face-Dataset) |
+| Websuche zu einem OBD-Fehlercode | Google, nur wenn du die Suche antippst; übermittelt werden Fehlercode und Fahrzeugbezeichnung, die Suche öffnet sich im Browser |
+| Spende außerhalb des App Stores | SumUp, nur wenn du den Spendenlink öffnest; die Zahlungsseite öffnet sich im Browser |
 
-Jede dieser Quellen lässt sich unter *Einstellungen → Warnungen* bzw. durch Verzicht auf Schlüssel und Download abschalten. Mit installierten Offline-Kartendaten berechnet die App Routen, Tempolimit und Spurempfehlung auf dem Gerät.
+Google und SumUp nutzt die App nur auf dein Antippen. Jede andere dieser Quellen lässt sich unter *Einstellungen → Warnungen* bzw. durch Verzicht auf Schlüssel und Download abschalten. Mit installierten Offline-Kartendaten berechnet die App Routen, Tempolimit und Spurempfehlung auf dem Gerät.
 
 
 

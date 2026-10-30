@@ -17,9 +17,10 @@ The binding statement is the [privacy policy](https://uheine.github.io/journeypu
 | Settings | Locally on the iPhone |
 | Backup and export | Only when you deliberately start them |
 | iCloud backup (all data, in your iCloud Drive) | Only when you back up |
-| Feedback and reports | By email to the developer, only when you send them yourself |
+| Feedback and reports | By email to the developer, only when you send them yourself. The feedback email includes the iOS version and device model. |
+| Debug log | Local; goes to the developer only if you send it by email yourself. It can contain coordinates and place names. The developer keeps it until the reported bug is fixed. |
 
-The voice feature only processes what you say during voice start. Contacts are only used for name destinations, calendar events only for appointment reminders and only on the device, health data only read-only and only if you allow it.
+The camera is only used to photograph fuel receipts and read them on the device. The voice feature only processes what you say during voice start. Contacts are only used for name destinations, calendar events only for appointment reminders and only on the device, health data only read-only and only if you allow it.
 
 ## External services
 
@@ -29,16 +30,19 @@ For some features the app queries external services. The map areas or surroundin
 |---|---|
 | Routes and map view | Apple Maps (MapKit) |
 | Travel time for appointment reminders (optional) | Apple Maps (MapKit), only start and destination coordinates or the event's location text — never the title or other event data |
-| Hazards and nearby places from OpenStreetMap data | Overpass API (OpenStreetMap) |
+| Hazards and nearby places from OpenStreetMap data | Overpass API (OpenStreetMap): overpass-api.de and the mirror servers kumi.systems and private.coffee |
 | Motorway traffic reports | Autobahn GmbH des Bundes (open data) |
 | Roadworks and events | Mobilithek (DATEX II) |
 | Accident hotspots | Unfallatlas (ArcGIS) |
 | Weather warnings on the route | Deutscher Wetterdienst (German Weather Service) |
 | Live traffic (optional) | HERE Traffic, only with your own key |
 | Fuel prices and stations (optional) | Tankerkönig, only with your own key |
+| Charging stations, also abroad (optional) | Open Charge Map, only with your own key; the map area is sent |
 | Offline map data | Download from the address entered in the settings (default: public Hugging Face dataset) |
+| Web search for an OBD fault code | Google, only when you tap the search; the fault code and vehicle name are sent, and the search opens in your browser |
+| Donation outside the App Store | SumUp, only when you open the donation link; the payment page opens in your browser |
 
-Each of these sources can be switched off under *Settings → Warnings* or by not using keys and downloads. With installed offline map data the app calculates routes, speed limit and lane guidance on the device.
+The app only uses Google and SumUp when you tap them. Every other source can be switched off under *Settings → Warnings* or by not using keys and downloads. With installed offline map data the app calculates routes, speed limit and lane guidance on the device.
 
 ## What you control yourself
 
