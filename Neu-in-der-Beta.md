@@ -8,14 +8,14 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.94 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.961 (Build 3) |
-| **Zur Prüfung bei Apple** | – |
-| **Aktuell in Arbeit** | 4.961 (Build 5), wird als Nächstes bei Apple eingereicht |
+| **Zur Prüfung bei Apple** | 4.961 (Build 6), erscheint nach der Freigabe im App Store |
+| **Aktuell in Arbeit** | – |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## Vor der Einreichung bei Apple: 4.961 (Build 5)
+## Zur Prüfung bei Apple: 4.961 (Build 6)
 
-Dieser Build wird bei Apple eingereicht und nach der Freigabe die neue App-Store-Version. Gegenüber 4.94 (Build 7) brachten die Betas 4.95 bis 4.961 Folgendes.
+Dieser Build ist bei Apple zur Prüfung eingereicht und wird nach der Freigabe die neue App-Store-Version. Die Spenden per In-App-Kauf sind mit eingereicht und stehen ebenfalls erst nach der Freigabe bereit. Gegenüber 4.94 (Build 7) brachten die Betas 4.95 bis 4.961 Folgendes.
 
 Für 4.95 (Build 1):
 
@@ -136,5 +136,9 @@ Für 4.961 (Build 5):
 
 - **App unterstützen:** Spenden laufen in der App über In-App-Käufe von Apple. Sie sind freiwillig und schalten nichts frei. SumUp steht jetzt unter [App unterstützen](App-unterstuetzen) und auf der Webseite.
 - **Quellen & Lizenzen:** Neue Seite unter *Über JourneyPulse*.
+
+Für 4.961 (Build 6):
+
+- **Berechtigungstext:** Der Text für das lokale Netzwerk nennt jetzt auch die optionale MCP-Schnittstelle.
 
 Was in 4.94 neu war, steht in den Versionshinweisen im App Store.
