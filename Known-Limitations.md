@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.961 (build 6).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.962 (build 1).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -70,6 +70,10 @@ From earlier builds, covered by automated tests but not yet driven in the car:
 - **Siri and Control Center:** Shortcuts in German and English; the test on the device is pending. The Control Center toggle replaces the two previous switches and has to be added again.
 - **Location when stationary and after the trip ends:** The app lowers accuracy when stationary and ends location after a trip ends in the background. Whether the track stays gap-free has not yet been checked in the car.
 - **Trip and stay on the road without a beacon (since 4.961 build 3):** The thresholds (15 km/h, five minutes without driving speed) are derived from a debug log and not yet tested in the car. Cycling briskly may produce a "trip"; a long standstill in a jam with the engine off can split the trip.
+
+New in 4.962 (build 1), not yet tested on the device:
+
+- **Assistant and setup:** Matching with Apple Intelligence has not yet been checked on a device with real questions. It can be wrong and is therefore marked as a guess. Without Apple Intelligence, the assistant only recognises known keywords, and setup starts directly with the questions.
 
 ## CarPlay
 

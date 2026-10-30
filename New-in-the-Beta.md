@@ -7,11 +7,17 @@ This page lists what has changed compared to App Store version 4.94.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.94 |
-| **Latest released beta (TestFlight)** | 4.961 (build 3) |
+| **Latest released beta (TestFlight)** | 4.961 (build 6) |
 | **In review at Apple** | 4.961 (build 6), will appear on the App Store after approval |
-| **Currently in progress** | – |
+| **Currently in progress** | 4.962 (build 1) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
+
+## Currently in progress: 4.962 (build 1)
+
+- **Assistant:** Under *Settings › Ask the assistant*, describe a problem in your own words, such as "My battery drains quickly". It names the right steps and opens the setting directly. Keywords work on every device. If it finds none, Apple Intelligence helps where available. Your question stays on your device.
+- **Setup:** *Settings › Start setup* configures the app to match how you use it through a few questions. With Apple Intelligence, a short description is enough to pre-fill the questions. You see every change first and only what you confirm is applied. You still set up speed camera warnings and home automation yourself.
+- **Keep it simple:** The new switch hides technical sections from the list and from search: Tracking Profiles & Energy, Personal routing, Auto-POI maintenance, OBD adapter, MCP interface, and Maintenance & diagnostics. Their values stay in effect. It is on for new installations, while existing installations keep showing everything.
 
 ## In review at Apple: 4.961 (build 6)
 

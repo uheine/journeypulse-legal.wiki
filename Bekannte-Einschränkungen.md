@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.961 (Build 6).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.962 (Build 1).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -69,6 +69,10 @@ Aus früheren Builds, durch automatische Tests abgedeckt, im Fahrzeug aber noch 
 - **Siri und Kontrollzentrum:** Kurzbefehle auf Deutsch und Englisch; der Test auf dem Gerät steht aus. Der Umschalter im Kontrollzentrum ersetzt die beiden bisherigen Schalter und muss neu hinzugefügt werden.
 - **Ortung im Stand und nach Fahrtende:** Die App senkt die Genauigkeit im Stand und beendet die Ortung nach einem Fahrtende im Hintergrund. Ob die Spur dabei lückenlos bleibt, ist noch nicht im Fahrzeug geprüft.
 - **Fahrt und Aufenthalt unterwegs ohne Beacon (seit 4.961 Build 3):** Die Schwellen (15 km/h, fünf Minuten ohne Fahrttempo) sind aus einem Debug-Log abgeleitet und noch nicht im Fahrzeug erprobt. Wer mit dem Fahrrad zügig fährt, bekommt womöglich eine „Fahrt“; ein langer Stillstand mit abgeschaltetem Motor im Stau kann die Fahrt teilen.
+
+Neu in 4.962 (Build 1), noch nicht auf dem Gerät erprobt:
+
+- **Assistent und Einrichtung:** Die Zuordnung per Apple Intelligence wurde noch nicht auf einem Gerät mit echten Fragen geprüft. Sie kann danebenliegen und ist deshalb als Vermutung gekennzeichnet. Ohne Apple Intelligence erkennt der Assistent nur bekannte Stichwörter, und die Einrichtung beginnt direkt bei den Fragen.
 
 ## CarPlay
 

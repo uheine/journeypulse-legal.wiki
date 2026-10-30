@@ -4,6 +4,14 @@
 
 Der Tab **Einstellungen** gliedert sich in acht Gruppen. Jeder Bereich lässt sich aufklappen; es ist immer nur einer gleichzeitig offen.
 
+## Hilfe und Einrichtung
+
+Ganz oben stehen drei Helfer:
+
+- **Assistent fragen:** Beschreibe ein Problem in eigenen Worten, zum Beispiel „Mein Akku geht schnell leer“. Der Assistent nennt die passenden Schritte und öffnet direkt die Einstellung, auch wenn sie sonst ausgeblendet ist.
+- **Einrichtung starten:** Wenige Fragen führen zu einem Vorschlag für deine Einstellungen. Mit Apple Intelligence kannst du deine Nutzung auch frei beschreiben und die Fragen vorausfüllen lassen. Übernommen wird nur, was du bestätigst.
+- **Einfache Einstellungen:** Blendet technische Bereiche aus der Liste und der Suche aus: Tracking-Profile & Energie, Persönliches Routing, Auto-POI Wartung, OBD-Adapter, MCP-Schnittstelle sowie Wartung & Diagnose. Die Werte bleiben wirksam. Bei Neuinstallationen ist der Schalter an.
+
 ## Aufzeichnung und Energie
 
 - **Tracking-Profile & Energie:** Hintergrundprofil, Bewegungserkennung, automatische Genauigkeit, Empfindlichkeit. Details: [Energie und Akku](Energie-und-Akku).

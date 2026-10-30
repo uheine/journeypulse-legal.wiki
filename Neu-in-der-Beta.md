@@ -7,11 +7,17 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.94 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.961 (Build 3) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.961 (Build 6) |
 | **Zur Prüfung bei Apple** | 4.961 (Build 6), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | – |
+| **Aktuell in Arbeit** | 4.962 (Build 1) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
+
+## Aktuell in Arbeit: 4.962 (Build 1)
+
+- **Assistent:** Unter *Einstellungen › Assistent fragen* beschreibst du ein Problem in eigenen Worten, zum Beispiel „Mein Akku geht schnell leer“. Er nennt die passenden Schritte und öffnet direkt die Einstellung. Stichwörter funktionieren auf jedem Gerät. Findet er keines, hilft Apple Intelligence, sofern verfügbar. Die Frage verlässt das Gerät nicht.
+- **Einrichtung:** *Einstellungen › Einrichtung starten* stellt die App über wenige Fragen passend zu deiner Nutzung ein. Mit Apple Intelligence reicht eine kurze Beschreibung, um die Fragen vorauszufüllen. Du siehst jede Änderung vorher und übernimmst nur, was du bestätigst. Blitzerwarnungen und die Automatik zu Hause richtest du weiterhin selbst ein.
+- **Einfache Einstellungen:** Der neue Schalter blendet technische Bereiche aus der Liste und der Suche aus: Tracking-Profile & Energie, Persönliches Routing, Auto-POI Wartung, OBD-Adapter, MCP-Schnittstelle sowie Wartung & Diagnose. Die Werte bleiben wirksam. Bei Neuinstallationen ist der Schalter an, bestehende Installationen zeigen weiter alles.
 
 ## Zur Prüfung bei Apple: 4.961 (Build 6)
 

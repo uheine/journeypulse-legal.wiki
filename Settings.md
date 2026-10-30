@@ -4,6 +4,14 @@
 
 The **Settings** tab is divided into eight groups. Each section can be expanded; only one is open at a time.
 
+## Help and setup
+
+Three helpers sit at the very top:
+
+- **Ask the assistant:** Describe a problem in your own words, such as "My battery drains quickly". The assistant names the right steps and opens the setting directly, even if it is otherwise hidden.
+- **Start setup:** A few questions lead to a suggestion for your settings. With Apple Intelligence you can also describe your use freely and have the questions pre-filled. Only what you confirm is applied.
+- **Keep it simple:** Hides technical sections from the list and from search: Tracking Profiles & Energy, Personal routing, Auto-POI maintenance, OBD adapter, MCP interface, and Maintenance & diagnostics. Their values stay in effect. It is on for new installations.
+
 ## Recording and energy
 
 - **Tracking Profiles & Energy:** background profile, motion detection, automatic accuracy, sensitivity. Details: [Energy and Battery](Energy-and-Battery).
