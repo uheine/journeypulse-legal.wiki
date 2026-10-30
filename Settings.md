@@ -59,7 +59,8 @@ Details: [Places and POIs](Places-and-POIs).
   - **App guide:** short guide in the app. At the end is [The Story of JourneyPulse](The-Story-of-JourneyPulse).
   - **Wiki in browser:** opens this wiki.
   - **About JourneyPulse:** version, changelog, link to the privacy policy.
-  - **Support the app:** donation via SumUp; the payment page opens in the browser. In-app purchases via Apple are disabled for now.
+  - **Sources & licenses:** the app's data sources, under *About JourneyPulse*.
+  - **Support the app:** voluntary donation through an in-app purchase from Apple; it unlocks nothing. Other ways are listed under [Support the App](Support-the-App).
   - **Show intro again:** shows the intro once more on the next launch.
 - **Send feedback:** email to the developer (apps(at)uheine.com).
 - **Maintenance & Diagnostics:** maintenance and debug, self-diagnosis for technical troubleshooting.

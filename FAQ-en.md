@@ -60,6 +60,9 @@ A Bluetooth LE adapter of the ELM327 type. See [OBD](OBD-Guide). The feature is 
 **Where is my data stored?**
 Locally on the device. See [Privacy](Privacy).
 
+**Does the app cost anything after purchase?**
+No. All features are included at no extra cost. The in-app purchases are purely voluntary donations and unlock nothing, see [Support the App](Support-the-App).
+
 **Can I use the app in English?**
 Yes, under *Settings → App → Language*. This wiki is available in German and English.
 

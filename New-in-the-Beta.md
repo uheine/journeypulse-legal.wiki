@@ -8,14 +8,14 @@ This page lists what has changed compared to App Store version 4.94.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.94 |
 | **Latest released beta (TestFlight)** | 4.961 (build 3) |
-| **In review at Apple** | 4.961 (build 3), will appear on the App Store after approval |
-| **Currently in progress** | – |
+| **In review at Apple** | – |
+| **Currently in progress** | 4.961 (build 5), to be submitted to Apple next |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In review at Apple: 4.961 (build 3)
+## Before submission to Apple: 4.961 (build 5)
 
-This build has been submitted to Apple for review and will become the new App Store version after approval. Compared to 4.94 (build 7), betas 4.95 to 4.961 brought the following.
+This build will be submitted to Apple and will become the new App Store version after approval. Compared to 4.94 (build 7), betas 4.95 to 4.961 brought the following.
 
 For 4.95 (build 1):
 
@@ -127,5 +127,14 @@ For 4.961 (build 3):
 - **History:** When a trip starts or ends at a "Home" section, the start or destination is now always Home, even if another saved place lies closer to the edge of the home area.
 - **Record without gaps on by default:** On new installs the switch is on, so workdays with stops along the way appear completely as trips and stays. An existing setting stays unchanged.
 - **Live map:** The hazard button sits on the right above the tab button, leaving room on the left for the speed limit.
+
+For 4.961 (build 4):
+
+- **Privacy details in the app bundle corrected.**
+
+For 4.961 (build 5):
+
+- **Support the app:** In the app, donations now use in-app purchases from Apple. They are voluntary and unlock nothing. SumUp now lives under [Support the App](Support-the-App) and on the website.
+- **Sources & licenses:** New page under *About JourneyPulse*.
 
 What was new in 4.94 is listed in the release notes on the App Store.

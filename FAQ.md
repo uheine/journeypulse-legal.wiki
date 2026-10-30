@@ -60,6 +60,9 @@ Ein Bluetooth-LE-Adapter nach ELM327-Art. Siehe [OBD](OBD). Die Funktion ist im 
 **Wo liegen meine Daten?**
 Lokal auf dem Gerät. Siehe [Datenschutz](Datenschutz).
 
+**Kostet die App nach dem Kauf noch etwas?**
+Nein. Alle Funktionen sind ohne weitere Kosten enthalten. Die In-App-Käufe sind reine freiwillige Spenden und schalten nichts frei, siehe [App unterstützen](App-unterstuetzen).
+
 **Kann ich die App auf Englisch nutzen?**
 Ja, unter *Einstellungen → App → Sprache*. Das Wiki gibt es auf Deutsch und Englisch.
 

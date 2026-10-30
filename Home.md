@@ -47,6 +47,7 @@ JourneyPulse in 30 Sekunden – zum Abspielen aufs Bild tippen.
 | [FAQ](FAQ) | Häufige Fragen |
 | [Bekannte Einschränkungen](Bekannte-Einschränkungen) | Was noch nicht rund läuft |
 | [Die Geschichte von JourneyPulse](Die-Geschichte-von-JourneyPulse) | Wie die App entstanden ist |
+| [App unterstützen](App-unterstuetzen) | Freiwillige Spende per SumUp oder In-App-Kauf |
 
 ## Kurz zu den Tabs
 

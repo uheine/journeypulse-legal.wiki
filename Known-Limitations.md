@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.961 (build 3).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.961 (build 5).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -99,7 +99,6 @@ See [Offline Maps](Offline-Maps).
 - Background recording needs "Always" location. Closing the app in the app switcher can restrict it. In iOS Low Power Mode the app records with slightly lower accuracy and queries warnings and OBD values less often.
 - The **MCP interface** is beta. It is reachable on the local network but only answers requests with the access token. Don't share the token.
 - Fuel prices require your own Tankerkönig key; the radius search is limited to 25 km on the server side.
-- In-app purchases (tip jar) via Apple are disabled for now. Donations are possible via SumUp, under *Settings → App → Guide & Info → Support the app*.
 
 ## Reporting bugs
 

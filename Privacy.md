@@ -40,9 +40,9 @@ For some features the app queries external services. The map areas or surroundin
 | Charging stations, also abroad (optional) | Open Charge Map, only with your own key; the map area is sent |
 | Offline map data | Download from the address entered in the settings (default: public Hugging Face dataset) |
 | Web search for an OBD fault code | Google, only when you tap the search; the fault code and vehicle name are sent, and the search opens in your browser |
-| Donation outside the App Store | SumUp, only when you open the donation link; the payment page opens in your browser |
+| Donation outside the App Store | SumUp, only when you open a donation link in the wiki or on the website; the app itself does not contact SumUp |
 
-The app only uses Google and SumUp when you tap them. Every other source can be switched off under *Settings → Warnings* or by not using keys and downloads. With installed offline map data the app calculates routes, speed limit and lane guidance on the device.
+The app only uses Google when you tap it. Every other source can be switched off under *Settings → Warnings* or by not using keys and downloads. With installed offline map data the app calculates routes, speed limit and lane guidance on the device.
 
 ## What you control yourself
 

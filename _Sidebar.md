@@ -9,7 +9,7 @@
 - [Die Geschichte](Die-Geschichte-von-JourneyPulse)
 - Benutzen: [Fahrten aufzeichnen](Fahrten-aufzeichnen) · [Navigation](Navigation) · [Warnungen](Warnungen) · [CarPlay](CarPlay) · [OBD](OBD) · [Orte und POIs](Orte-und-POIs) · [Offline-Karten](Offline-Karten) · [Hardware-Empfehlungen](Hardware-Empfehlungen)
 - Anpassen: [Energie und Akku](Energie-und-Akku) · [Einstellungen](Einstellungen)
-- Hilfe: [Datenschutz](Datenschutz) · [FAQ](FAQ) · [Bekannte Einschränkungen](Bekannte-Einschränkungen)
+- Hilfe: [Datenschutz](Datenschutz) · [FAQ](FAQ) · [Bekannte Einschränkungen](Bekannte-Einschränkungen) · [App unterstützen](App-unterstuetzen)
 
 **English**
 
@@ -20,4 +20,4 @@
 - [The Story](The-Story-of-JourneyPulse)
 - Using: [Recording Trips](Recording-Trips) · [Navigation](Navigation-Guide) · [Warnings](Warnings) · [CarPlay](CarPlay-Guide) · [OBD](OBD-Guide) · [Places and POIs](Places-and-POIs) · [Offline Maps](Offline-Maps) · [Hardware Recommendations](Hardware-Recommendations)
 - Customising: [Energy and Battery](Energy-and-Battery) · [Settings](Settings)
-- Help: [Privacy](Privacy) · [FAQ](FAQ-en) · [Known Limitations](Known-Limitations)
+- Help: [Privacy](Privacy) · [FAQ](FAQ-en) · [Known Limitations](Known-Limitations) · [Support the App](Support-the-App)

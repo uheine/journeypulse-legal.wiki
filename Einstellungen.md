@@ -59,7 +59,8 @@ Details: [Orte und POIs](Orte-und-POIs).
   - **App-Anleitung:** Kurzanleitung in der App. Am Ende steht [Die Geschichte von JourneyPulse](Die-Geschichte-von-JourneyPulse).
   - **Wiki im Browser:** öffnet dieses Wiki.
   - **Über JourneyPulse:** Version, Changelog, Link zur Datenschutzerklärung.
-  - **App unterstützen:** Spende über SumUp; die Zahlungsseite öffnet sich im Browser. In-App-Käufe über Apple sind vorerst deaktiviert.
+  - **Quellen & Lizenzen:** Datenquellen der App, unter *Über JourneyPulse*.
+  - **App unterstützen:** Freiwillige Spende per In-App-Kauf über Apple; sie schaltet nichts frei. Weitere Wege stehen unter [App unterstützen](App-unterstuetzen).
   - **Intro erneut anzeigen:** zeigt das Intro beim nächsten Start noch einmal.
 - **Feedback senden:** E-Mail an die Entwicklung (apps(at)uheine.com).
 - **Wartung & Diagnose:** Wartung und Debug, Self-Diagnose für technische Fehlersuche.

@@ -42,9 +42,9 @@ Für einige Funktionen fragt die App externe Dienste ab. Dabei werden Kartenauss
 | Ladesäulen, auch im Ausland (optional) | Open Charge Map, nur mit deinem eigenen Schlüssel; übermittelt wird der Kartenausschnitt |
 | Offline-Kartendaten | Download von der in den Einstellungen eingetragenen Adresse (voreingestellt: öffentliches Hugging-Face-Dataset) |
 | Websuche zu einem OBD-Fehlercode | Google, nur wenn du die Suche antippst; übermittelt werden Fehlercode und Fahrzeugbezeichnung, die Suche öffnet sich im Browser |
-| Spende außerhalb des App Stores | SumUp, nur wenn du den Spendenlink öffnest; die Zahlungsseite öffnet sich im Browser |
+| Spende außerhalb des App Stores | SumUp, nur wenn du im Wiki oder auf der Webseite einen Spendenlink öffnest; die App selbst ruft SumUp nicht auf |
 
-Google und SumUp nutzt die App nur auf dein Antippen. Jede andere dieser Quellen lässt sich unter *Einstellungen → Warnungen* bzw. durch Verzicht auf Schlüssel und Download abschalten. Mit installierten Offline-Kartendaten berechnet die App Routen, Tempolimit und Spurempfehlung auf dem Gerät.
+Google nutzt die App nur auf dein Antippen. Jede andere dieser Quellen lässt sich unter *Einstellungen → Warnungen* bzw. durch Verzicht auf Schlüssel und Download abschalten. Mit installierten Offline-Kartendaten berechnet die App Routen, Tempolimit und Spurempfehlung auf dem Gerät.
 
 
 

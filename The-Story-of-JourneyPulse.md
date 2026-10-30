@@ -42,7 +42,7 @@ I have a good job that actually keeps me busy. Still, I put a lot of time into t
 
 I think the range of features and the effort justify this price change. Once you've bought JourneyPulse, you pay nothing more; updates remain free. This page is always kept up to date.
 
-If you like JourneyPulse, you can send me a donation under *Settings → App → Guide & Info → Support the app*.
+All features are included at no extra cost. If you like JourneyPulse, you can send me a voluntary [donation](Support-the-App).
 
 My cat will be pleased.
 

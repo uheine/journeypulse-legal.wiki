@@ -42,7 +42,7 @@ Ich habe einen guten Job, der mich eigentlich auslastet. Trotzdem stecke ich vie
 
 Ich denke, dass Funktionsumfang und Aufwand diese Preisänderung rechtfertigen. Wer JourneyPulse einmal gekauft hat, zahlt danach nichts mehr; Updates bleiben kostenlos. Diese Seite wird immer auf dem aktuellen Stand gehalten.
 
-Wenn dir JourneyPulse gefällt, kannst du mir unter *Einstellungen → App → Anleitung & Info → App unterstützen* eine Spende zukommen lassen.
+Alle Funktionen sind ohne weitere Kosten enthalten. Wenn dir JourneyPulse gefällt, kannst du mir freiwillig eine [Spende](App-unterstuetzen) zukommen lassen.
 
 Mein Kater freut sich.
 
