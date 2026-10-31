@@ -43,6 +43,7 @@ JourneyPulse in 30 Sekunden – zum Abspielen aufs Bild tippen.
 | [Hardware-Empfehlungen](Hardware-Empfehlungen) | Passende iBeacons und OBD-Adapter |
 | [Energie und Akku](Energie-und-Akku) | Ortungsmodi, Live Activity, Dynamic Island |
 | [Einstellungen](Einstellungen) | Überblick aller Einstellungsbereiche |
+| [Optionale Dienste](Optionale-Dienste) | Dienste mit eigenem Schlüssel: Links und Anleitung |
 | [Datenschutz](Datenschutz) | Welche Daten wo liegen |
 | [FAQ](FAQ) | Häufige Fragen |
 | [Bekannte Einschränkungen](Bekannte-Einschränkungen) | Was noch nicht rund läuft |

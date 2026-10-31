@@ -38,7 +38,7 @@ In der Automatik gibt es optionale **Beacons** (Fahrzeug und Zuhause), die Fahrt
 ## Warnungen
 
 - **Warnungen & Töne:** Hauptschalter, Banner im Vordergrund, Banner vorlesen, System-Mitteilungen, Hinweiston, automatisches Schließen, Radius und Abkühlzeit, Blitzer (optional).
-- **Datenquellen und Kategorien:** Overpass, Mobilithek, Unfallatlas, Autobahn GmbH und HERE Traffic (optional, mit eigenem Schlüssel) sowie welche Arten von Meldungen angezeigt werden. Details: [Warnungen](Warnungen).
+- **Datenquellen und Kategorien:** Overpass, Mobilithek, Unfallatlas, Autobahn GmbH und HERE Traffic ([optional, mit eigenem Schlüssel](Optionale-Dienste)) sowie welche Arten von Meldungen angezeigt werden. Details: [Warnungen](Warnungen).
 
 ## Orte und POIs
 

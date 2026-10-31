@@ -48,7 +48,7 @@ Unter **Gefahren-Daten → Quellen** schaltest du die Datenquellen einzeln:
 | **OpenStreetMap** | Gefahrenstellen wie Verkehrsberuhigung, Baustellen, Unfallhäufungen | Standardmäßig an. |
 | **Autobahn GmbH** | Baustellen, Sperrungen und Verkehrsmeldungen auf Bundesautobahnen | Offene Daten, ohne Schlüssel und Anmeldung. Standardmäßig aus; je Dienst einzeln schaltbar. Nur Bundesautobahnen. |
 | **Unfallatlas** | Unfallschwerpunkte aus amtlichen Unfalldaten | Standardmäßig aus; die Datenadresse ist voreingestellt. |
-| **HERE Traffic** | Live-Verkehrslage | Standardmäßig aus; braucht einen eigenen, kostenlosen Schlüssel von HERE. |
+| **HERE Traffic** | Live-Verkehrslage | Standardmäßig aus; braucht einen eigenen Schlüssel von HERE, das Konto verlangt Zahlungsdaten. [Anleitung](Optionale-Dienste#here-traffic-live-verkehr). |
 | **Mobilithek (DATEX II)** | Amtliche Verkehrsereignisse | Standardmäßig aus; erwartet Feed-Adressen, die du selbst eintragen musst. Eher für Fortgeschrittene. |
 
 Die Daten werden lokal zwischengespeichert. Unter „Deduplizierung & Cache“ stellst du ein, wie lange (z. B. Mobilithek 6–72 Stunden, Unfallatlas 7–60 Tage) und ab welchem Abstand doppelte Meldungen zusammengefasst werden (50 bis 300 m). Verkehrsmeldungen der Autobahn GmbH gelten nur kurz (Minuten), Baustellen mehrere Stunden.

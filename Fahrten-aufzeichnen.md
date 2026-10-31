@@ -100,6 +100,6 @@ Unter **Mehr → Tanken** führst du ein Tankprotokoll:
 - **Tankstrategie:** Verbrauch je Straßentyp aus OBD-Fahrten, günstigste Tankzeit. Optional *Lohnende Tankstopps vorschlagen* und automatische Tankstellenerkennung bei einem Halt.
 - Der Tankstopp-Planer der Navigation schlägt bei zu geringer Reichweite die günstigste Tankstelle entlang der Route vor, siehe [Navigation](Navigation).
 
-Für automatisch vorbelegte Preise brauchst du einen kostenlosen Tankerkönig-Schlüssel (optional). Verbrauch aus dem Fahrzeug setzt einen OBD-Adapter voraus, siehe [OBD](OBD).
+Für automatisch vorbelegte Preise brauchst du einen kostenlosen [Tankerkönig-Schlüssel](Optionale-Dienste#tankerkönig-spritpreise) (optional). Verbrauch aus dem Fahrzeug setzt einen OBD-Adapter voraus, siehe [OBD](OBD).
 
 Weitere Fragen: [FAQ](FAQ) · [Bekannte Einschränkungen](Bekannte-Einschränkungen)

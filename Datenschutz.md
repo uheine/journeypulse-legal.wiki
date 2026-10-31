@@ -37,9 +37,9 @@ Für einige Funktionen fragt die App externe Dienste ab. Dabei werden Kartenauss
 | Baustellen und Ereignisse | Mobilithek (DATEX II) |
 | Unfallhäufungen | Unfallatlas (ArcGIS) |
 | Wetterwarnungen auf der Route | Deutscher Wetterdienst |
-| Live-Verkehr (optional) | HERE Traffic, nur mit deinem eigenen Schlüssel |
-| Spritpreise und Tankstellen (optional) | Tankerkönig, nur mit deinem eigenen Schlüssel |
-| Ladesäulen, auch im Ausland (optional) | Open Charge Map, nur mit deinem eigenen Schlüssel; übermittelt wird der Kartenausschnitt |
+| Live-Verkehr (optional) | HERE Traffic, nur mit deinem [eigenen Schlüssel](Optionale-Dienste) |
+| Spritpreise und Tankstellen (optional) | Tankerkönig, nur mit deinem [eigenen Schlüssel](Optionale-Dienste) |
+| Ladesäulen, auch im Ausland (optional) | Open Charge Map, nur mit deinem [eigenen Schlüssel](Optionale-Dienste); übermittelt wird der Kartenausschnitt |
 | Offline-Kartendaten | Download von der in den Einstellungen eingetragenen Adresse (voreingestellt: öffentliches Hugging-Face-Dataset) |
 | Websuche zu einem OBD-Fehlercode | Google, nur wenn du die Suche antippst; übermittelt werden Fehlercode und Fahrzeugbezeichnung, die Suche öffnet sich im Browser |
 | Spende außerhalb des App Stores | SumUp, nur wenn du im Wiki oder auf der Webseite einen Spendenlink öffnest; die App selbst ruft SumUp nicht auf |

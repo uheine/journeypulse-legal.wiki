@@ -38,7 +38,7 @@ The automation has optional **beacons** (vehicle and home) that detect trip star
 ## Warnings
 
 - **Warnings & tones:** main switch, banner in foreground, read banner aloud, system notifications, alert tone, automatic closing, radius and cooldown, speed cameras (optional).
-- **Data sources and categories:** Overpass, Mobilithek, Unfallatlas, Autobahn GmbH and HERE Traffic (optional, with your own key), and which types of reports are shown. Details: [Warnings](Warnings).
+- **Data sources and categories:** Overpass, Mobilithek, Unfallatlas, Autobahn GmbH and HERE Traffic ([optional, with your own key](Optional-Services)), and which types of reports are shown. Details: [Warnings](Warnings).
 
 ## Places and POIs
 

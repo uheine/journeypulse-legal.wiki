@@ -43,6 +43,7 @@ JourneyPulse in 30 seconds – tap the image to play (the video is in German).
 | [Hardware Recommendations](Hardware-Recommendations) | Suitable iBeacons and OBD adapters |
 | [Energy and Battery](Energy-and-Battery) | Location modes, Live Activity, Dynamic Island |
 | [Settings](Settings) | Overview of all settings sections |
+| [Optional Services](Optional-Services) | Services with your own key: links and instructions |
 | [Privacy](Privacy) | Which data is stored where |
 | [FAQ](FAQ-en) | Frequently asked questions |
 | [Known Limitations](Known-Limitations) | What doesn't work smoothly yet |

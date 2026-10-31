@@ -109,7 +109,7 @@ See [Offline Maps](Offline-Maps).
 
 - Background recording needs "Always" location. Closing the app in the app switcher can restrict it. In iOS Low Power Mode the app records with slightly lower accuracy and queries warnings and OBD values less often.
 - The **MCP interface** is beta. It is reachable on the local network but only answers requests with the access token. Don't share the token.
-- Fuel prices require your own Tankerkönig key; the radius search is limited to 25 km on the server side.
+- Fuel prices require your own [Tankerkönig key](Optional-Services#tankerkönig-fuel-prices); the radius search is limited to 25 km on the server side.
 
 ## Reporting bugs
 

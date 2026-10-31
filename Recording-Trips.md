@@ -100,6 +100,6 @@ Under **More → Fuel** you keep a fuel log:
 - **Refuelling strategy:** consumption per road type from OBD trips, cheapest time to refuel. Optionally *Suggest worthwhile fuel stops* and automatic fuel station detection during a stop.
 - The navigation's fuel stop planner suggests the cheapest station along the route when range is too low, see [Navigation](Navigation-Guide).
 
-For automatically pre-filled prices you need a free Tankerkönig key (optional). Consumption from the vehicle requires an OBD adapter, see [OBD](OBD-Guide).
+For automatically pre-filled prices you need a free [Tankerkönig key](Optional-Services#tankerkönig-fuel-prices) (optional). Consumption from the vehicle requires an OBD adapter, see [OBD](OBD-Guide).
 
 More questions: [FAQ](FAQ-en) · [Known Limitations](Known-Limitations)

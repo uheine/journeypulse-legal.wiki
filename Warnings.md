@@ -48,7 +48,7 @@ Under **Hazard data → Sources** you switch the data sources individually:
 | **OpenStreetMap** | Hazards such as traffic calming, roadworks, accident hotspots | On by default. |
 | **Autobahn GmbH** | Roadworks, closures and traffic reports on German federal motorways | Open data, no key or sign-up. Off by default; each service can be switched separately. Federal motorways only. |
 | **Unfallatlas** | Accident hotspots from official accident data | Off by default; the data address is pre-set. |
-| **HERE Traffic** | Live traffic | Off by default; needs your own free key from HERE. |
+| **HERE Traffic** | Live traffic | Off by default; needs your own key from HERE, and the account requires payment details. [Instructions](Optional-Services#here-traffic-live-traffic). |
 | **Mobilithek (DATEX II)** | Official traffic events | Off by default; expects feed addresses that you have to enter yourself. More for advanced users. |
 
 The data is cached locally. Under "Deduplication & cache" you set how long (e.g. Mobilithek 6–72 hours, Unfallatlas 7–60 days) and from what distance duplicate reports are merged (50 to 300 m). Traffic reports from Autobahn GmbH are only valid briefly (minutes), roadworks for several hours.

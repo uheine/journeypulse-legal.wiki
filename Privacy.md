@@ -35,9 +35,9 @@ For some features the app queries external services. The map areas or surroundin
 | Roadworks and events | Mobilithek (DATEX II) |
 | Accident hotspots | Unfallatlas (ArcGIS) |
 | Weather warnings on the route | Deutscher Wetterdienst (German Weather Service) |
-| Live traffic (optional) | HERE Traffic, only with your own key |
-| Fuel prices and stations (optional) | Tankerkönig, only with your own key |
-| Charging stations, also abroad (optional) | Open Charge Map, only with your own key; the map area is sent |
+| Live traffic (optional) | HERE Traffic, only with [your own key](Optional-Services) |
+| Fuel prices and stations (optional) | Tankerkönig, only with [your own key](Optional-Services) |
+| Charging stations, also abroad (optional) | Open Charge Map, only with [your own key](Optional-Services); the map area is sent |
 | Offline map data | Download from the address entered in the settings (default: public Hugging Face dataset) |
 | Web search for an OBD fault code | Google, only when you tap the search; the fault code and vehicle name are sent, and the search opens in your browser |
 | Donation outside the App Store | SumUp, only when you open a donation link in the wiki or on the website; the app itself does not contact SumUp |
