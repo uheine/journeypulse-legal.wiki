@@ -7,21 +7,36 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.94 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.961 (Build 6) |
-| **Zur Prüfung bei Apple** | 4.961 (Build 6), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.962 (Build 1) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.971 (Build 1) |
+| **Zur Prüfung bei Apple** | 4.971 (Build 1), erscheint nach der Freigabe im App Store |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## Aktuell in Arbeit: 4.962 (Build 1)
+## Zur Prüfung bei Apple: 4.971 (Build 1)
+
+Dieser Build ist bei Apple zur Prüfung eingereicht und wird nach der Freigabe die neue App-Store-Version. Er ersetzt die zuvor eingereichte 4.961 (Build 6) und behebt Fehler, die dort aufgefallen sind. Die Spenden per In-App-Kauf stehen ebenfalls erst nach der Freigabe bereit.
+
+Für 4.971 (Build 1):
+
+- **Intro:** Das Intro fragt jetzt eine Sache je Bildschirm und nennt bei jeder Ablehnung, was dann nicht funktioniert. Vor den Systemdialogen steht ein Button „Weiter“.
+- **Offline-Karten:** Der Download läuft im Hintergrund weiter, auch wenn du die App wechselst oder das iPhone sperrst. Wer im Intro keine Karten laden möchte, bestätigt das ausdrücklich. Details: [Offline-Karten](Offline-Karten).
+- **POIs auf der Live-Karte:** POIs auf der Karte und in der Liste „in der Nähe“ öffnen einen Dialog zum Navigieren. Bei laufender Navigation wird der POI auf Wunsch zum nächsten Zwischenziel, und die Etappe wird sofort neu berechnet.
+- **Rückkehr der Live-Karte:** Die Karte kehrt erst nach 60 statt 15 Sekunden zur eigenen Position zurück. Ein eigener Button holt sie sofort zurück.
+- **Stimme:** Die Auswahl zeigt alle auf dem iPhone installierten Stimmen nach Sprache und spielt beim Antippen eine Probeansage. Eine Kurzanleitung erklärt, wie du weitere Stimmen installierst. Die Ansagetexte folgen der Sprache der Stimme.
+- **Verlauf:** Langsamer Autoverkehr erscheint nicht mehr als Fahrrad, auch bei bereits aufgezeichneten Fahrten.
+- **Absturz behoben:** Die App stürzte beim Anfragen der Spracherkennung ab.
+- **Einstellungen:** Hinweistexte und lange Auswahlzeilen werden nicht mehr abgeschnitten.
+- **Apple Health:** Die nicht genutzte Berechtigung ist entfernt. Die App liest keine Health-Daten.
+
+Für 4.962 (Build 1):
 
 - **Assistent:** Unter *Einstellungen › Assistent fragen* beschreibst du ein Problem in eigenen Worten, zum Beispiel „Mein Akku geht schnell leer“. Er nennt die passenden Schritte und öffnet direkt die Einstellung. Stichwörter funktionieren auf jedem Gerät. Findet er keines, hilft Apple Intelligence, sofern verfügbar. Die Frage verlässt das Gerät nicht.
 - **Einrichtung:** *Einstellungen › Einrichtung starten* stellt die App über wenige Fragen passend zu deiner Nutzung ein. Mit Apple Intelligence reicht eine kurze Beschreibung, um die Fragen vorauszufüllen. Du siehst jede Änderung vorher und übernimmst nur, was du bestätigst. Blitzerwarnungen und die Automatik zu Hause richtest du weiterhin selbst ein.
 - **Einfache Einstellungen:** Der neue Schalter blendet technische Bereiche aus der Liste und der Suche aus: Tracking-Profile & Energie, Persönliches Routing, Auto-POI Wartung, OBD-Adapter, MCP-Schnittstelle sowie Wartung & Diagnose. Die Werte bleiben wirksam. Bei Neuinstallationen ist der Schalter an, bestehende Installationen zeigen weiter alles.
 
-## Zur Prüfung bei Apple: 4.961 (Build 6)
+## Bereits in den Betas 4.95 bis 4.961
 
-Dieser Build ist bei Apple zur Prüfung eingereicht und wird nach der Freigabe die neue App-Store-Version. Die Spenden per In-App-Kauf sind mit eingereicht und stehen ebenfalls erst nach der Freigabe bereit. Gegenüber 4.94 (Build 7) brachten die Betas 4.95 bis 4.961 Folgendes.
+Gegenüber 4.94 (Build 7) brachten die Betas 4.95 bis 4.961 außerdem Folgendes.
 
 Für 4.95 (Build 1):
 

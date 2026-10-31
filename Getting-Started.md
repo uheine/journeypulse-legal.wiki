@@ -14,8 +14,8 @@ This page walks you through the requirements, setup and the permissions JourneyP
 ## First launch
 
 1. **Choose a language:** On first launch the app asks once for German or English. You can change the language later under *Settings → App → Language* without restarting the app.
-2. **Go through the intro:** The intro has four pages: Welcome, Basics, Permissions and "Ready to go". Tap "Let's go" to finish.
-3. **Grant permissions:** On the third page you can request each permission individually (see below).
+2. **Go through the intro:** The intro asks one question per screen, for example about usage, recording, warnings, CarPlay and offline maps. It skips what doesn't apply to you. At the end it shows what is restricted, and "Let's go" finishes it.
+3. **Grant permissions:** The app explains each permission before the system dialog, and "Next" opens the dialog (see below). If you decline, it tells you what won't work.
 
 A detailed guide is always available in the app under *Settings → App Guide*.
 
@@ -35,7 +35,6 @@ The app explains each permission before iOS asks for it. Without a permission th
 | **Bluetooth** | Connection to an OBD2 adapter and to optional beacons. | Optional |
 | **Camera** | Photograph fuel receipts and read them automatically. | Optional |
 | **Face ID** | Confirmation before the diagnostics module writes anything to a control unit. | Optional |
-| **Apple Health (read)** | Steps, distance and active energy to compare with your trips. The app writes no health data without your explicit consent. | Optional |
 | **Local Network** | Only if you enter an address on your local network for offline map data. | Optional |
 
 You can see the current status under *Settings → App → Permissions → Show status*. From there you can also jump straight into the iOS system settings.

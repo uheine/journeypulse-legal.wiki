@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Datenschutz)
 
-Short version for users: **Your trips, places and movement data are stored locally on your device.** JourneyPulse has no user account and does not pass tracking, location, health or motion data to third parties.
+Short version for users: **Your trips, places and movement data are stored locally on your device.** JourneyPulse has no user account and does not pass tracking, location or motion data to third parties.
 
 The binding statement is the [privacy policy](https://uheine.github.io/journeypulse-legal/datenschutz.html) (in German). You can also reach it in the app under *Settings → App → Guide & Info → About JourneyPulse → Privacy*. This page only summarises it.
 
@@ -20,7 +20,7 @@ The binding statement is the [privacy policy](https://uheine.github.io/journeypu
 | Feedback and reports | By email to the developer, only when you send them yourself. The feedback email includes the iOS version and device model. |
 | Debug log | Local; goes to the developer only if you send it by email yourself. It can contain coordinates and place names. The developer keeps it until the reported bug is fixed. |
 
-The camera is only used to photograph fuel receipts and read them on the device. The voice feature only processes what you say during voice start. Contacts are only used for name destinations, calendar events only for appointment reminders and only on the device, health data only read-only and only if you allow it.
+The camera is only used to photograph fuel receipts and read them on the device. The voice feature only processes what you say during voice start. Contacts are only used for name destinations, calendar events only for appointment reminders and only on the device.
 
 ## External services
 

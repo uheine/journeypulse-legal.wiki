@@ -14,8 +14,8 @@ Diese Seite führt dich durch Voraussetzungen, Einrichtung und die Berechtigunge
 ## Ablauf beim ersten Start
 
 1. **Sprache wählen:** Beim ersten Start fragt die App einmalig nach Deutsch oder Englisch. Du kannst die Sprache später unter *Einstellungen → App → Sprache* ändern, ohne die App neu zu starten.
-2. **Intro durchgehen:** Das Intro hat vier Seiten: Willkommen, Grundlagen, Berechtigungen und „Startklar“. Mit „Los geht’s“ beendest du es.
-3. **Berechtigungen erteilen:** Auf der dritten Seite kannst du die Freigaben einzeln anfragen (siehe unten).
+2. **Intro durchgehen:** Das Intro stellt eine Frage je Bildschirm, etwa zu Nutzung, Aufzeichnung, Warnungen, CarPlay und Offline-Karten. Was für dich nicht passt, überspringt es. Am Ende zeigt es, was eingeschränkt ist, und mit „Los geht’s“ beendest du es.
+3. **Berechtigungen erteilen:** Vor jedem Systemdialog erklärt die App die Freigabe, „Weiter“ öffnet den Dialog (siehe unten). Lehnst du ab, nennt sie, was dann nicht funktioniert.
 
 Eine ausführliche Anleitung findest du jederzeit in der App unter *Einstellungen → App-Anleitung*.
 
@@ -35,7 +35,6 @@ Die App erklärt jede Freigabe, bevor iOS sie abfragt. Ohne Freigabe bleibt die 
 | **Bluetooth** | Verbindung zu einem OBD2-Adapter und zu optionalen Beacons. | Optional |
 | **Kamera** | Tankbelege fotografieren und automatisch auslesen. | Optional |
 | **Face ID** | Bestätigung, bevor im Diagnose-Modul etwas ins Steuergerät geschrieben wird. | Optional |
-| **Apple Health (Lesen)** | Schritte, Strecke und Aktivenergie zum Abgleich mit deinen Trips. Die App schreibt keine Gesundheitsdaten ohne deine ausdrückliche Zustimmung. | Optional |
 | **Lokales Netzwerk** | Nur wenn du für Offline-Kartendaten eine Adresse im lokalen Netzwerk einträgst. | Optional |
 
 Den aktuellen Stand siehst du unter *Einstellungen → App → Berechtigungen → Status anzeigen*. Dort kommst du auch direkt in die iOS-Systemeinstellungen.

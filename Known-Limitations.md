@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.962 (build 1).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.971 (build 1).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -75,6 +75,13 @@ New in 4.962 (build 1), not yet tested on the device:
 
 - **Assistant and setup:** Matching with Apple Intelligence has not yet been checked on a device with real questions. It can be wrong and is therefore marked as a guess. Without Apple Intelligence, the assistant only recognises known keywords, and setup starts directly with the questions.
 
+New in 4.971 (build 1), not yet tested on the device:
+
+- **Offline maps in the background:** Whether the download survives switching apps, locking the device and force-quitting the app has not yet been checked.
+- **POIs on the live map:** Whether tapping a POI on the map responds reliably has not yet been checked.
+- **Voice picker:** The picker and the sample announcement are only covered by automated tests.
+- **Speech recognition:** The crash fix has not yet been confirmed on a device.
+
 ## CarPlay
 
 - A motorway on-ramp is sometimes announced as "turn left/right/left" instead of "follow the on-ramp".
@@ -92,9 +99,9 @@ See [OBD](OBD-Guide).
 
 ## Offline maps
 
-- The tile set for Germany is around **5 GB**. It must be downloaded in the foreground; if you switch apps, the download stops.
+- The tile set for DACH is around **6.6 GB**. The download keeps running in the background and waits when no suitable network is available; it only uses cellular if you switch that on.
 - Without tiles there is no offline routing, no speed limit, no lane guidance and no personal routing.
-- There is only Germany; further countries are not planned for now.
+- DACH and Tunisia are available; outside these areas Apple Maps calculates the route.
 
 See [Offline Maps](Offline-Maps).
 

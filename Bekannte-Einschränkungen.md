@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.962 (Build 1).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.971 (Build 1).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -74,6 +74,13 @@ Neu in 4.962 (Build 1), noch nicht auf dem Gerät erprobt:
 
 - **Assistent und Einrichtung:** Die Zuordnung per Apple Intelligence wurde noch nicht auf einem Gerät mit echten Fragen geprüft. Sie kann danebenliegen und ist deshalb als Vermutung gekennzeichnet. Ohne Apple Intelligence erkennt der Assistent nur bekannte Stichwörter, und die Einrichtung beginnt direkt bei den Fragen.
 
+Neu in 4.971 (Build 1), noch nicht auf dem Gerät erprobt:
+
+- **Offline-Karten im Hintergrund:** Ob der Download App-Wechsel, Gerätesperre und ein Zwangsbeenden der App übersteht, ist noch nicht geprüft.
+- **POIs auf der Live-Karte:** Ob das Antippen eines POI auf der Karte zuverlässig anspricht, ist noch nicht geprüft.
+- **Stimmenauswahl:** Die Auswahl und die Probeansage sind nur durch automatische Tests abgedeckt.
+- **Spracherkennung:** Die Behebung des Absturzes ist noch nicht auf einem Gerät bestätigt.
+
 ## CarPlay
 
 - Eine Autobahnauffahrt wird teils als „links/rechts/links abbiegen“ angesagt statt als „Auffahrt folgen“.
@@ -91,9 +98,9 @@ Siehe [OBD](OBD).
 
 ## Offline-Karten
 
-- Der Kachelsatz für Deutschland ist rund **5 GB** groß. Er muss im Vordergrund geladen werden; wechselst du die App, bricht der Download ab.
+- Der Kachelsatz für DACH ist rund **6,6 GB** groß. Der Download läuft im Hintergrund weiter und wartet ohne passendes Netz; über Mobilfunk lädt er nur, wenn du das einschaltest.
 - Ohne Kacheln gibt es kein Offline-Routing, kein Tempolimit, keine Spurempfehlung und kein persönliches Routing.
-- Es gibt nur Deutschland; weitere Länder sind vorerst nicht geplant.
+- Verfügbar sind DACH und Tunesien; außerhalb dieser Gebiete routet Apple Maps.
 
 Siehe [Offline-Karten](Offline-Karten).
 

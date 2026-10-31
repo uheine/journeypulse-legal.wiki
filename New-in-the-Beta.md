@@ -7,21 +7,36 @@ This page lists what has changed compared to App Store version 4.94.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.94 |
-| **Latest released beta (TestFlight)** | 4.961 (build 6) |
-| **In review at Apple** | 4.961 (build 6), will appear on the App Store after approval |
-| **Currently in progress** | 4.962 (build 1) |
+| **Latest released beta (TestFlight)** | 4.971 (build 1) |
+| **In review at Apple** | 4.971 (build 1), will appear on the App Store after approval |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## Currently in progress: 4.962 (build 1)
+## In review at Apple: 4.971 (build 1)
+
+This build has been submitted to Apple for review and will become the new App Store version after approval. It replaces the previously submitted 4.961 (build 6) and fixes bugs found in it. In-app purchase donations will also only be available after approval.
+
+For 4.971 (build 1):
+
+- **Intro:** The intro now asks one thing per screen and tells you what won't work if you decline. A "Next" button comes before the system dialogs.
+- **Offline maps:** The download keeps running in the background, even if you switch apps or lock the iPhone. If you don't want to download maps during the intro, you confirm that explicitly. Details: [Offline Maps](Offline-Maps).
+- **POIs on the live map:** POIs on the map and in the "nearby" list open a navigation dialog. During navigation, you can make the POI your next waypoint, and the leg is recalculated right away.
+- **Live map returning to you:** The map now returns to your position after 60 instead of 15 seconds. A dedicated button brings it back immediately.
+- **Voice:** The picker shows all voices installed on your iPhone, grouped by language, and plays a sample when you tap one. A short guide explains how to install more voices. Announcements follow the language of the voice.
+- **History:** Slow car traffic no longer appears as cycling, including on trips already recorded.
+- **Crash fixed:** The app crashed when requesting speech recognition.
+- **Settings:** Hints and long picker rows are no longer cut off.
+- **Apple Health:** The unused permission has been removed. The app reads no Health data.
+
+For 4.962 (build 1):
 
 - **Assistant:** Under *Settings › Ask the assistant*, describe a problem in your own words, such as "My battery drains quickly". It names the right steps and opens the setting directly. Keywords work on every device. If it finds none, Apple Intelligence helps where available. Your question stays on your device.
 - **Setup:** *Settings › Start setup* configures the app to match how you use it through a few questions. With Apple Intelligence, a short description is enough to pre-fill the questions. You see every change first and only what you confirm is applied. You still set up speed camera warnings and home automation yourself.
 - **Keep it simple:** The new switch hides technical sections from the list and from search: Tracking Profiles & Energy, Personal routing, Auto-POI maintenance, OBD adapter, MCP interface, and Maintenance & diagnostics. Their values stay in effect. It is on for new installations, while existing installations keep showing everything.
 
-## In review at Apple: 4.961 (build 6)
+## Already in betas 4.95 to 4.961
 
-This build has been submitted to Apple for review and will become the new App Store version after approval. In-app purchase donations were submitted with it and will also only be available after approval. Compared to 4.94 (build 7), betas 4.95 to 4.961 brought the following.
+Compared to 4.94 (build 7), betas 4.95 to 4.961 also brought the following.
 
 For 4.95 (build 1):
 

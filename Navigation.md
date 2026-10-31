@@ -65,7 +65,7 @@ Der Kalenderzugriff ist optional. Du erteilst ihn im Intro oder beim Einschalten
 - **Ausfahrten und Autobahnkreuze** nennen Nummer, Straße und Ziel wie auf dem Schild, z. B. „Ausfahrt 102 · A 3 · Nürnberg · München“.
 - **Kurvenwarnung:** Vor scharfen Kurven außerorts gibt es eine Warnung („Achtung, scharfe Kurve rechts“). Innerorts, im Kreisverkehr und bei normalen Abbiegungen bleibt sie stumm.
 - **Ansagen auf das Nötigste beschränken:** Mit diesem Schalter spricht die App nur noch die Abbiegeanweisung direkt vor dem Manöver und abknickende Vorfahrten. Vorankündigungen, Kurvenwarnungen, Gefahren entlang der Route und der Hinweis auf eine Neuberechnung bleiben stumm; Banner und Anzeige ändern sich nicht. Der Schalter ist standardmäßig aus.
-- Stimme, Sprachstil und Kurvenwarnungen stellst du unter **Einstellungen → Navigation & Ansagen → Sprachausgabe** ein. Wählst du eine englische Stimme, kommen auch die Ansagen auf Englisch – Abbiegehinweise ebenso wie Gefahren-, Tank- und Wetteransagen.
+- Stimme, Sprachstil und Kurvenwarnungen stellst du unter **Einstellungen → Navigation & Ansagen → Sprachausgabe** ein. Die Auswahl zeigt alle auf dem iPhone installierten Stimmen und spielt beim Antippen eine Probeansage. Weitere Stimmen installierst du in der iOS-App Einstellungen unter *Bedienungshilfen → Lesen & Sprechen → Stimmen*; Siri-Stimmen stehen Apps nicht zur Verfügung. Wählst du eine englische Stimme, kommen auch die Ansagen auf Englisch – Abbiegehinweise ebenso wie Gefahren-, Tank- und Wetteransagen.
 - Die Audio-Verbindung über Bluetooth und CarPlay wird warmgehalten, damit auch die erste Ansage nach längerer Stille hörbar ist. Laufende Musik wird nur kurz während einer Ansage leiser. Unter **Audioausgabe** lassen sich Ansagen fest auf den iPhone-Lautsprecher oder auf die Freisprecheinrichtung legen.
 
 Weichst du dauerhaft von der Route ab, berechnet die App sie neu und sagt das kurz an („Route wird neu berechnet“). Der Positionspfeil bleibt dabei auf der Route, statt bei jedem ungenauen GPS-Punkt daneben zu springen – erst bei echter Abweichung zeigt die Karte wieder deine rohe Position.
@@ -94,7 +94,9 @@ Beim Fahren zeigt die Karte das Tempolimit der aktuellen Straße als Verkehrszei
 
 ## Karte verschieben und Folgemodus
 
-Während der Navigation kannst du die Karte frei verschieben und zoomen. 15 Sekunden nach der letzten Geste folgt die Karte wieder deiner Position; der Standort-Knopf holt sie sofort zurück.
+Während der Navigation kannst du die Karte frei verschieben und zoomen. 60 Sekunden nach der letzten Geste folgt die Karte wieder deiner Position; der Standort-Knopf holt sie sofort zurück.
+
+Tippst du auf der Live-Karte oder in der Liste „in der Nähe“ auf einen POI, öffnet sich ein Dialog zum Navigieren. Bei laufender Navigation wählst du **Als nächstes Zwischenziel** oder **Neues Ziel**; die Etappe wird sofort neu berechnet.
 
 ## Weitere Helfer während der Fahrt
 

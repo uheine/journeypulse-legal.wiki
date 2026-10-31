@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Privacy)
 
-Kurzfassung für Anwender: **Deine Fahrten, Orte und Bewegungsdaten liegen lokal auf deinem Gerät.** JourneyPulse hat kein Nutzerkonto und gibt keine Tracking-, Standort-, Gesundheits- oder Bewegungsdaten an Dritte weiter.
+Kurzfassung für Anwender: **Deine Fahrten, Orte und Bewegungsdaten liegen lokal auf deinem Gerät.** JourneyPulse hat kein Nutzerkonto und gibt keine Tracking-, Standort- oder Bewegungsdaten an Dritte weiter.
 
 
 
@@ -22,7 +22,7 @@ Die verbindliche Erklärung steht in der [Datenschutzerklärung](https://uheine.
 | Feedback und Meldungen | Per E-Mail an den Entwickler, nur wenn du sie selbst absendest. Die Feedback-Mail enthält iOS-Version und Gerätemodell. |
 | Debug-Protokoll | Lokal; an den Entwickler nur, wenn du es selbst per E-Mail sendest. Es kann Koordinaten und Ortsnamen enthalten. Der Entwickler bewahrt es auf, bis der gemeldete Fehler behoben ist. |
 
-Die Kamera dient nur dazu, Tankbelege zu fotografieren und auf dem Gerät auszulesen. Die Sprachfunktion verarbeitet deine Ansage nur während des Sprachstarts. Kontakte werden nur für Namensziele herangezogen, Kalendertermine nur für Termin-Erinnerungen und nur auf dem Gerät, Health-Daten nur lesend und nur, wenn du es erlaubst.
+Die Kamera dient nur dazu, Tankbelege zu fotografieren und auf dem Gerät auszulesen. Die Sprachfunktion verarbeitet deine Ansage nur während des Sprachstarts. Kontakte werden nur für Namensziele herangezogen, Kalendertermine nur für Termin-Erinnerungen und nur auf dem Gerät.
 
 ## Externe Dienste
 

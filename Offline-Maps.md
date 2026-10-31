@@ -32,7 +32,7 @@ Everything is under **Settings → Navigation & Announcements → Routing & Offl
 
 Only **one download runs at a time**; load the second region afterwards.
 
-**Important:** The download runs **only in the foreground**. If you switch apps, it stops. Keep the app open and the screen on.
+The download **keeps running if you switch apps or lock the iPhone**. Without a suitable network it waits until one is available. It only uses cellular if you switch on **Also download over cellular**. This has not yet been tested on the device, see [Known Limitations](Known-Limitations).
 
 ### Moving on from the Germany set
 If you downloaded the Germany set before 4.95, you keep it: it appears under **DACH** named "Deutschland". **Update** replaces it with the full DACH set.

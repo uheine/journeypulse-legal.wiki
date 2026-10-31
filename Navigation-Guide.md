@@ -65,7 +65,7 @@ Calendar access is optional. You grant it in the intro or when switching on the 
 - **Exits and motorway junctions** name number, road and destination as on the sign, e.g. "Exit 102 · A 3 · Nürnberg · München".
 - **Bend warning:** Before sharp bends outside towns there is a warning ("Caution, sharp bend to the right"). In towns, in roundabouts and at normal turns it stays silent.
 - **Limit announcements to the essentials:** With this switch the app only speaks the turn instruction right before the maneuver and turning right-of-way roads. Advance notices, bend warnings, hazards along the route and the rerouting notice stay silent; banners and display don't change. The switch is off by default.
-- Voice, speaking style and bend warnings are set under **Settings → Navigation & Announcements → Voice output**. If you choose an English voice, the announcements are in English too — turn instructions as well as hazard, fuel and weather announcements.
+- Voice, speaking style and bend warnings are set under **Settings → Navigation & Announcements → Voice output**. The picker shows all voices installed on your iPhone and plays a sample when you tap one. To install more voices, open the iOS Settings app and go to *Accessibility → Read & Speak → Voices*; Siri voices aren't available to apps. If you choose an English voice, the announcements are in English too — turn instructions as well as hazard, fuel and weather announcements.
 - The audio connection via Bluetooth and CarPlay is kept warm so that even the first announcement after a long silence is audible. Music playing is only lowered briefly during an announcement. Under **Audio output** you can route announcements to the iPhone speaker or the hands-free kit instead.
 
 If you permanently leave the route, the app recalculates it and briefly announces this ("Recalculating route"). The position arrow stays on the route instead of jumping beside it with every inaccurate GPS point — only on a real deviation does the map show your raw position again.
@@ -94,7 +94,9 @@ While driving, the map shows the speed limit of the current road as a traffic si
 
 ## Moving the map and follow mode
 
-During navigation you can freely move and zoom the map. 15 seconds after the last gesture the map follows your position again; the location button brings it back immediately.
+During navigation you can freely move and zoom the map. 60 seconds after the last gesture the map follows your position again; the location button brings it back immediately.
+
+If you tap a POI on the live map or in the "nearby" list, a navigation dialog opens. During navigation, choose **Set as next waypoint** or **New destination**; the leg is recalculated right away.
 
 ## More helpers while driving
 

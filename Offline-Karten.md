@@ -32,7 +32,7 @@ Du findest alles unter **Einstellungen → Navigation & Ansagen → Routing & Of
 
 Es läuft immer **nur ein Download gleichzeitig**; die zweite Region lädst du danach.
 
-**Wichtig:** Der Download läuft **nur im Vordergrund**. Wechselst du die App, bricht er ab. Lass die App geöffnet und das Display an.
+Der Download läuft **auch weiter, wenn du die App wechselst oder das iPhone sperrst**. Ohne passendes Netz wartet er, bis wieder eines da ist. Über Mobilfunk lädt er nur, wenn du **Auch über Mobilfunk laden** einschaltest. Auf dem Gerät ist das noch nicht erprobt, siehe [Bekannte Einschränkungen](Bekannte-Einschränkungen).
 
 ### Umstieg vom Deutschland-Satz
 Wer vor 4.95 den Deutschland-Satz geladen hat, behält ihn: Er erscheint unter **DACH** mit dem Namen „Deutschland“. Mit **Aktualisieren** ersetzt du ihn durch den vollständigen DACH-Satz.

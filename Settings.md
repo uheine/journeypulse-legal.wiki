@@ -32,7 +32,7 @@ The automation has optional **beacons** (vehicle and home) that detect trip star
 - **Navigation:** choose the default navigation app, duration of the instruction at the top, automatic route optimisation for traffic, destination prediction, departure time tips, appointment reminders from the calendar (lead time, time buffer, planned departures), weather warnings on the route, speed limit (display, warning tone, tolerance). Details: [Navigation](Navigation-Guide).
 - **Routing & Offline Maps:** download and manage map data. Details: [Offline Maps](Offline-Maps).
 - **Personal routing:** learn arrival times from your own trips, re-evaluate or delete what has been learned.
-- **Voice output:** voice, limit announcements to the essentials, short instructions in town, announcement of turning right-of-way roads, bend warnings (optionally only outside towns), audio output: automatic, iPhone speaker (with its own volume) or hands-free kit (with an adjustable pause before the announcement, filled with silence so the connection stays open).
+- **Voice output:** voice (all voices installed on your iPhone, with a sample), limit announcements to the essentials, short instructions in town, announcement of turning right-of-way roads, bend warnings (optionally only outside towns), audio output: automatic, iPhone speaker (with its own volume) or hands-free kit (with an adjustable pause before the announcement, filled with silence so the connection stays open).
 - **Voice start:** speak destinations; on-device recognition can be forced.
 
 ## Warnings
