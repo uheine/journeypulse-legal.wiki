@@ -52,7 +52,7 @@ What you should know:
 
 **To check:** Open **More → Refuel → Charging stations nearby**. Entries from Open Charge Map should now appear there too.
 
-The information comes from the community. The app doesn't show yet whether a station is free or occupied. More in Open Charge Map's **[API documentation](https://openchargemap.org/develop/api)**.
+The information comes from the community or is imported from other providers. From 4.971 (build 2), a station's detail view names the provider and license under "Data source". The app doesn't show yet whether a station is free or occupied. More in Open Charge Map's **[API documentation](https://openchargemap.org/develop/api)**.
 
 ## HERE Traffic (live traffic)
 

@@ -52,7 +52,7 @@ Das solltest du wissen:
 
 **Zum Prüfen:** Öffne **Mehr → Tanken → Ladesäulen in der Nähe**. Dort sollten nun auch Einträge aus Open Charge Map erscheinen.
 
-Die Angaben stammen aus der Community. Ob eine Säule gerade frei oder belegt ist, zeigt die App noch nicht an. Mehr dazu in der **[API-Dokumentation](https://openchargemap.org/develop/api)** von Open Charge Map.
+Die Angaben stammen aus der Community oder werden von anderen Anbietern importiert. Ab 4.971 (Build 2) nennt die Detailansicht einer Säule unter „Datenquelle“ den Anbieter und die Lizenz. Ob eine Säule gerade frei oder belegt ist, zeigt die App noch nicht an. Mehr dazu in der **[API-Dokumentation](https://openchargemap.org/develop/api)** von Open Charge Map.
 
 ## HERE Traffic (Live-Verkehr)
 
