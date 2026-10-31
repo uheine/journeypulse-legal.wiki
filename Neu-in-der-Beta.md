@@ -7,15 +7,15 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.94 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.971 (Build 1) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.971 (Build 2) |
 | **Zur Prüfung bei Apple** | 4.971 (Build 1), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.971 (Build 2) |
+| **Aktuell in Arbeit** | Diverse Optimierungen aufgrund von Feedback |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In Arbeit: 4.971 (Build 2)
+## Aktuelle Beta: 4.971 (Build 2)
 
-Dieser Build ist noch nicht veröffentlicht.
+Dieser Build ist als Beta veröffentlicht.
 
 - **Ladesäulen:** Bei Ladesäulen aus Open Charge Map zeigt die Detailansicht im neuen Abschnitt „Datenquelle“ den Datenanbieter und die Lizenz.
 - **Hinweise zu Datenquellen:** Die Angaben zu HERE und Open Charge Map sind aktualisiert. HERE verlangt für das Konto Zahlungsdaten, und über der monatlichen Freimenge fallen Kosten an. Bei Open Charge Map gilt CC BY 4.0 für Community-Daten und die Lizenz des jeweiligen Anbieters für importierte Daten.
