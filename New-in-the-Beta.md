@@ -9,15 +9,16 @@ This page lists what has changed compared to App Store version 4.94.
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.94 |
 | **Latest released beta (TestFlight)** | 4.971 (build 2) |
 | **In review at Apple** | 4.971 (build 1), will appear on the App Store after approval |
-| **Currently in progress** | 4.971 (build 3) |
+| **Currently in progress** | 4.972 (build 1) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.971 (build 3)
+## In progress: 4.972 (build 1)
 
 This build has not been released yet.
 
 - **Daily summary:** In the history, each day starts with a row showing the number of trips, distance and travel time. The day view lists stays, the time span on the move and the distance per mode of transport and a daily ECO rating across all car trips, followed by the summary of each trip. Details: [Recording Trips](Recording-Trips).
+- **Search bars:** In **Places** and **Settings** the search bar sits right below the title. You no longer have to pull the list down first.
 
 ## Current beta: 4.971 (build 2)
 
