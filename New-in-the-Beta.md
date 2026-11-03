@@ -8,7 +8,7 @@ This page lists what has changed compared to App Store version 4.94.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.94 |
 | **Latest released beta (TestFlight)** | 4.971 (build 2) |
-| **In review at Apple** | 4.971 (build 1), will appear on the App Store after approval |
+| **In review at Apple** | 4.971 (build 3), will appear on the App Store after approval |
 | **Currently in progress** | 4.972 (build 1) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
@@ -17,20 +17,21 @@ This page lists what has changed compared to App Store version 4.94.
 
 This build has not been released yet.
 
-- **Daily summary:** In the history, each day starts with a row showing the number of trips, distance and travel time. The day view lists stays, the time span on the move and the distance per mode of transport and a daily ECO rating across all car trips, followed by the summary of each trip. Details: [Recording Trips](Recording-Trips).
 - **Search bars:** In **Places** and **Settings** the search bar sits right below the title. You no longer have to pull the list down first.
 
-## Current beta: 4.971 (build 2)
+## In review at Apple: 4.971 (build 3)
 
-This build has been released as a beta.
+This build has been submitted to Apple for review and will become the new App Store version after approval. It includes everything from 4.971 (builds 1 and 2), replaces the previously submitted 4.961 (build 6) and fixes bugs found in it. In-app purchase donations will also only be available after approval.
+
+For 4.971 (build 3):
+
+- **Daily summary:** In the history, each day starts with a row showing the number of trips, distance and travel time. The day view lists stays, the time span on the move and the distance per mode of transport and a daily ECO rating across all car trips, followed by the summary of each trip. Details: [Recording Trips](Recording-Trips).
+
+For 4.971 (build 2):
 
 - **Charging stations:** For stations from Open Charge Map, the detail view shows the data provider and license in a new "Data source" section.
 - **Data source notes:** The details on HERE and Open Charge Map are up to date. HERE requires payment details for the account, and usage above the monthly free allowance costs money. Open Charge Map uses CC BY 4.0 for community data and the respective provider's license for imported data.
 - **Dialogs on the live map:** An internal error is fixed that occurred when closing the dialogs for POIs and waypoints and the waypoint list.
-
-## In review at Apple: 4.971 (build 1)
-
-This build has been submitted to Apple for review and will become the new App Store version after approval. It replaces the previously submitted 4.961 (build 6) and fixes bugs found in it. In-app purchase donations will also only be available after approval.
 
 For 4.971 (build 1):
 

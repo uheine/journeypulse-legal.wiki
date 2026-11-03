@@ -8,7 +8,7 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.94 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.971 (Build 2) |
-| **Zur Prüfung bei Apple** | 4.971 (Build 1), erscheint nach der Freigabe im App Store |
+| **Zur Prüfung bei Apple** | 4.971 (Build 3), erscheint nach der Freigabe im App Store |
 | **Aktuell in Arbeit** | 4.972 (Build 1) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
@@ -17,20 +17,21 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 
 Dieser Build ist noch nicht veröffentlicht.
 
-- **Tageszusammenfassung:** Im Verlauf steht oben in jedem Tag eine Zeile mit Anzahl der Fahrten, Strecke und Fahrzeit. Die Tagesansicht nennt Aufenthalte, den Zeitraum unterwegs und die Strecke je Fortbewegungsart, eine ECO-Tagesbewertung über alle Autofahrten und zeigt darunter die Zusammenfassung jeder Fahrt. Details: [Fahrten aufzeichnen](Fahrten-aufzeichnen).
 - **Suchleisten:** In **Orte** und **Einstellungen** steht die Suchleiste direkt unter dem Titel. Du musst die Liste nicht mehr erst herunterziehen.
 
-## Aktuelle Beta: 4.971 (Build 2)
+## Zur Prüfung bei Apple: 4.971 (Build 3)
 
-Dieser Build ist als Beta veröffentlicht.
+Dieser Build ist bei Apple zur Prüfung eingereicht und wird nach der Freigabe die neue App-Store-Version. Er enthält alles aus 4.971 (Build 1 und 2), ersetzt die zuvor eingereichte 4.961 (Build 6) und behebt Fehler, die dort aufgefallen sind. Die Spenden per In-App-Kauf stehen ebenfalls erst nach der Freigabe bereit.
+
+Für 4.971 (Build 3):
+
+- **Tageszusammenfassung:** Im Verlauf steht oben in jedem Tag eine Zeile mit Anzahl der Fahrten, Strecke und Fahrzeit. Die Tagesansicht nennt Aufenthalte, den Zeitraum unterwegs und die Strecke je Fortbewegungsart, eine ECO-Tagesbewertung über alle Autofahrten und zeigt darunter die Zusammenfassung jeder Fahrt. Details: [Fahrten aufzeichnen](Fahrten-aufzeichnen).
+
+Für 4.971 (Build 2):
 
 - **Ladesäulen:** Bei Ladesäulen aus Open Charge Map zeigt die Detailansicht im neuen Abschnitt „Datenquelle“ den Datenanbieter und die Lizenz.
 - **Hinweise zu Datenquellen:** Die Angaben zu HERE und Open Charge Map sind aktualisiert. HERE verlangt für das Konto Zahlungsdaten, und über der monatlichen Freimenge fallen Kosten an. Bei Open Charge Map gilt CC BY 4.0 für Community-Daten und die Lizenz des jeweiligen Anbieters für importierte Daten.
 - **Dialoge auf der Live-Karte:** Beim Schließen der Dialoge zu POIs und Zwischenzielen und der Liste der Zwischenziele ist ein interner Fehler behoben.
-
-## Zur Prüfung bei Apple: 4.971 (Build 1)
-
-Dieser Build ist bei Apple zur Prüfung eingereicht und wird nach der Freigabe die neue App-Store-Version. Er ersetzt die zuvor eingereichte 4.961 (Build 6) und behebt Fehler, die dort aufgefallen sind. Die Spenden per In-App-Kauf stehen ebenfalls erst nach der Freigabe bereit.
 
 Für 4.971 (Build 1):
 
