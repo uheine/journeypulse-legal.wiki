@@ -17,7 +17,7 @@ This page lists what has changed compared to App Store version 4.94.
 
 This build has not been released yet.
 
-- **Daily summary:** In the history, each day starts with a row showing the number of trips, distance and travel time. The day view lists stays, the time span on the move and the distance per mode of transport, followed by the summary of each trip. Details: [Recording Trips](Recording-Trips).
+- **Daily summary:** In the history, each day starts with a row showing the number of trips, distance and travel time. The day view lists stays, the time span on the move and the distance per mode of transport and a daily ECO rating across all car trips, followed by the summary of each trip. Details: [Recording Trips](Recording-Trips).
 
 ## Current beta: 4.971 (build 2)
 

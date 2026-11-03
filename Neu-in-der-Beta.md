@@ -17,7 +17,7 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 
 Dieser Build ist noch nicht veröffentlicht.
 
-- **Tageszusammenfassung:** Im Verlauf steht oben in jedem Tag eine Zeile mit Anzahl der Fahrten, Strecke und Fahrzeit. Die Tagesansicht nennt Aufenthalte, den Zeitraum unterwegs und die Strecke je Fortbewegungsart und zeigt darunter die Zusammenfassung jeder Fahrt. Details: [Fahrten aufzeichnen](Fahrten-aufzeichnen).
+- **Tageszusammenfassung:** Im Verlauf steht oben in jedem Tag eine Zeile mit Anzahl der Fahrten, Strecke und Fahrzeit. Die Tagesansicht nennt Aufenthalte, den Zeitraum unterwegs und die Strecke je Fortbewegungsart, eine ECO-Tagesbewertung über alle Autofahrten und zeigt darunter die Zusammenfassung jeder Fahrt. Details: [Fahrten aufzeichnen](Fahrten-aufzeichnen).
 
 ## Aktuelle Beta: 4.971 (Build 2)
 

@@ -50,7 +50,7 @@ Optional detection via Bluetooth beacon (vehicle and home beacon) is described i
 The **History** tab lists all trips, grouped by day. Each row shows name, time span, distance, mode of transport and, if set, the purpose. Swipe a row to the left to delete it; **Delete all** is at the top right.
 
 ### Daily summary
-At the top of each day, the **Daily summary** row shows the number of trips, distance and travel time. Tap it to open the day view: it lists stays, the time span you were on the move and the distance per mode of transport. Below follows the summary of each trip of the day, with the same options as in the trip details. Trips are summarized one after another, which takes a few seconds per trip. You can share or copy the text.
+At the top of each day, the **Daily summary** row shows the number of trips, distance and travel time. Tap it to open the day view: it lists stays, the time span you were on the move and the distance per mode of transport. The **daily ECO rating** combines the ECO analyses of the car trips into one score; longer trips count more. It also lists hard accelerations, abrupt braking and, with an OBD adapter, the average consumption. Below follows the summary of each trip of the day, with the same options as in the trip details. Trips are summarized one after another, which takes a few seconds per trip. You can share or copy the text.
 
 ### Mode of transport
 From GPS and motion data, JourneyPulse automatically detects whether you were **on foot**, on a **bike**, in a **vehicle** or **staying** somewhere. For vehicles the hint "probably train" may appear. For long recordings, time spent at home is excluded.
