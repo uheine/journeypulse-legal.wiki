@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.971 (build 2).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.971 (build 3).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -29,6 +29,7 @@ New in 4.94 (builds 4 to 7), not yet tested in the car:
 
 - **Electric vehicle and charge planning:** Planner, charging time and search are covered by automated tests but have not yet been driven with a real EV. Consumption and charging curves in the model list are guide values. Charger availability (free/occupied) is still missing. While you charge at a station, the remaining charging time no longer counts towards the arrival time. Only a few vehicles report the battery level via OBD (PID 5B).
 - **Trip and stay on the road without a beacon (since 4.961 build 3):** The thresholds (15 km/h, five minutes without driving speed) are derived from a debug log and not yet tested in the car. Cycling briskly may produce a "trip"; a long standstill in a jam with the engine off can split the trip.
+- **Daily summary (build 3):** The texts in the day view are German only. The distance per mode of transport follows the mode the history shows for the whole trip; mixed trips count entirely towards it. Not tested on the device.
 - **Assistant and setup:** Matching with Apple Intelligence can be wrong and is therefore marked as a guess. Without Apple Intelligence, the assistant only recognises known keywords, and setup starts directly with the questions.
 
 ## CarPlay

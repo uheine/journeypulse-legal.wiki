@@ -49,6 +49,9 @@ Die optionale Erkennung per Bluetooth-Beacon (Fahrzeug- und Heim-Beacon) ist in 
 
 Im Tab **Verlauf** stehen alle Fahrten, nach Tagen gruppiert. Jede Zeile zeigt Name, Zeitraum, Strecke, Fortbewegungsart und – falls gesetzt – den Zweck. Zum Löschen wischst du eine Zeile nach links; **Alle löschen** steht oben rechts.
 
+### Tageszusammenfassung
+Oben in jedem Tag steht die Zeile **Tageszusammenfassung** mit Anzahl der Fahrten, Strecke und Fahrzeit. Ein Tipp öffnet die Tagesansicht: Sie nennt Aufenthalte, den Zeitraum, in dem du unterwegs warst, und die Strecke je Fortbewegungsart. Darunter folgt die Zusammenfassung jeder Fahrt des Tages mit denselben Optionen wie in den Fahrtdetails. Die Fahrten werden nacheinander zusammengefasst; das dauert je Fahrt einige Sekunden. Den Text kannst du teilen oder kopieren.
+
 ### Fortbewegungsart
 JourneyPulse erkennt aus GPS und Bewegungsdaten automatisch, ob du **zu Fuß**, mit dem **Fahrrad**, im **Fahrzeug** unterwegs warst oder dich **aufgehalten** hast. Bei Fahrzeugen kann der Hinweis „vermutlich Zug“ erscheinen. Bei langen Aufzeichnungen wird der Aufenthalt zu Hause herausgerechnet.
 

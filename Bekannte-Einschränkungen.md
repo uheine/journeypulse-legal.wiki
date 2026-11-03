@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.971 (Build 2).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.971 (Build 3).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -34,6 +34,7 @@ Neu in 4.94 (Build 4 bis 7), noch nicht im Fahrzeug erprobt:
 - **Fahrt und Aufenthalt unterwegs ohne Beacon (seit 4.961 Build 3):** Die Schwellen (15 km/h, fünf Minuten ohne Fahrttempo) sind aus einem Debug-Log abgeleitet und noch nicht im Fahrzeug erprobt. Wer mit dem Fahrrad zügig fährt, bekommt womöglich eine „Fahrt“; ein langer Stillstand mit abgeschaltetem Motor im Stau kann die Fahrt teilen.
 
 
+- **Tageszusammenfassung (Build 3):** Die Texte der Tagesansicht sind nur auf Deutsch. Die Strecke je Fortbewegungsart folgt der Fortbewegungsart, die der Verlauf für die ganze Fahrt anzeigt; gemischte Fahrten zählen ganz zu dieser. Auf dem Gerät nicht getestet.
 - **Assistent und Einrichtung:** Die Zuordnung per Apple Intelligence kann danebenliegen und ist deshalb als Vermutung gekennzeichnet. Ohne Apple Intelligence erkennt der Assistent nur bekannte Stichwörter, und die Einrichtung beginnt direkt bei den Fragen.
 
 

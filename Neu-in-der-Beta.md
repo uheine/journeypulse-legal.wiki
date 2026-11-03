@@ -9,9 +9,15 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.94 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.971 (Build 2) |
 | **Zur Prüfung bei Apple** | 4.971 (Build 1), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | Diverse Optimierungen aufgrund von Feedback |
+| **Aktuell in Arbeit** | 4.971 (Build 3) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
+
+## In Arbeit: 4.971 (Build 3)
+
+Dieser Build ist noch nicht veröffentlicht.
+
+- **Tageszusammenfassung:** Im Verlauf steht oben in jedem Tag eine Zeile mit Anzahl der Fahrten, Strecke und Fahrzeit. Die Tagesansicht nennt Aufenthalte, den Zeitraum unterwegs und die Strecke je Fortbewegungsart und zeigt darunter die Zusammenfassung jeder Fahrt. Details: [Fahrten aufzeichnen](Fahrten-aufzeichnen).
 
 ## Aktuelle Beta: 4.971 (Build 2)
 
