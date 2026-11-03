@@ -15,7 +15,7 @@ This page lists what has changed compared to App Store version 4.94.
 
 ## In progress: 4.972 (build 1)
 
-This build has not been released yet.
+This build has not been released yet. Focus: optimizations and responses to your feedback.
 
 - **Search bars:** In **Places** and **Settings** the search bar sits right below the title. You no longer have to pull the list down first.
 

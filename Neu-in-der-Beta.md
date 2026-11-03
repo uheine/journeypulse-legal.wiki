@@ -15,7 +15,7 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 
 ## In Arbeit: 4.972 (Build 1)
 
-Dieser Build ist noch nicht veröffentlicht.
+Dieser Build ist noch nicht veröffentlicht. Schwerpunkt: Optimierungen und Reaktionen auf euer Feedback.
 
 - **Suchleisten:** In **Orte** und **Einstellungen** steht die Suchleiste direkt unter dem Titel. Du musst die Liste nicht mehr erst herunterziehen.
 
