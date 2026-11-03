@@ -7,7 +7,7 @@ This page lists what has changed compared to App Store version 4.94.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.94 |
-| **Latest released beta (TestFlight)** | 4.971 (build 2) |
+| **Latest released beta (TestFlight)** | 4.971 (build 3) |
 | **In review at Apple** | 4.971 (build 3), will appear on the App Store after approval |
 | **Currently in progress** | 4.972 (build 1) |
 
@@ -21,7 +21,7 @@ This build has not been released yet. Focus: optimizations and responses to your
 
 ## In review at Apple: 4.971 (build 3)
 
-This build has been submitted to Apple for review and will become the new App Store version after approval. It includes everything from 4.971 (builds 1 and 2), replaces the previously submitted 4.961 (build 6) and fixes bugs found in it. In-app purchase donations will also only be available after approval.
+This build has been released as a beta on TestFlight and submitted to Apple for review. After approval it will become the new App Store version. It includes everything from 4.971 (builds 1 and 2), replaces the previously submitted 4.961 (build 6) and fixes bugs found in it. In-app purchase donations will also only be available after approval.
 
 For 4.971 (build 3):
 

@@ -7,7 +7,7 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.94 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.971 (Build 2) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.971 (Build 3) |
 | **Zur Prüfung bei Apple** | 4.971 (Build 3), erscheint nach der Freigabe im App Store |
 | **Aktuell in Arbeit** | 4.972 (Build 1) |
 
@@ -21,7 +21,7 @@ Dieser Build ist noch nicht veröffentlicht. Schwerpunkt: Optimierungen und Reak
 
 ## Zur Prüfung bei Apple: 4.971 (Build 3)
 
-Dieser Build ist bei Apple zur Prüfung eingereicht und wird nach der Freigabe die neue App-Store-Version. Er enthält alles aus 4.971 (Build 1 und 2), ersetzt die zuvor eingereichte 4.961 (Build 6) und behebt Fehler, die dort aufgefallen sind. Die Spenden per In-App-Kauf stehen ebenfalls erst nach der Freigabe bereit.
+Dieser Build ist als Beta in TestFlight veröffentlicht und bei Apple zur Prüfung eingereicht. Nach der Freigabe wird er die neue App-Store-Version. Er enthält alles aus 4.971 (Build 1 und 2), ersetzt die zuvor eingereichte 4.961 (Build 6) und behebt Fehler, die dort aufgefallen sind. Die Spenden per In-App-Kauf stehen ebenfalls erst nach der Freigabe bereit.
 
 Für 4.971 (Build 3):
 
