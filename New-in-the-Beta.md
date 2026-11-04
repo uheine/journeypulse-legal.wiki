@@ -18,7 +18,7 @@ This page lists what has changed compared to App Store version 4.94.
 This build has not been released yet. Focus: optimizations and responses to your feedback.
 
 - **Search bars:** In **Places** and **Settings** the search bar sits right below the title. You no longer have to pull the list down first.
-- **Silent switch:** Under Settings → Audio output, the new "Respect silent switch" toggle decides whether announcements and warning sounds stay quiet while the iPhone is muted. It is off by default, as before. Details: [Settings](Settings).
+- **Silent switch:** Under Settings → Audio output, the new "Respect silent switch" toggle decides whether announcements and warning sounds from the iPhone speaker stay quiet while the iPhone is muted. Over CarPlay, Bluetooth or headphones they remain audible and music is still lowered. It is off by default, as before. Details: [Settings](Settings).
 
 ## In review at Apple: 4.971 (build 3)
 

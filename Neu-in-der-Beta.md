@@ -18,7 +18,7 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 Dieser Build ist noch nicht veröffentlicht. Schwerpunkt: Optimierungen und Reaktionen auf euer Feedback.
 
 - **Suchleisten:** In **Orte** und **Einstellungen** steht die Suchleiste direkt unter dem Titel. Du musst die Liste nicht mehr erst herunterziehen.
-- **Stummschalter:** Unter Einstellungen → Audioausgabe legt der neue Schalter „Stummschalter beachten“ fest, ob Ansagen und Warntöne bei stummgeschaltetem iPhone still bleiben. Standard ist aus, wie bisher. Details: [Einstellungen](Einstellungen).
+- **Stummschalter:** Unter Einstellungen → Audioausgabe legt der neue Schalter „Stummschalter beachten“ fest, ob bei stummgeschaltetem iPhone Ansagen und Warntöne aus dem iPhone-Lautsprecher still bleiben. Über CarPlay, Bluetooth oder Kopfhörer sind sie weiter zu hören, Musik wird dort weiter leiser gestellt. Standard ist aus, wie bisher. Details: [Einstellungen](Einstellungen).
 
 ## Zur Prüfung bei Apple: 4.971 (Build 3)
 
