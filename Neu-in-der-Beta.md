@@ -7,22 +7,22 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.94 geändert hat
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.94 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.971 (Build 3) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.972 (Build 1) |
 | **Zur Prüfung bei Apple** | 4.971 (Build 3), erscheint nach der Freigabe im App Store |
-| **Aktuell in Arbeit** | 4.972 (Build 1) |
+| **Aktuell in Arbeit** | diverse Optimierungen aufgrund von Feedback |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In Arbeit: 4.972 (Build 1)
+## Beta in TestFlight: 4.972 (Build 1)
 
-Dieser Build ist noch nicht veröffentlicht. Schwerpunkt: Optimierungen und Reaktionen auf euer Feedback.
+Dieser Build ist als Beta in TestFlight veröffentlicht und enthält alles aus 4.971 (Build 3). Schwerpunkt: Optimierungen und Reaktionen auf euer Feedback.
 
 - **Suchleisten:** In **Orte** und **Einstellungen** steht die Suchleiste direkt unter dem Titel. Du musst die Liste nicht mehr erst herunterziehen.
 - **Stummschalter:** Unter Einstellungen → Audioausgabe legt der neue Schalter „Stummschalter beachten“ fest, ob bei stummgeschaltetem iPhone Ansagen und Warntöne aus dem iPhone-Lautsprecher still bleiben. Über CarPlay, Bluetooth oder Kopfhörer sind sie weiter zu hören, Musik wird dort weiter leiser gestellt. Standard ist aus, wie bisher. Details: [Einstellungen](Einstellungen).
 
 ## Zur Prüfung bei Apple: 4.971 (Build 3)
 
-Dieser Build ist als Beta in TestFlight veröffentlicht und bei Apple zur Prüfung eingereicht. Nach der Freigabe wird er die neue App-Store-Version. Er enthält alles aus 4.971 (Build 1 und 2), ersetzt die zuvor eingereichte 4.961 (Build 6) und behebt Fehler, die dort aufgefallen sind. Die Spenden per In-App-Kauf stehen ebenfalls erst nach der Freigabe bereit.
+Dieser Build war als Beta in TestFlight veröffentlicht und ist bei Apple zur Prüfung eingereicht. Nach der Freigabe wird er die neue App-Store-Version. Er enthält alles aus 4.971 (Build 1 und 2), ersetzt die zuvor eingereichte 4.961 (Build 6) und behebt Fehler, die dort aufgefallen sind. Die Spenden per In-App-Kauf stehen ebenfalls erst nach der Freigabe bereit.
 
 Für 4.971 (Build 3):
 

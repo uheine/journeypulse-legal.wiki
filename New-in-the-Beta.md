@@ -7,22 +7,22 @@ This page lists what has changed compared to App Store version 4.94.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.94 |
-| **Latest released beta (TestFlight)** | 4.971 (build 3) |
+| **Latest released beta (TestFlight)** | 4.972 (build 1) |
 | **In review at Apple** | 4.971 (build 3), will appear on the App Store after approval |
-| **Currently in progress** | 4.972 (build 1) |
+| **Currently in progress** | various optimizations based on feedback |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.972 (build 1)
+## Beta on TestFlight: 4.972 (build 1)
 
-This build has not been released yet. Focus: optimizations and responses to your feedback.
+This build has been released as a beta on TestFlight and includes everything from 4.971 (build 3). Focus: optimizations and responses to your feedback.
 
 - **Search bars:** In **Places** and **Settings** the search bar sits right below the title. You no longer have to pull the list down first.
 - **Silent switch:** Under Settings → Audio output, the new "Respect silent switch" toggle decides whether announcements and warning sounds from the iPhone speaker stay quiet while the iPhone is muted. Over CarPlay, Bluetooth or headphones they remain audible and music is still lowered. It is off by default, as before. Details: [Settings](Settings).
 
 ## In review at Apple: 4.971 (build 3)
 
-This build has been released as a beta on TestFlight and submitted to Apple for review. After approval it will become the new App Store version. It includes everything from 4.971 (builds 1 and 2), replaces the previously submitted 4.961 (build 6) and fixes bugs found in it. In-app purchase donations will also only be available after approval.
+This build was released as a beta on TestFlight and has been submitted to Apple for review. After approval it will become the new App Store version. It includes everything from 4.971 (builds 1 and 2), replaces the previously submitted 4.961 (build 6) and fixes bugs found in it. In-app purchase donations will also only be available after approval.
 
 For 4.971 (build 3):
 
