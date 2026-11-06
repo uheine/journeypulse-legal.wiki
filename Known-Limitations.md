@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.972 (build 1).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.972 (build 2).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -31,6 +31,7 @@ New in 4.94 (builds 4 to 7), not yet tested in the car:
 - **Trip and stay on the road without a beacon (since 4.961 build 3):** The thresholds (15 km/h, five minutes without driving speed) are derived from a debug log and not yet tested in the car. Cycling briskly may produce a "trip"; a long standstill in a jam with the engine off can split the trip.
 - **Daily summary (build 3):** The texts in the day view are German only. The distance per mode of transport follows the mode the history shows for the whole trip; mixed trips count entirely towards it. Not tested on the device.
 - **Assistant and setup:** Matching with Apple Intelligence can be wrong and is therefore marked as a guess. Without Apple Intelligence, the assistant only recognises known keywords, and setup starts directly with the questions.
+- **Leaner hazard updates (4.972 build 2):** Autobahn and Mobilithek reports are cached longer (motorway traffic reports at most 5 minutes, Mobilithek 10 minutes). The larger 2.5 km query radius can slow down the OpenStreetMap response. Whether speed cameras and traffic jams still appear in time has not yet been checked in the car.
 
 ## CarPlay
 

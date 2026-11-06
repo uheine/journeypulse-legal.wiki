@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.972 (Build 1).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.972 (Build 2).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -36,6 +36,7 @@ Neu in 4.94 (Build 4 bis 7), noch nicht im Fahrzeug erprobt:
 
 - **Tageszusammenfassung (Build 3):** Die Texte der Tagesansicht sind nur auf Deutsch. Die Strecke je Fortbewegungsart folgt der Fortbewegungsart, die der Verlauf für die ganze Fahrt anzeigt; gemischte Fahrten zählen ganz zu dieser. Auf dem Gerät nicht getestet.
 - **Assistent und Einrichtung:** Die Zuordnung per Apple Intelligence kann danebenliegen und ist deshalb als Vermutung gekennzeichnet. Ohne Apple Intelligence erkennt der Assistent nur bekannte Stichwörter, und die Einrichtung beginnt direkt bei den Fragen.
+- **Sparsamere Gefahrenabrufe (4.972 Build 2):** Autobahn- und Mobilithek-Meldungen werden länger zwischengespeichert (Verkehrsmeldungen der Autobahn höchstens 5 Minuten, Mobilithek 10 Minuten). Der größere Abfrageradius von 2,5 km kann die Antwort von OpenStreetMap verlangsamen. Ob Blitzer und Staus weiter rechtzeitig erscheinen, ist im Fahrzeug noch nicht geprüft.
 
 
 ## CarPlay

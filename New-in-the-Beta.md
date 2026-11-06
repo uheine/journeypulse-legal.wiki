@@ -8,9 +8,22 @@ This page lists what has changed compared to App Store version 4.971.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
 | **Latest released beta (TestFlight)** | 4.972 (build 1) |
-| **Currently in progress** | various optimizations based on feedback |
+| **Currently in progress** | 4.972 (build 2) |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
+
+## In progress: 4.972 (build 2)
+
+Focus: lower battery and data use on the road, plus bug fixes.
+
+- **Leaner hazard updates:** Reports from Autobahn GmbH are cached per motorway, Mobilithek reports per data source. On the motorway the app now reloads the same data far less often. The query radius is now 2.5 km, matching the refresh interval.
+- **Battery:** The navigation ETA wakes the app in the background only every 15 seconds. The Live Activity only does its work when an update is due. The traffic delay estimate is recalculated every 500 m or 30 seconds instead of on every GPS fix.
+- **CarPlay:** Remaining distance, maneuver distance and speed colour only update when the change is visible. The menu, hazard picker and short maneuver texts are now available in English.
+- **Offline map data:** Importing from the Files app or iCloud Drive keeps the original file. "Cancel" now really cancels an import.
+- **Trip detection:** If the vehicle beacon and trip detection report the start of a trip almost at the same time, the new trip is no longer ended right away.
+- **Fixed:** "Export work times (CSV)" opens the save dialog, the "Report hazard" link opens the report dialog directly, trips and work times appear right after an iCloud restore, the Live Activity shows the charging state.
+- **Recordings:** The day summary and trip details no longer stutter on long trips.
+- **Usability:** "Clear history" (Places) and "Clear debug log" now ask for confirmation. The settings assistant no longer stays stuck loading after switching tabs.
 
 ## Beta on TestFlight: 4.972 (build 1)
 
