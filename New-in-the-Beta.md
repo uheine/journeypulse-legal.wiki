@@ -7,14 +7,14 @@ This page lists what has changed compared to App Store version 4.971.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
-| **Latest released beta (TestFlight)** | 4.972 (build 1) |
-| **Currently in progress** | 4.972 (build 2) |
+| **Latest released beta (TestFlight)** | 4.972 (build 2) |
+| **Currently in progress** | various optimizations based on feedback |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.972 (build 2)
+## Beta on TestFlight: 4.972 (build 2)
 
-Focus: lower battery and data use on the road, plus bug fixes.
+This build has been released as a beta on TestFlight and includes everything from build 1. Focus: lower battery and data use on the road, plus bug fixes.
 
 - **Leaner hazard updates:** Reports from Autobahn GmbH are cached per motorway, Mobilithek reports per data source. On the motorway the app now reloads the same data far less often. The query radius is now 2.5 km, matching the refresh interval.
 - **Battery:** The navigation ETA wakes the app in the background only every 15 seconds. The Live Activity only does its work when an update is due. The traffic delay estimate is recalculated every 500 m or 30 seconds instead of on every GPS fix.

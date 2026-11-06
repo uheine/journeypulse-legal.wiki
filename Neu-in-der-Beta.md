@@ -7,14 +7,14 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.972 (Build 1) |
-| **Aktuell in Arbeit** | 4.972 (Build 2) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.972 (Build 2) |
+| **Aktuell in Arbeit** | diverse Optimierungen aufgrund von Feedback |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In Arbeit: 4.972 (Build 2)
+## Beta in TestFlight: 4.972 (Build 2)
 
-Schwerpunkt: weniger Akku- und Datenverbrauch unterwegs, dazu Fehlerbehebungen.
+Dieser Build ist als Beta in TestFlight veröffentlicht und enthält alles aus Build 1. Schwerpunkt: weniger Akku- und Datenverbrauch unterwegs, dazu Fehlerbehebungen.
 
 - **Gefahrenmeldungen sparsamer:** Meldungen der Autobahn GmbH werden je Autobahn zwischengespeichert, Mobilithek-Meldungen je Datenquelle. Auf der Autobahn lädt die App dadurch deutlich seltener dieselben Daten neu. Der Abfrageradius beträgt jetzt 2,5 km und passt damit zum Nachladetakt.
 - **Akku:** Die Restzeit der Navigation weckt die App im Hintergrund nur noch alle 15 Sekunden. Die Live Activity rechnet erst, wenn ein Update fällig ist. Die Stau-Verzögerung wird alle 500 m bzw. 30 Sekunden neu geschätzt statt bei jedem GPS-Punkt.
