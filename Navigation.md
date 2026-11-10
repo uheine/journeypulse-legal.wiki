@@ -41,6 +41,16 @@ Vor dem Start zeigt die **Routenübersicht** bis zu drei Vorschläge mit Strecke
 
 Zusätzlich gibt es den **Abfahrtszeit-Berater**: Wenn eine Abfahrt bis zu 90 Minuten früher oder später auf derselben Strecke bisher deutlich schneller war, zeigt ihn die Übersicht. Für regelmäßige Fahrten kommt auf Wunsch vorab eine Mitteilung (Einstellungen → Navigation & Ansagen → „Abfahrtszeit-Tipps“). Sie kommt nur an den Wochentagen, an denen du die Strecke tatsächlich fährst, und entfällt, wenn du schon unterwegs bist oder die Strecke 30 Tage nicht gefahren bist. Ein Tipp auf die Mitteilung öffnet die Routenübersicht zum Ziel. Sind Mitteilungen für JourneyPulse ausgeschaltet, zeigt die Einstellung einen Hinweis.
 
+## Abfahrtscoach
+
+Der Abfahrtscoach (seit 4.972 Build 3) geht einen Schritt weiter als die Abfahrtszeit-Tipps: Etwa 45 Minuten vor einer regelmäßigen Autofahrt prüft die App im Hintergrund die Lage auf der echten Route. Er vergleicht die aktuelle Fahrzeit laut Apple Karten mit deiner typischen Fahrzeit aus bisherigen Fahrten, sucht Stau, Baustellen und Sperrungen der Autobahn GmbH (und von HERE, wenn eingerichtet), die genau auf deiner Route liegen, prüft die erste DWD-Wetterwarnung ab Stufe 2 unterwegs und schaut bei knapper Reichweite nach der günstigsten offenen Tankstelle vor dem Punkt, an dem es eng wird (mit [Tankerkönig-Schlüssel](Optionale-Dienste#tankerkönig-spritpreise)).
+
+Fällt etwas auf – mindestens 5 Minuten Verspätung, eine Sperrung, eine Wetterwarnung, ein nötiger Tankstopp oder eine laut Historie schnellere Abfahrtszeit –, kommt etwa 10 Minuten vor der empfohlenen Abfahrt eine Mitteilung, z. B. „Arbeit: um 7:50 los. Heute 44 statt 30 min – A3 Stau“. Sie ersetzt den Abfahrtszeit-Tipp dieses Tages. Bei freier Fahrt bleibt die App still. Ein Tipp auf die Mitteilung öffnet die Routenübersicht.
+
+iOS bestimmt selbst, wann die App im Hintergrund laufen darf. Kommt sie nicht rechtzeitig zum Zug, bleibt der normale Abfahrtszeit-Tipp. Zusätzlich prüft die App beim Öffnen, ob in den nächsten 90 Minuten eine Routinefahrt ansteht.
+
+Das Widget **Nächste Abfahrt** (Sperr- und Homescreen) zeigt das letzte Ergebnis bis 30 Minuten nach der üblichen Abfahrt. Per Siri fragst du jederzeit: „Wie komme ich zur Arbeit mit JourneyPulse“ oder „… nach Hause …“ – die Antwort gilt ab deinem aktuellen Standort und startet keine Navigation. Ein- und ausschalten: Einstellungen → Navigation & Ansagen → „Live-Lage vor Abfahrt prüfen“.
+
 ## Termin-Erinnerungen aus dem Kalender
 
 JourneyPulse erinnert dich auf Wunsch rechtzeitig an die Abfahrt zu Terminen aus deinem Kalender und gibt die Route gleich vor (Einstellungen → Navigation & Ansagen → „Termin-Erinnerungen aus dem Kalender“).

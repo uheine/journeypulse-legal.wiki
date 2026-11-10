@@ -8,9 +8,18 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.972 (Build 2) |
-| **Aktuell in Arbeit** | diverse Optimierungen aufgrund von Feedback |
+| **Aktuell in Arbeit** | 4.972 (Build 3) |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
+
+## In Arbeit: 4.972 (Build 3)
+
+Dieser Build ist noch nicht in TestFlight. Schwerpunkt: der neue Abfahrtscoach.
+
+- **Abfahrtscoach:** Etwa 45 Minuten vor einer regelmäßigen Autofahrt prüft die App im Hintergrund die Lage auf deiner Route: aktuelle Fahrzeit gegenüber deiner typischen, Stau, Baustellen und Sperrungen (Autobahn GmbH, optional HERE), die erste DWD-Wetterwarnung unterwegs und bei knapper Reichweite die günstigste offene Tankstelle davor (mit Tankerkönig-Schlüssel). Fällt etwas auf, kommt eine Mitteilung mit Empfehlung, etwa „Arbeit: um 7:50 los. Heute 44 statt 30 min – A3 Stau“. Bei freier Fahrt bleibt die App still. Details: [Navigation](Navigation#abfahrtscoach).
+- **Widget „Nächste Abfahrt“:** für Sperr- und Homescreen, zeigt Ziel, empfohlene Abfahrt und Lage.
+- **Siri:** „Wie komme ich zur Arbeit mit JourneyPulse“ (oder „nach Hause“) nennt die Lage ab deinem Standort, ohne die Navigation zu starten.
+- **Einstellung:** Einstellungen → Navigation & Ansagen → „Live-Lage vor Abfahrt prüfen“ (Standard: an).
 
 ## Beta in TestFlight: 4.972 (Build 2)
 

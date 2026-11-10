@@ -41,6 +41,16 @@ Before starting, the **route overview** shows up to three suggestions with dista
 
 There is also the **departure time advisor**: if leaving up to 90 minutes earlier or later on the same route has been noticeably faster so far, the overview shows it. For regular trips you can get a notification in advance (Settings → Navigation & Announcements → "Departure time tips"). It only comes on weekdays on which you actually drive the route, and is skipped if you're already on the way or haven't driven the route for 30 days. Tapping the notification opens the route overview to the destination. If notifications for JourneyPulse are switched off, the setting shows a notice.
 
+## Departure coach
+
+The departure coach (since 4.972 build 3) goes one step further than departure time tips: about 45 minutes before a regular car trip, the app checks the conditions on the actual route in the background. It compares the current driving time from Apple Maps with your typical driving time from previous trips, looks for traffic jams, roadworks and closures from Autobahn GmbH (and HERE, if set up) that lie exactly on your route, checks the first DWD weather warning of level 2 or higher on the way and, if your range is tight, looks for the cheapest open fuel station before the point where it gets tight (with a [Tankerkönig key](Optional-Services)).
+
+If something stands out – at least 5 minutes of delay, a closure, a weather warning, a necessary fuel stop or a departure time that has been faster so far – you get a notification about 10 minutes before the recommended departure, e.g. "Work: leave at 7:50. Today 44 instead of 30 min – A3 traffic jam". It replaces that day's departure time tip. If the road is clear, the app stays quiet. Tapping the notification opens the route overview.
+
+iOS decides when the app may run in the background. If it doesn't get its turn in time, the normal departure time tip remains. In addition, the app checks when you open it whether a routine trip is due in the next 90 minutes.
+
+The **Next departure** widget (lock and home screen) shows the latest result until 30 minutes after the usual departure. With Siri you can ask at any time: "How do I get to work with JourneyPulse" or "… home …" – the answer applies from your current location and doesn't start navigation. Turn it on or off: Settings → Navigation & Announcements → "Check live conditions before departure".
+
 ## Appointment reminders from the calendar
 
 If you like, JourneyPulse reminds you in good time to leave for events in your calendar and sets up the route right away (Settings → Navigation & Announcements → "Appointment reminders from the calendar").
