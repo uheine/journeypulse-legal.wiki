@@ -7,14 +7,14 @@ This page lists what has changed compared to App Store version 4.971.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
-| **Latest released beta (TestFlight)** | 4.972 (build 2) |
-| **Currently in progress** | 4.972 (build 3) |
+| **Latest released beta (TestFlight)** | 4.972 (build 3) |
+| **Currently in progress** | various optimizations based on feedback |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.972 (build 3)
+## Beta on TestFlight: 4.972 (build 3)
 
-This build is not on TestFlight yet. Focus: the new departure coach.
+This build is released as a beta on TestFlight and includes everything from builds 1 and 2. Focus: the new departure coach.
 
 - **Departure coach:** About 45 minutes before a regular car trip, the app checks the conditions on your route in the background: current driving time compared with your typical one, traffic jams, roadworks and closures (Autobahn GmbH, optionally HERE), the first DWD weather warning on the way and, if your range is tight, the cheapest open fuel station before that (with a Tankerkönig key). If something stands out, you get a notification with a recommendation, e.g. "Work: leave at 7:50. Today 44 instead of 30 min – A3 traffic jam". If the road is clear, the app stays quiet. Details: [Navigation](Navigation-Guide#departure-coach).
 - **"Next departure" widget:** for the lock and home screen, shows destination, recommended departure and conditions.
