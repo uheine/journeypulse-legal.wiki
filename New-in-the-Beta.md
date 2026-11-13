@@ -7,10 +7,24 @@ This page lists what has changed compared to App Store version 4.971.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
-| **Latest released beta (TestFlight)** | 4.972 (build 3) |
-| **Currently in progress** | various optimizations based on feedback |
+| **Latest released beta (TestFlight)** | 4.980 (build 1) |
+| **Currently in progress** | vehicle file optimizations based on feedback |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
+
+## Beta on TestFlight: 4.980 (build 1)
+
+This build is released as a beta on TestFlight and includes everything from 4.972. Focus: the new **vehicle file** under More → Vehicle File. Details: [Vehicle File](Vehicle-File).
+
+- **Document storage:** Scan invoices, MOT/HU inspection reports, registration, insurance or warranty papers (multi-page too), take them from Photos or import a PDF. The text is recognized on the device and is searchable.
+- **Automatic categorization:** After a scan the app recognizes the document type – e.g. tire invoice or inspection report – and suggests a title (garage, test centre) and date. A status line shows when the analysis is finished and what was recognized. Your own entries always take precedence.
+- **Expense log and costs:** Expenses with line items, receipt and warranty. The cost overview shows the total per year, the trend, cost per kilometre and categories; refuelling is included automatically. "Create Expense from This Document" reads date, garage, odometer, amounts and line items – with Apple Intelligence, otherwise via text recognition – and picks the matching category (wheel change → tires, oil change → service).
+- **Maintenance plan:** Oil change, inspection, timing belt, brake fluid, HU and more – due is whatever comes first, date or kilometres. Intervals are guide values and can be overridden. Reminders before items are due and before a warranty ends.
+- **History:** Inspection defects with a damage history per component, tire sets with DOT age, tread depth and kilometres, repairs linked to OBD fault codes.
+- **Export:** Vehicle history as PDF (optionally with all receipts) and annual costs as CSV with the business share.
+- **Everyday:** The departure coach mentions maintenance due soon, new "Next maintenance" widget, Siri: "When is my next service due with JourneyPulse" and "What did the car cost this year with JourneyPulse".
+- **iCloud backup:** now also backs up documents and fuel receipt photos.
+- **Fixed:** "Start working time?" now appears only once per stay. The departure coach and departure tip name the destination after your saved place.
 
 ## Beta on TestFlight: 4.972 (build 3)
 

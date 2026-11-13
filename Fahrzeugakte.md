@@ -1,0 +1,58 @@
+# Fahrzeugakte
+
+🇬🇧 [English version](Vehicle-File)
+
+Die Fahrzeugakte ist das digitale Scheckheft und der Ordner für dein Auto: Rechnungen, TÜV-Berichte und andere Unterlagen an einem Ort, dazu Ausgaben, Wartungsplan und Kostenübersicht. Du findest sie unter **Mehr → Fahrzeugakte**. Neu seit 4.980 (Build 1), siehe [Neu in der Beta](Neu-in-der-Beta).
+
+> ⚠️ **Beta:** Noch nicht mit echten Rechnungen und Berichten am Gerät erprobt. Siehe [Bekannte Einschränkungen](Bekannte-Einschränkungen).
+
+## Fahrzeug eintragen
+
+Unter **Fahrzeug eintragen** gibst du Marke, Modell, Motorcode, Kraftstoff, Erstzulassung, Kennzeichen und FIN ein. Aus Marke, Modell, Motorcode und Baujahr ergeben sich die Wartungsintervalle. Die Akte verwaltet **ein** Fahrzeug; Fahrten in fremden Fahrzeugen zählen wie bisher nicht mit.
+
+## Dokumente ablegen
+
+**Dokument hinzufügen** bietet drei Wege: **Dokument scannen** (auch mehrseitig), **Aus Fotos** oder **Datei importieren** (PDF oder Bild).
+
+Danach öffnet sich **Dokument ablegen**. Die App erkennt den Text auf dem Gerät und ordnet das Dokument automatisch ein:
+
+1. „Text wird erkannt …“
+2. „Apple Intelligence ordnet das Dokument ein …“ (ohne Apple Intelligence: „Dokument wird eingeordnet …“)
+3. **„Analyse abgeschlossen“** mit dem Ergebnis, z. B. *Erkannt: Reifenrechnung · Reifen Muster GmbH · 03.11.2026* – oder der Hinweis, dass nichts Eindeutiges bzw. kein Text erkannt wurde.
+
+Vorgeschlagen werden **Art** (Rechnung, Reifenrechnung, TÜV-/HU-Bericht, Fahrzeugschein, Versicherung, Garantie), **Titel** (Werkstatt, Prüfstelle) und **Datum**. Was du selbst änderst, überschreibt die Einordnung nicht mehr. Der erkannte Text ist danach in der Ablage durchsuchbar.
+
+## Ausgaben und Kosten
+
+Im **Ausgabenprotokoll** steht jede Ausgabe mit Datum, km-Stand, Kategorie, Anbieter, Betrag, Mehrwertsteuer und Einzelpositionen. Bei Reparatur und Reifen ist eine **Gewährleistung** von 24 Monaten vorbelegt.
+
+In einem Dokument erfasst **Ausgabe aus diesem Dokument erfassen** die Ausgabe direkt aus dem Beleg: Datum, Werkstatt, km-Stand, Beträge und Positionen werden ausgelesen – mit Apple Intelligence, sonst per Texterkennung. Die Kategorie ergibt sich aus dem Inhalt: Räderwechsel → Reifen, Ölwechsel oder Inspektion → Wartung/Service, HU → TÜV/HU, sonst Reparatur. Alles ist nur ein Vorschlag; unsichere Felder werden markiert, gespeichert wird erst nach deiner Prüfung.
+
+Die **Kostenübersicht** zeigt je Jahr Summe, Verlauf pro Monat, Kosten pro Kilometer und die Aufteilung nach Kategorie. Tankungen aus dem Tankbuch kommen automatisch dazu. Der **dienstliche Anteil** ergibt sich aus den Fahrten mit Zweck „Dienstlich“; Parken und Maut zählen nicht zu den Gesamtkosten. Das ist keine Steuerberatung.
+
+## Wartungsplan
+
+Der **Wartungsplan** führt Ölwechsel, Inspektion, Zahnriemen, Bremsflüssigkeit, Kühlmittel, Zündkerzen, Filter, Bremsen, HU/AU, Reifenwechsel und mehr. Fällig ist, was zuerst eintritt – Datum oder Kilometer. Das Datum nach Kilometern wird aus deiner Fahrleistung der letzten Monate hochgerechnet.
+
+Die Intervalle sind **Richtwerte** und jederzeit überschreibbar; im Zweifel gilt das Serviceheft. Eine gespeicherte Rechnungsposition „Ölwechsel“ hakt den Ölwechsel automatisch ab. Mit dem Schalter **Erinnerungen** meldet sich die App 30 Tage vor einer Fälligkeit, nach Fahrten bei knappem km-Rest und vor Ende einer Gewährleistung.
+
+## Historie
+
+- **Schadenhistorie:** Mit **Mängel aus dem Bericht übernehmen** liest die App die Mängel eines TÜV-Berichts aus. Mängel lassen sich als behoben markieren; wiederkehrende Mängel an derselben Baugruppe werden hervorgehoben.
+- **Reifen:** Reifensätze mit DOT-Alter, Profiltiefe, Lagerort und gefahrenen Kilometern. **Montieren** bucht den Radwechsel. Die App warnt bei alten Reifen und wenig Profil.
+- **Fehlercodes:** Im Ausgabenformular lassen sich OBD-Fehlercodes als „behoben durch diese Reparatur“ verknüpfen.
+
+## Export
+
+- **Fahrzeughistorie (PDF):** Stammdaten, Wartungsstand, Werkstatthistorie, TÜV-Mängel, Kosten je Jahr und Reifen – auf Wunsch mit allen Belegen. Gedacht für Verkauf, Versicherung oder Garantie.
+- **Kosten als CSV:** in der Kostenübersicht, mit dienstlichem Anteil; öffnet sich direkt in einem deutschen Excel.
+
+## Widget, Siri und Abfahrtscoach
+
+- Widget **Nächste Wartung** für Sperr- und Homescreen.
+- Siri: „Wann ist der nächste Service fällig mit JourneyPulse“ und „Was hat das Auto dieses Jahr gekostet mit JourneyPulse“.
+- Der [Abfahrtscoach](Navigation#abfahrtscoach) erwähnt Wartung, die bald fällig ist.
+
+## Datenschutz und Sicherung
+
+Dokumente, Texterkennung und Apple Intelligence laufen vollständig auf dem Gerät; nichts wird an einen Server geschickt. Die iCloud-Sicherung der App enthält auch die Dokumente und Tankbeleg-Fotos. Siehe [Datenschutz](Datenschutz).

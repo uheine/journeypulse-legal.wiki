@@ -7,10 +7,24 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.972 (Build 3) |
-| **Aktuell in Arbeit** | diverse Optimierungen aufgrund von Feedback |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 1) |
+| **Aktuell in Arbeit** | Optimierungen der Fahrzeugakte aufgrund von Feedback |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
+
+## Beta in TestFlight: 4.980 (Build 1)
+
+Dieser Build ist als Beta in TestFlight veröffentlicht und enthält alles aus 4.972. Schwerpunkt: die neue **Fahrzeugakte** unter Mehr → Fahrzeugakte. Ausführlich: [Fahrzeugakte](Fahrzeugakte).
+
+- **Dokumentenablage:** Rechnungen, TÜV-Berichte, Fahrzeugschein, Versicherung oder Garantie scannen (auch mehrseitig), aus Fotos übernehmen oder als PDF importieren. Der Text wird auf dem Gerät erkannt und ist durchsuchbar.
+- **Automatische Einordnung:** Nach dem Scan erkennt die App die Art des Dokuments – etwa Reifenrechnung oder TÜV-Bericht – und schlägt Titel (Werkstatt, Prüfstelle) und Datum vor. Eine Statuszeile zeigt, wann die Analyse fertig ist und was erkannt wurde. Deine Eingaben haben immer Vorrang.
+- **Ausgabenprotokoll und Kosten:** Ausgaben mit Einzelpositionen, Beleg und Gewährleistung. Die Kostenübersicht zeigt je Jahr Summe, Verlauf, Kosten pro Kilometer und Kategorien; Tankungen kommen automatisch dazu. „Ausgabe aus diesem Dokument erfassen“ liest Datum, Werkstatt, km-Stand, Beträge und Positionen aus – mit Apple Intelligence, sonst per Texterkennung – und wählt die passende Kategorie (Räderwechsel → Reifen, Ölwechsel → Wartung).
+- **Wartungsplan:** Ölwechsel, Inspektion, Zahnriemen, Bremsflüssigkeit, HU und mehr – fällig ist, was zuerst eintritt, Datum oder Kilometer. Intervalle sind Richtwerte und überschreibbar. Erinnerungen vor Fälligkeiten und vor Ende einer Gewährleistung.
+- **Historie:** TÜV-Mängel mit Schadenhistorie je Baugruppe, Reifensätze mit DOT-Alter, Profiltiefe und Kilometern, Reparaturen verknüpft mit OBD-Fehlercodes.
+- **Export:** Fahrzeughistorie als PDF (auf Wunsch mit allen Belegen) und Jahreskosten als CSV mit dienstlichem Anteil.
+- **Alltag:** Der Abfahrtscoach erwähnt bald fällige Wartung, neues Widget „Nächste Wartung“, Siri: „Wann ist der nächste Service fällig mit JourneyPulse“ und „Was hat das Auto dieses Jahr gekostet mit JourneyPulse“.
+- **iCloud-Sicherung:** sichert jetzt auch Dokumente und Tankbeleg-Fotos.
+- **Repariert:** „Arbeitszeit starten?“ kommt nur noch einmal pro Aufenthalt. Abfahrtscoach und Abfahrtstipp nennen das Ziel nach deinem gespeicherten Ort.
 
 ## Beta in TestFlight: 4.972 (Build 3)
 

@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.972 (build 3).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.980 (build 1).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
@@ -33,6 +33,7 @@ New in 4.94 (builds 4 to 7), not yet tested in the car:
 - **Assistant and setup:** Matching with Apple Intelligence can be wrong and is therefore marked as a guess. Without Apple Intelligence, the assistant only recognises known keywords, and setup starts directly with the questions.
 - **Leaner hazard updates (4.972 build 2):** Autobahn and Mobilithek reports are cached longer (motorway traffic reports at most 5 minutes, Mobilithek 10 minutes). The larger 2.5 km query radius can slow down the OpenStreetMap response. Whether speed cameras and traffic jams still appear in time has not yet been checked in the car.
 - **Departure coach (4.972 build 3):** Whether iOS starts the background run in time before departure depends on iOS and has not yet been checked on the device. The delay compares the Apple Maps driving time with your own trips; if you usually drive faster or slower than Apple calculates, you may get notices even without a traffic jam. Autobahn GmbH reports only cover motorways.
+- **Vehicle file (4.980 build 1):** Scanning, reading and categorization have not yet been tested on the device with real invoices and inspection reports. Extracted values are always just a suggestion – please check them before saving; uncertain fields are marked. Without Apple Intelligence the app relies on keywords and handles unusual layouts less well. Maintenance intervals are guide values; for the timing belt of the Audi A3 (AVU) there is deliberately no value because sources contradict each other – please enter it from the service book. Only one vehicle is managed. Documents are stored only on the device and in the iCloud backup, not in iCloud Drive.
 
 ## CarPlay
 
