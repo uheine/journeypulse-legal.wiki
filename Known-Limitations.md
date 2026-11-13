@@ -2,11 +2,19 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.980 (build 1).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.980 (build 2).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
 ## Please report bugs and suggestions
+
+New in 4.980 (build 2), not yet tested in the car:
+
+- **Vehicle profiles:** Camper (truck) and motorcycle routing haven't been checked on real roads with the offline map data yet.
+- **Low-emission zones:** Zones come from OpenStreetMap; some German cities are missing there. Only the German sticker is evaluated – for zones abroad the app shows a hint instead of a verdict.
+- **Driving abroad:** Country rules come without guarantee (as of 2026) and are in German only. Border detection uses simplified borders and only reports after two confirmations.
+- **Parking garages:** Live occupancy is only available in cities with a parking guidance system in ParkAPI; CarPlay doesn't show parking garages yet.
+- **Recalls:** The KBA offers no API – the app opens the database but doesn't check by itself.
 
 New in 4.91 (build 7) and 4.92 (build 1), not yet fully tested in the car:
 

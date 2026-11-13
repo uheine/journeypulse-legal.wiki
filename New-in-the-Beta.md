@@ -8,9 +8,24 @@ This page lists what has changed compared to App Store version 4.971.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
 | **Latest released beta (TestFlight)** | 4.980 (build 1) |
-| **Currently in progress** | vehicle file optimizations based on feedback |
+| **Currently in progress** | 4.980 (build 2): everyday car – parking, arrival time, low-emission zones, abroad, accident help |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
+
+## Coming next to TestFlight: 4.980 (build 2)
+
+This build contains everything from build 1. Focus: everyday car features.
+
+- **Remember parking spot:** After every drive the app remembers where the car is parked. Away from your saved places a notification offers a parking meter (30 min, 1 h, 2 h) and reminds you 10 minutes before it runs out. In the Live tab, “Your car” shows distance, note, level and photo and walks you there. Siri: “Where is my car with JourneyPulse”.
+- **Share arrival time:** The paper plane in navigation opens a message “I'll be in … around 17:42” to your favorite contact (Settings → Navigation). iOS never sends messages without confirmation. To send automatically, use Shortcuts: automation “When CarPlay connects” → “Arrival time” (JourneyPulse) → “Send message”.
+- **Parking at destination:** The P button in route overview and navigation lists parking garages within 1 km of the destination – with live free spaces in 25 German cities (ParkAPI), otherwise from OpenStreetMap. Tap one to route there.
+- **Vehicle profiles:** Settings → Vehicle & route options: car, car with trailer, camper van or motorcycle. Campers above 3.5 t are routed using height, width, length and weight; with a trailer the app plans and warns using the combination's top speed (80 or 100 km/h).
+- **Route options:** Avoid tolls, motorways and ferries – permanently in Settings or per trip in the options menu of the route overview.
+- **Low-emission zones:** The route overview shows low-emission zones on the route and whether your sticker is sufficient. Enter the emission class under vehicle details in the vehicle file. Optionally the route avoids zones you may not enter; during navigation you get an announcement 2 km ahead.
+- **Driving abroad:** When you cross a border, the app announces the new country's speed limits and vignette or toll. More → Driving abroad lists rules, mandatory equipment, alcohol limit and daytime lights for 16 countries.
+- **Recalls:** Vehicle file → Due → Recalls opens the KBA recall database, copies your VIN and records the result. Open recalls appear in red; a reminder comes every three months.
+- **Accident help:** More → Accident help or Siri: direct dial for 112, breakdown service (default ADAC) and insurer, your location with address and coordinates, a checklist for securing the scene and an accident report with other party, witnesses and photos – shareable as PDF.
+- **Frost alert:** The departure coach notifies you of frost or rime at departure time: “scrape the windows, leave about 5 min earlier”. Forecast from Open-Meteo; can be turned off under Settings → Navigation.
 
 ## Beta on TestFlight: 4.980 (build 1)
 

@@ -2,11 +2,19 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.980 (Build 1).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.980 (Build 2).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
 ## Bitte Fehler und Anregungen melden
+
+Neu in 4.980 (Build 2), noch nicht im Fahrzeug erprobt:
+
+- **Fahrprofile:** Wohnmobil- (Lkw-) und Motorrad-Routing sind mit den Offline-Kartendaten noch nicht auf echten Strecken geprüft.
+- **Umweltzonen:** Die Zonen stammen aus OpenStreetMap; in Deutschland fehlen dort einige Städte. Geprüft wird nur die deutsche Plakette – für Zonen im Ausland zeigt die App einen Hinweis statt eines Urteils.
+- **Unterwegs im Ausland:** Die Länderregeln sind ohne Gewähr (Stand 2026) und nur auf Deutsch. Die Grenzerkennung arbeitet mit vereinfachten Grenzen und meldet sich erst nach zwei Bestätigungen.
+- **Parkhäuser:** Live-Belegung gibt es nur in Städten mit Parkleitsystem in ParkAPI; CarPlay zeigt die Parkhäuser noch nicht.
+- **Rückrufe:** Das KBA bietet keine Schnittstelle – die App öffnet die Datenbank, prüft aber nicht selbst.
 
 Neu in 4.91 (Build 7) und 4.92 (Build 1), noch nicht vollständig im Fahrzeug erprobt:
 

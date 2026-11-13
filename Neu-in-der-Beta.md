@@ -8,9 +8,24 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 1) |
-| **Aktuell in Arbeit** | Optimierungen der Fahrzeugakte aufgrund von Feedback |
+| **Aktuell in Arbeit** | 4.980 (Build 2): Auto im Alltag – Parken, Ankunftszeit, Umweltzonen, Ausland, Unfallhilfe |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
+
+## Als Nächstes in TestFlight: 4.980 (Build 2)
+
+Dieser Build enthält alles aus Build 1. Schwerpunkt: alles rund ums Auto im Alltag.
+
+- **Parkplatz merken:** Nach jeder Autofahrt merkt sich die App, wo das Auto steht. Außerhalb deiner gespeicherten Orte fragt eine Mitteilung nach der Parkuhr (30 min, 1 h, 2 h) und erinnert 10 Minuten vor Ablauf. Im Live-Tab zeigt „Dein Auto“ Entfernung, Notiz, Etage und Foto und führt dich zu Fuß hin. Siri: „Wo steht mein Auto mit JourneyPulse“.
+- **Ankunftszeit teilen:** Der Papierflieger in der Navigation öffnet eine Nachricht „Bin voraussichtlich um 17:42 in …“ an deinen Favoriten-Kontakt (Einstellungen → Navigation). iOS verschickt Nachrichten nie ohne Bestätigung. Automatisch geht es per Kurzbefehl: Automation „Bei CarPlay-Verbindung“ → „Ankunftszeit“ (JourneyPulse) → „Nachricht senden“.
+- **Parken am Ziel:** Der P-Knopf in Routenübersicht und Navigation zeigt Parkhäuser und Tiefgaragen bis 1 km ums Ziel – in 25 deutschen Städten mit freien Plätzen live (ParkAPI), sonst aus OpenStreetMap. Antippen plant die Route zum Parkhaus.
+- **Fahrprofile:** Einstellungen → Fahrzeug & Routenoptionen: Pkw, Pkw mit Anhänger, Wohnmobil oder Motorrad. Wohnmobile über 3,5 t werden mit Höhe, Breite, Länge und Gewicht geroutet; mit Anhänger plant und warnt die App mit dem Höchsttempo des Gespanns (80 oder 100 km/h).
+- **Routenoptionen:** Maut, Autobahnen und Fähren meiden – dauerhaft in den Einstellungen oder je Fahrt im Optionen-Menü der Routenübersicht.
+- **Umweltzonen:** Die Routenübersicht zeigt Umweltzonen auf der Route und ob deine Plakette passt. Dafür in der Fahrzeugakte unter Fahrzeugdaten die Schadstoffklasse eintragen. Auf Wunsch fährt die Route um Zonen herum, in die du nicht darfst; bei Navigation kommt 2 km vorher eine Ansage.
+- **Unterwegs im Ausland:** Beim Grenzübertritt sagt die App Tempolimits und Vignette bzw. Maut des neuen Landes an. Mehr → Unterwegs im Ausland listet Regeln, Pflichtausrüstung, Alkoholgrenze und Lichtpflicht für 16 Länder.
+- **Rückrufe:** Fahrzeugakte → Fälligkeiten → Rückrufe öffnet die KBA-Rückrufdatenbank, kopiert die FIN und hält das Ergebnis fest. Offene Rückrufe stehen rot in der Akte; alle drei Monate kommt eine Erinnerung.
+- **Unfallhilfe:** Mehr → Unfallhilfe oder Siri: Direktwahl 112, Pannenhilfe (Standard ADAC) und Versicherung, dein Standort mit Adresse und Koordinaten, eine Checkliste zum Absichern und ein Unfallbericht mit Unfallgegner, Zeugen und Fotos – als PDF teilbar.
+- **Frosthinweis:** Der Abfahrtscoach meldet sich bei Frost oder Reifgefahr zur Abfahrtszeit: „Scheiben kratzen, ca. 5 min früher los“. Vorhersage von Open-Meteo; abschaltbar unter Einstellungen → Navigation.
 
 ## Beta in TestFlight: 4.980 (Build 1)
 
