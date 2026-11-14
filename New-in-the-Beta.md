@@ -7,12 +7,12 @@ This page lists what has changed compared to App Store version 4.971.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
-| **Latest released beta (TestFlight)** | 4.980 (build 1) |
-| **Currently in progress** | 4.980 (build 4): documents fill the maintenance plan, tires and damage history |
+| **Latest released beta (TestFlight)** | 4.980 (build 4) |
+| **Currently in progress** | – |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## Coming next to TestFlight: 4.980 (build 4)
+## Beta on TestFlight: 4.980 (build 4)
 
 This build contains everything from builds 2 and 3 and fixes a crash: the “Found in this document” sheet could crash on opening when the vehicle file already contained inspection defects.
 

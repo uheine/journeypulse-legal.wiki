@@ -7,12 +7,12 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 1) |
-| **Aktuell in Arbeit** | 4.980 (Build 4): Dokumente füllen Wartungsplan, Reifen und Schadenhistorie |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 4) |
+| **Aktuell in Arbeit** | – |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## Als Nächstes in TestFlight: 4.980 (Build 4)
+## Beta in TestFlight: 4.980 (Build 4)
 
 Dieser Build enthält alles aus Build 2 und 3 und behebt einen Absturz: Das Blatt „Gefunden in diesem Dokument“ konnte beim Öffnen abstürzen, wenn die Fahrzeugakte bereits TÜV-Mängel enthielt.
 
