@@ -8,13 +8,15 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 1) |
-| **Aktuell in Arbeit** | 4.980 (Build 3): Dokumente füllen Wartungsplan, Reifen und Schadenhistorie |
+| **Aktuell in Arbeit** | 4.980 (Build 4): Dokumente füllen Wartungsplan, Reifen und Schadenhistorie |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## Als Nächstes in TestFlight: 4.980 (Build 3)
+## Als Nächstes in TestFlight: 4.980 (Build 4)
 
-Dieser Build enthält alles aus Build 2. Schwerpunkt: Die Fahrzeugakte übernimmt, was in deinen Dokumenten steht. Ausführlich: [Fahrzeugakte](Fahrzeugakte#aus-dokumenten-übernehmen).
+Dieser Build enthält alles aus Build 2 und 3 und behebt einen Absturz: Das Blatt „Gefunden in diesem Dokument“ konnte beim Öffnen abstürzen, wenn die Fahrzeugakte bereits TÜV-Mängel enthielt.
+
+Aus Build 3: Schwerpunkt: Die Fahrzeugakte übernimmt, was in deinen Dokumenten steht. Ausführlich: [Fahrzeugakte](Fahrzeugakte#aus-dokumenten-übernehmen).
 
 - **„Gefunden in diesem Dokument“:** Nach dem Ablegen einer Rechnung, Reifenrechnung oder eines Prüfberichts zeigt die App, was sie erkannt hat – Ausgabe, erledigte Wartungspunkte, Reifensatz, TÜV-Mängel und Reparaturen. Alles ist vorausgewählt; übernommen wird erst nach deiner Bestätigung. Für schon abgelegte Dokumente: Dokument öffnen → **In die Akte übernehmen**.
 - **Wartungsplan:** Bremsbeläge, Bremsscheiben, Kühlmittel, Räderwechsel, Zündkerzen und mehr werden aus den Rechnungspositionen abgehakt, mit deutlich mehr Schreibweisen. Ein bestandener TÜV-Bericht setzt die HU zurück; bei erheblichen Mängeln erinnert die App an die Nachprüfung.

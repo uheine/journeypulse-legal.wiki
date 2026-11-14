@@ -8,13 +8,15 @@ This page lists what has changed compared to App Store version 4.971.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
 | **Latest released beta (TestFlight)** | 4.980 (build 1) |
-| **Currently in progress** | 4.980 (build 3): documents fill the maintenance plan, tires and damage history |
+| **Currently in progress** | 4.980 (build 4): documents fill the maintenance plan, tires and damage history |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## Coming next to TestFlight: 4.980 (build 3)
+## Coming next to TestFlight: 4.980 (build 4)
 
-This build contains everything from build 2. Focus: the vehicle file now takes over what's in your documents. Details: [Vehicle File](Vehicle-File#taking-over-from-documents).
+This build contains everything from builds 2 and 3 and fixes a crash: the “Found in this document” sheet could crash on opening when the vehicle file already contained inspection defects.
+
+From build 3: Focus: the vehicle file now takes over what's in your documents. Details: [Vehicle File](Vehicle-File#taking-over-from-documents).
 
 - **“Found in this document”:** After filing an invoice, tire invoice or inspection report, the app shows what it recognized – expense, completed maintenance items, tire set, inspection defects and repairs. Everything is preselected; nothing is saved until you confirm. For documents already filed: open the document → **Add to vehicle file**.
 - **Maintenance plan:** Brake pads, brake discs, coolant, wheel changes, spark plugs and more are checked off from the invoice line items, with many more spellings recognized. A passed inspection report resets the HU; with significant defects the app reminds you of the re-inspection.
