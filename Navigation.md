@@ -35,7 +35,9 @@ In der Routenübersicht und ohne Navigation sieht der Live-Tab aus wie gewohnt.
 Vor dem Start zeigt die **Routenübersicht** bis zu drei Vorschläge mit Strecke und Fahrzeit.
 
 - Die erste Route ist als „Empfohlen“ markiert, die anderen als „Alternativroute“.
-- Mit dem Schalter **Keine Autobahn** (nur bei Autofahrten) lässt du dir Routen ohne Autobahn berechnen. Führt eine Route trotzdem über Autobahn, steht „mit Autobahn“ daran.
+- Das **Optionen-Menü** (Beta, nur bei Autofahrten) zeigt das Fahrprofil und lässt dich für diese Fahrt Maut, Autobahn, Fähren und Umweltzonen meiden. Führt eine Route trotzdem über Autobahn, steht „mit Autobahn“ daran. Dauerhafte Vorgaben: siehe [Unterwegs mit dem Auto](#unterwegs-mit-dem-auto-beta).
+- Liegen Umweltzonen auf der Route, zeigt die Übersicht sie an und ob deine Plakette passt.
+- Der **P-Knopf** zeigt Parkhäuser am Ziel (siehe unten).
 - **Starten** übernimmt die gewählte Route, **Abbrechen** schließt die Übersicht.
 - Die Übersicht bleibt stehen, bis du sie schließt.
 
@@ -50,6 +52,8 @@ Fällt etwas auf – mindestens 5 Minuten Verspätung, eine Sperrung, eine Wette
 iOS bestimmt selbst, wann die App im Hintergrund laufen darf. Kommt sie nicht rechtzeitig zum Zug, bleibt der normale Abfahrtszeit-Tipp. Zusätzlich prüft die App beim Öffnen, ob in den nächsten 90 Minuten eine Routinefahrt ansteht.
 
 Das Widget **Nächste Abfahrt** (Sperr- und Homescreen) zeigt das letzte Ergebnis bis 30 Minuten nach der üblichen Abfahrt. Per Siri fragst du jederzeit: „Wie komme ich zur Arbeit mit JourneyPulse“ oder „… nach Hause …“ – die Antwort gilt ab deinem aktuellen Standort und startet keine Navigation. Ein- und ausschalten: Einstellungen → Navigation & Ansagen → „Live-Lage vor Abfahrt prüfen“.
+
+**Frosthinweis (Beta):** Droht zur Abfahrtszeit Frost oder Reif, meldet sich der Abfahrtscoach auch bei freier Strecke: „Scheiben kratzen, ca. 5 min früher los“. Die Vorhersage kommt von Open-Meteo. Abschaltbar unter Einstellungen → Navigation → „Frosthinweis (Scheiben kratzen)“.
 
 ## Termin-Erinnerungen aus dem Kalender
 
@@ -107,6 +111,20 @@ Beim Fahren zeigt die Karte das Tempolimit der aktuellen Straße als Verkehrszei
 Während der Navigation kannst du die Karte frei verschieben und zoomen. 60 Sekunden nach der letzten Geste folgt die Karte wieder deiner Position; der Standort-Knopf holt sie sofort zurück.
 
 Tippst du auf der Live-Karte oder in der Liste „in der Nähe“ auf einen POI, öffnet sich ein Dialog zum Navigieren. Bei laufender Navigation wählst du **Als nächstes Zwischenziel** oder **Neues Ziel**; die Etappe wird sofort neu berechnet.
+
+## Unterwegs mit dem Auto (Beta)
+
+**Fahrprofil und Routenoptionen.** Unter Einstellungen → Navigation & Ansagen → **Fahrzeug & Routenoptionen** wählst du, womit du unterwegs bist: Pkw, Pkw mit Anhänger, Wohnmobil oder Motorrad. Wohnmobile über 3,5 t werden mit Höhe, Breite, Länge und Gewicht geroutet (Offline-Routing). Mit Anhänger plant und warnt die App mit dem Höchsttempo des Gespanns (80 oder 100 km/h). Dort legst du auch dauerhaft fest, ob Mautstraßen, Autobahnen, Fähren und Umweltzonen ohne passende Plakette gemieden werden; für eine einzelne Fahrt geht das im Optionen-Menü der Routenübersicht. Die Optionen gelten für Offline- und Apple-Routen.
+
+**Umweltzonen.** Die Routenübersicht zeigt Umweltzonen auf der Route und ob dein Auto dort fahren darf. Dafür in der [Fahrzeugakte](Fahrzeugakte#fahrzeug-eintragen) die Schadstoffklasse eintragen. Auf Wunsch fährt die Route um Zonen herum, in die du nicht darfst; während der Navigation kommt 2 km vorher eine Ansage. Die Zonen stammen aus OpenStreetMap und sind in der App enthalten.
+
+**Parken am Ziel.** Der P-Knopf in Routenübersicht und Navigation zeigt Parkhäuser und Tiefgaragen bis 1 km ums Ziel – in 25 deutschen Städten mit freien Plätzen live (ParkAPI), sonst aus OpenStreetMap. Antippen plant die Route zum Parkhaus.
+
+**Ankunftszeit teilen.** Der Papierflieger in der Navigation öffnet eine Nachricht wie „Bin voraussichtlich um 17:42 in …“ an deinen Favoriten-Kontakt (Einstellungen → Navigation → „Ankunftszeit teilen“). iOS verschickt Nachrichten nie ohne deine Bestätigung. Automatisch geht es per Kurzbefehl: Automation „Bei CarPlay-Verbindung“ → „Ankunftszeit“ (JourneyPulse) → „Nachricht senden“.
+
+**Unterwegs im Ausland.** Beim Grenzübertritt sagt die App die Tempolimits und Vignette bzw. Maut des neuen Landes an. **Mehr → Unterwegs im Ausland** listet Regeln, Pflichtausrüstung, Alkoholgrenze und Lichtpflicht für 16 Länder (ohne Gewähr).
+
+**Wo steht mein Auto?** Der gemerkte Parkplatz steht unter [Fahrten aufzeichnen](Fahrten-aufzeichnen#parkplatz-merken-beta).
 
 ## Weitere Helfer während der Fahrt
 

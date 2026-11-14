@@ -16,13 +16,15 @@ Die verbindliche Erklärung steht in der [Datenschutzerklärung](https://uheine.
 | Gespeicherte und automatisch erkannte Orte | Lokal auf dem iPhone |
 | Gelernte Fahrzeiten („Persönliches Routing“) | Lokal; keine Bewegungsspur verlässt das Gerät |
 | Fahrtenbuch, Tankungen, Arbeitszeiten, OBD-Daten | Lokal auf dem iPhone |
+| Fahrzeugakte: Dokumente, Ausgaben, Wartung, Reifen, Mängel | Lokal auf dem iPhone; Texterkennung und Apple Intelligence laufen auf dem Gerät |
+| Gemerkter Parkplatz, Unfallberichte | Lokal auf dem iPhone |
 | Einstellungen | Lokal auf dem iPhone |
 | Backup und Export | Nur, wenn du sie bewusst startest |
 | iCloud-Sicherung (alle Daten, in deinem iCloud Drive) | Nur, wenn du sicherst |
 | Feedback und Meldungen | Per E-Mail an den Entwickler, nur wenn du sie selbst absendest. Die Feedback-Mail enthält iOS-Version und Gerätemodell. |
 | Debug-Protokoll | Lokal; an den Entwickler nur, wenn du es selbst per E-Mail sendest. Es kann Koordinaten und Ortsnamen enthalten. Der Entwickler bewahrt es auf, bis der gemeldete Fehler behoben ist. |
 
-Die Kamera dient nur dazu, Tankbelege zu fotografieren und auf dem Gerät auszulesen. Die Sprachfunktion verarbeitet deine Ansage nur während des Sprachstarts. Kontakte werden nur für Namensziele herangezogen, Kalendertermine nur für Termin-Erinnerungen und nur auf dem Gerät.
+Die Kamera dient nur dazu, Tankbelege und Dokumente der Fahrzeugakte zu scannen und auf dem Gerät auszulesen sowie Parkplatz- und Unfallfotos aufzunehmen. Die Sprachfunktion verarbeitet deine Ansage nur während des Sprachstarts. Kontakte werden nur für Namensziele und den Favoriten-Kontakt für „Ankunftszeit teilen“ herangezogen; die Nachricht verschickt iOS erst nach deiner Bestätigung, Kalendertermine nur für Termin-Erinnerungen und nur auf dem Gerät.
 
 ## Externe Dienste
 
@@ -37,6 +39,9 @@ Für einige Funktionen fragt die App externe Dienste ab. Dabei werden Kartenauss
 | Baustellen und Ereignisse | Mobilithek (DATEX II) |
 | Unfallhäufungen | Unfallatlas (ArcGIS) |
 | Wetterwarnungen auf der Route | Deutscher Wetterdienst |
+| Frosthinweis im Abfahrtscoach (Beta) | Open-Meteo, mit einer auf etwa 1 km gerundeten Koordinate |
+| Freie Plätze in Parkhäusern am Ziel (Beta) | ParkAPI (ParkenDD), nur wenn du den P-Knopf antippst; abgefragt werden die Parkhäuser der Stadt, nicht dein Standort. Parkhäuser ohne Live-Daten kommen über die Overpass-API |
+| Rückrufe (Beta) | Rückrufdatenbank des Kraftfahrt-Bundesamts, nur wenn du sie öffnest; sie öffnet sich im Browser, die FIN kopiert die App nur in die Zwischenablage |
 | Live-Verkehr (optional) | HERE Traffic, nur mit deinem [eigenen Schlüssel](Optionale-Dienste) |
 | Spritpreise und Tankstellen (optional) | Tankerkönig, nur mit deinem [eigenen Schlüssel](Optionale-Dienste) |
 | Ladesäulen, auch im Ausland (optional) | Open Charge Map, nur mit deinem [eigenen Schlüssel](Optionale-Dienste); übermittelt wird der Kartenausschnitt |
@@ -44,7 +49,7 @@ Für einige Funktionen fragt die App externe Dienste ab. Dabei werden Kartenauss
 | Websuche zu einem OBD-Fehlercode | Google, nur wenn du die Suche antippst; übermittelt werden Fehlercode und Fahrzeugbezeichnung, die Suche öffnet sich im Browser |
 | Spende außerhalb des App Stores | SumUp, nur wenn du im Wiki oder auf der Webseite einen Spendenlink öffnest; die App selbst ruft SumUp nicht auf |
 
-Google nutzt die App nur auf dein Antippen. Jede andere dieser Quellen lässt sich unter *Einstellungen → Warnungen* bzw. durch Verzicht auf Schlüssel und Download abschalten. Mit installierten Offline-Kartendaten berechnet die App Routen, Tempolimit und Spurempfehlung auf dem Gerät.
+Google, ParkAPI und die KBA-Datenbank nutzt die App nur auf dein Antippen; Open-Meteo entfällt mit dem Frosthinweis. Jede andere dieser Quellen lässt sich unter *Einstellungen → Warnungen* bzw. durch Verzicht auf Schlüssel und Download abschalten. Mit installierten Offline-Kartendaten berechnet die App Routen, Tempolimit und Spurempfehlung auf dem Gerät.
 
 
 

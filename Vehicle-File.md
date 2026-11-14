@@ -8,7 +8,7 @@ The vehicle file is the digital service book and folder for your car: invoices, 
 
 ## Adding your vehicle
 
-Under **Add Vehicle**, enter make, model, engine code, fuel, first registration, licence plate and VIN. Make, model, engine code and year determine the maintenance intervals. The file manages **one** vehicle; trips in other people's vehicles are still not counted.
+Under **Add Vehicle**, enter make, model, engine code, fuel, first registration, licence plate and VIN. Make, model, engine code and year determine the maintenance intervals. Since 4.980 (build 2, beta) you can also add the emission class and emission sticker (for [low-emission zones](Navigation-Guide#on-the-road-by-car-beta)), insurance and your breakdown service number. The file manages **one** vehicle; trips in other people's vehicles are still not counted.
 
 ## Filing documents
 
@@ -56,6 +56,14 @@ After filing an invoice, tire invoice or inspection report, **Found in this docu
 
 - **Vehicle history (PDF):** vehicle data, maintenance status, workshop history, inspection defects, costs per year and tires – optionally with all receipts. Meant for selling, insurance or warranty claims.
 - **Costs as CSV:** in the cost overview, with the business share; uses German Excel formatting (semicolon, decimal comma).
+
+## Recalls (beta)
+
+Under **Due Items → Recalls** the app opens the recall database of the German Federal Motor Transport Authority (KBA) in the browser and copies your VIN to the clipboard first. You record the result yourself; open recalls appear in red in the file. Every three months the app reminds you to check again. The KBA offers no interface, so the app does not check by itself.
+
+## Accident help (beta)
+
+**More → Accident help** (or via Siri) collects what you need after an accident: direct dial for 112, breakdown service (default ADAC) and insurer from the file, your location with address and coordinates, a checklist for securing the scene and an accident report with other party, witnesses and photos – shareable as PDF.
 
 ## Widget, Siri and departure coach
 

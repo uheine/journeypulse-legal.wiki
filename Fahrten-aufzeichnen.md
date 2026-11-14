@@ -4,7 +4,7 @@
 
 JourneyPulse zeichnet deine Strecken als **Fahrten** (in der App auch „Trips“ oder „Aufzeichnungen“) auf. Du startest sie selbst, lässt sie automatisch starten oder nutzt Siri und das Kontrollzentrum. Gespeichert wird alles lokal auf deinem iPhone (siehe [Datenschutz](Datenschutz)).
 
-**Auf dieser Seite:** [Starten und Stoppen](#starten-und-stoppen) · [Automatik](#automatik) · [Verlauf und Fahrtdetails](#verlauf-und-fahrtdetails) · [Fahrtenbuch](#fahrtenbuch) · [Export](#export-und-teilen) · [Tanken und Verbrauch](#tanken-und-verbrauch)
+**Auf dieser Seite:** [Starten und Stoppen](#starten-und-stoppen) · [Automatik](#automatik) · [Verlauf und Fahrtdetails](#verlauf-und-fahrtdetails) · [Fahrtenbuch](#fahrtenbuch) · [Parkplatz](#parkplatz-merken-beta) · [Export](#export-und-teilen) · [Tanken und Verbrauch](#tanken-und-verbrauch)
 
 > Tipp: Für saubere Aufzeichnungen im Hintergrund brauchst du die Standortfreigabe **Immer** und **Genau**. Mehr dazu in [Erste Schritte](Erste-Schritte) und [Energie und Akku](Energie-und-Akku).
 
@@ -43,7 +43,7 @@ Unter **Einstellungen → Automatik zu Hause**: Verlässt du den Bereich um dein
 
 Einstellbar sind **Radius** (unter 100 m wird der Bereich durch GPS-Rauschen unruhig, über 500 m startet die Fahrt zu spät) und **Standzeit bis Fahrtende**. Mit **Lückenlos aufzeichnen** (ab Werk an) läuft immer eine Aufzeichnung: Zuhause beginnt ein Abschnitt „Zuhause“, beim Losfahren eine neue Fahrt. Getrennt wird erst, wenn eine genaue Position klar außerhalb des Radius liegt; kurze Fehlmeldungen von GPS oder Heim-Beacon erzeugen so keine Mini-Fahrten. Unterwegs wechselt die Aufzeichnung auch ohne Beacon zwischen Fahrt und Aufenthalt: Fahrtempo beendet einen Aufenthalt, fünf Minuten ohne Fahrtempo (und ohne „Auto“ in der Bewegungserkennung) beenden eine Fahrt. Die nächste Fahrt beginnt am Parkplatz des Aufenthalts, nicht erst dort, wo das Fahrtempo bemerkt wurde.
 
-Die optionale Erkennung per Bluetooth-Beacon (Fahrzeug- und Heim-Beacon) ist in [Orte und POIs](Orte-und-POIs#beacon-erkennung-beta) beschrieben.
+Die optionale Erkennung per Bluetooth-Beacon (Fahrzeug- und Heim-Beacon) ist in [Orte und POIs](Orte-und-POIs#beacon-erkennung) beschrieben.
 
 ## Verlauf und Fahrtdetails
 
@@ -77,6 +77,10 @@ Im **Verlauf → Fahrtenbuch** findest du:
 - Schalter *Nach jeder Fahrt nach dem Zweck fragen*
 
 > Das Fahrtenbuch ist eine private Übersicht und **kein ordnungsgemäßes Fahrtenbuch für das Finanzamt**.
+
+## Parkplatz merken (Beta)
+
+Nach jeder Autofahrt merkt sich die App, wo das Auto steht – mit Fahrzeug-Beacon besonders zuverlässig. Parkst du außerhalb deiner gespeicherten Orte, fragt eine Mitteilung nach der Parkuhr (30 min, 1 h, 2 h) und erinnert 10 Minuten vor Ablauf. Im **Live**-Tab zeigt „Dein Auto“ Entfernung, Notiz, Etage und Foto und führt dich zu Fuß hin. Per Siri: „Wo steht mein Auto mit JourneyPulse“. Der Parkplatz bleibt auf dem Gerät.
 
 ## Export und Teilen
 

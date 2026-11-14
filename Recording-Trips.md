@@ -4,7 +4,7 @@
 
 JourneyPulse records your routes as **trips** (also called "recordings" in the app). You start them yourself, let them start automatically or use Siri and Control Center. Everything is stored locally on your iPhone (see [Privacy](Privacy)).
 
-**On this page:** [Starting and stopping](#starting-and-stopping) · [Automation](#automation) · [History and trip details](#history-and-trip-details) · [Logbook](#logbook) · [Export](#export-and-sharing) · [Fuel and consumption](#fuel-and-consumption)
+**On this page:** [Starting and stopping](#starting-and-stopping) · [Automation](#automation) · [History and trip details](#history-and-trip-details) · [Logbook](#logbook) · [Parking spot](#remember-parking-spot-beta) · [Export](#export-and-sharing) · [Fuel and consumption](#fuel-and-consumption)
 
 > Tip: For clean recordings in the background you need the location permission **Always** and **Precise**. More in [Getting Started](Getting-Started) and [Energy and Battery](Energy-and-Battery).
 
@@ -77,6 +77,10 @@ In **History → Logbook** you'll find:
 - Switch *Ask for the purpose after every trip*
 
 > The logbook is a private overview and **not a tax-compliant logbook for the tax office**.
+
+## Remember parking spot (beta)
+
+After every car trip the app remembers where the car is parked – especially reliably with a vehicle beacon. If you park away from your saved places, a notification offers a parking meter (30 min, 1 h, 2 h) and reminds you 10 minutes before it runs out. In the **Live** tab, "Your car" shows distance, note, level and photo and walks you there. With Siri: "Where is my car with JourneyPulse". The parking spot stays on the device.
 
 ## Export and sharing
 

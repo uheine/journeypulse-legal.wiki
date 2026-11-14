@@ -53,7 +53,6 @@ JourneyPulse in 30 seconds – tap the image to play (the video is in German).
 | [Known Limitations](Known-Limitations) | What doesn't work smoothly yet |
 | [The Story of JourneyPulse](The-Story-of-JourneyPulse) | How the app came about |
 | [Support the App](Support-the-App) | Voluntary donation via SumUp or in-app purchase |
-| [Support the App](Support-the-App) | Voluntary donation via SumUp or in-app purchase |
 
 ## The tabs in brief
 

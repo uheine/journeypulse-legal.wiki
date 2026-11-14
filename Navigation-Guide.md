@@ -35,7 +35,9 @@ In the route overview and without navigation the Live tab looks as usual.
 Before starting, the **route overview** shows up to three suggestions with distance and travel time.
 
 - The first route is marked "Recommended", the others "Alternative route".
-- With the **Avoid motorways** switch (car trips only) you get routes without motorways. If a route still uses a motorway, it is labelled "with motorway".
+- The **options menu** (beta, car trips only) shows the vehicle profile and lets you avoid tolls, motorways, ferries and low-emission zones for this trip. If a route still uses a motorway, it is labelled "with motorway". Permanent defaults: see [On the road by car](#on-the-road-by-car-beta).
+- If low-emission zones lie on the route, the overview shows them and whether your sticker is sufficient.
+- The **P button** shows car parks at the destination (see below).
 - **Start** takes the selected route, **Cancel** closes the overview.
 - The overview stays open until you close it.
 
@@ -50,6 +52,8 @@ If something stands out – at least 5 minutes of delay, a closure, a weather wa
 iOS decides when the app may run in the background. If it doesn't get its turn in time, the normal departure time tip remains. In addition, the app checks when you open it whether a routine trip is due in the next 90 minutes.
 
 The **Next departure** widget (lock and home screen) shows the latest result until 30 minutes after the usual departure. With Siri you can ask at any time: "How do I get to work with JourneyPulse" or "… home …" – the answer applies from your current location and doesn't start navigation. Turn it on or off: Settings → Navigation & Announcements → "Check live conditions before departure".
+
+**Frost alert (beta):** If frost or rime is expected at departure time, the departure coach notifies you even when the road is clear: "scrape the windows, leave about 5 min earlier". The forecast comes from Open-Meteo. Turn it off under Settings → Navigation → "Frost alert (scrape windows)".
 
 ## Appointment reminders from the calendar
 
@@ -107,6 +111,20 @@ While driving, the map shows the speed limit of the current road as a traffic si
 During navigation you can freely move and zoom the map. 60 seconds after the last gesture the map follows your position again; the location button brings it back immediately.
 
 If you tap a POI on the live map or in the "nearby" list, a navigation dialog opens. During navigation, choose **Set as next waypoint** or **New destination**; the leg is recalculated right away.
+
+## On the road by car (beta)
+
+**Vehicle profile and route options.** Under Settings → Navigation & Announcements → **Vehicle & route options** you choose what you are driving: car, car with trailer, camper van or motorcycle. Campers above 3.5 t are routed using height, width, length and weight (offline routing). With a trailer the app plans and warns using the combination's top speed (80 or 100 km/h). There you also set permanently whether toll roads, motorways, ferries and low-emission zones without a matching sticker are avoided; for a single trip use the options menu of the route overview. The options apply to offline and Apple routes.
+
+**Low-emission zones.** The route overview shows low-emission zones on the route and whether your car may enter them. Enter the emission class in the [vehicle file](Vehicle-File#adding-your-vehicle). Optionally the route avoids zones you may not enter; during navigation you get an announcement 2 km ahead. The zones come from OpenStreetMap and are included in the app.
+
+**Parking at the destination.** The P button in route overview and navigation lists car parks and underground garages within 1 km of the destination – with live free spaces in 25 German cities (ParkAPI), otherwise from OpenStreetMap. Tap one to route there.
+
+**Share arrival time.** The paper plane in navigation opens a message like "I'll be in … around 17:42" to your favourite contact (Settings → Navigation → "Share arrival time"). iOS never sends messages without your confirmation. To send automatically, use Shortcuts: automation "When CarPlay connects" → "Arrival time" (JourneyPulse) → "Send message".
+
+**Driving abroad.** When you cross a border, the app announces the new country's speed limits and vignette or toll. **More → Driving abroad** lists rules, mandatory equipment, alcohol limit and daytime lights for 16 countries (no guarantee; German only).
+
+**Where is my car?** The remembered parking spot is described under [Recording Trips](Recording-Trips#remember-parking-spot-beta).
 
 ## More helpers while driving
 

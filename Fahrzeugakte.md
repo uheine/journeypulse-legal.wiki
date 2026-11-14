@@ -8,7 +8,7 @@ Die Fahrzeugakte ist das digitale Scheckheft und der Ordner für dein Auto: Rech
 
 ## Fahrzeug eintragen
 
-Unter **Fahrzeug eintragen** gibst du Marke, Modell, Motorcode, Kraftstoff, Erstzulassung, Kennzeichen und FIN ein. Aus Marke, Modell, Motorcode und Baujahr ergeben sich die Wartungsintervalle. Die Akte verwaltet **ein** Fahrzeug; Fahrten in fremden Fahrzeugen zählen wie bisher nicht mit.
+Unter **Fahrzeug eintragen** gibst du Marke, Modell, Motorcode, Kraftstoff, Erstzulassung, Kennzeichen und FIN ein. Aus Marke, Modell, Motorcode und Baujahr ergeben sich die Wartungsintervalle. Seit 4.980 (Build 2, Beta) kommen Schadstoffklasse und Umweltplakette (für die [Umweltzonen](Navigation#unterwegs-mit-dem-auto-beta)), Versicherung und die Nummer deiner Pannenhilfe dazu. Die Akte verwaltet **ein** Fahrzeug; Fahrten in fremden Fahrzeugen zählen wie bisher nicht mit.
 
 ## Dokumente ablegen
 
@@ -56,6 +56,14 @@ Nach dem Ablegen einer Rechnung, Reifenrechnung oder eines Prüfberichts öffnet
 
 - **Fahrzeughistorie (PDF):** Stammdaten, Wartungsstand, Werkstatthistorie, TÜV-Mängel, Kosten je Jahr und Reifen – auf Wunsch mit allen Belegen. Gedacht für Verkauf, Versicherung oder Garantie.
 - **Kosten als CSV:** in der Kostenübersicht, mit dienstlichem Anteil; öffnet sich direkt in einem deutschen Excel.
+
+## Rückrufe (Beta)
+
+Unter **Fälligkeiten → Rückrufe** öffnet die App die Rückrufdatenbank des Kraftfahrt-Bundesamts im Browser und kopiert vorher deine FIN in die Zwischenablage. Das Ergebnis trägst du selbst ein; offene Rückrufe stehen rot in der Akte. Alle drei Monate erinnert die App an die nächste Prüfung. Das KBA bietet keine Schnittstelle, die App prüft also nicht selbst.
+
+## Unfallhilfe (Beta)
+
+**Mehr → Unfallhilfe** (oder per Siri) bündelt, was nach einem Unfall gebraucht wird: Direktwahl 112, Pannenhilfe (Standard ADAC) und Versicherung aus der Akte, dein Standort mit Adresse und Koordinaten, eine Checkliste zum Absichern und einen Unfallbericht mit Unfallgegner, Zeugen und Fotos – als PDF teilbar.
 
 ## Widget, Siri und Abfahrtscoach
 
