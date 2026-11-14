@@ -38,7 +38,7 @@ Intervals are **guide values** and can be overridden at any time; when in doubt,
 
 ## Taking over from documents
 
-After filing an invoice, tire invoice or inspection report, **Found in this document** opens. For older documents: open the document → **Add to vehicle file**. Everything recognized is preselected; deselect what's wrong. Nothing is saved until you tap **Add**.
+After filing an invoice, tire invoice or inspection report, **Found in this document** opens. For older documents: open the document → **Add to vehicle file**. Everything recognized is preselected; deselect what's wrong. Nothing is saved until you tap **Accept**.
 
 - **Expense:** only if the document doesn't have one yet.
 - **Maintenance plan:** completed items from the invoice line items (oil change, brake pads front/rear, brake discs, coolant, wheel change …). An inspection report without significant defects resets the HU.
