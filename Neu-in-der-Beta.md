@@ -8,11 +8,21 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 1) |
-| **Aktuell in Arbeit** | 4.980 (Build 2): Auto im Alltag – Parken, Ankunftszeit, Umweltzonen, Ausland, Unfallhilfe |
+| **Aktuell in Arbeit** | 4.980 (Build 3): Dokumente füllen Wartungsplan, Reifen und Schadenhistorie |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## Als Nächstes in TestFlight: 4.980 (Build 2)
+## Als Nächstes in TestFlight: 4.980 (Build 3)
+
+Dieser Build enthält alles aus Build 2. Schwerpunkt: Die Fahrzeugakte übernimmt, was in deinen Dokumenten steht. Ausführlich: [Fahrzeugakte](Fahrzeugakte#aus-dokumenten-übernehmen).
+
+- **„Gefunden in diesem Dokument“:** Nach dem Ablegen einer Rechnung, Reifenrechnung oder eines Prüfberichts zeigt die App, was sie erkannt hat – Ausgabe, erledigte Wartungspunkte, Reifensatz, TÜV-Mängel und Reparaturen. Alles ist vorausgewählt; übernommen wird erst nach deiner Bestätigung. Für schon abgelegte Dokumente: Dokument öffnen → **In die Akte übernehmen**.
+- **Wartungsplan:** Bremsbeläge, Bremsscheiben, Kühlmittel, Räderwechsel, Zündkerzen und mehr werden aus den Rechnungspositionen abgehakt, mit deutlich mehr Schreibweisen. Ein bestandener TÜV-Bericht setzt die HU zurück; bei erheblichen Mängeln erinnert die App an die Nachprüfung.
+- **Reifen:** Größe, Marke, DOT und Saison aus der Reifenrechnung. Ein vorhandener Satz gleicher Größe und Saison wird ergänzt, sonst neu angelegt; ein Räderwechsel bucht ihn als montiert.
+- **Schadenhistorie:** TÜV-Mängel direkt aus dem Bericht, Reparaturen aus Rechnungen als Einträge bei der Baugruppe. Offene Mängel derselben Baugruppe lassen sich dabei als behoben markieren.
+- **Keine Dubletten:** Mängel und Reparaturen werden nicht doppelt angelegt; vorhandene doppelte Mängel und völlig gleiche Reifensätze räumt die App beim Start einmal auf.
+
+## 4.980 (Build 2)
 
 Dieser Build enthält alles aus Build 1. Schwerpunkt: alles rund ums Auto im Alltag.
 

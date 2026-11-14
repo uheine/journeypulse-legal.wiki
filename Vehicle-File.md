@@ -36,9 +36,19 @@ The **maintenance plan** covers oil change, inspection, timing belt, brake fluid
 
 Intervals are **guide values** and can be overridden at any time; when in doubt, the service book applies. A saved invoice line "oil change" ticks off the oil change automatically. With the **Reminders** switch the app notifies you 30 days before an item is due, after trips when few kilometres remain, and before a warranty ends.
 
+## Taking over from documents
+
+After filing an invoice, tire invoice or inspection report, **Found in this document** opens. For older documents: open the document → **Add to vehicle file**. Everything recognized is preselected; deselect what's wrong. Nothing is saved until you tap **Add**.
+
+- **Expense:** only if the document doesn't have one yet.
+- **Maintenance plan:** completed items from the invoice line items (oil change, brake pads front/rear, brake discs, coolant, wheel change …). An inspection report without significant defects resets the HU.
+- **Tires:** size, brand, DOT and season. A set with the same size and season is updated, otherwise a new one is created; a wheel change records it as mounted. If no season is found, the app assumes summer and marks it.
+- **Damage history:** inspection defects from the report and repairs from invoices (blue, "Repair") for each component. Open defects on the same component can be marked as fixed when the document is saved as an expense.
+- Anything already in the vehicle file is not added again.
+
 ## History
 
-- **Damage history:** **Take Defects from Report** reads the defects from an inspection report. Defects can be marked as fixed; recurring defects on the same component are highlighted.
+- **Damage history:** Inspection defects and repairs per component – automatically from documents (see above) or with **Take Defects from Report**. Defects can be marked as fixed; recurring defects on the same component are highlighted.
 - **Tires:** Tire sets with DOT age, tread depth, storage location and kilometres driven. **Mount** records the wheel change. The app warns about old tires and low tread.
 - **Fault codes:** In the expense form, OBD fault codes can be linked as "fixed by this repair".
 

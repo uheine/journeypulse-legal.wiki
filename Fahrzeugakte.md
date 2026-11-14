@@ -36,9 +36,19 @@ Der **Wartungsplan** führt Ölwechsel, Inspektion, Zahnriemen, Bremsflüssigkei
 
 Die Intervalle sind **Richtwerte** und jederzeit überschreibbar; im Zweifel gilt das Serviceheft. Eine gespeicherte Rechnungsposition „Ölwechsel“ hakt den Ölwechsel automatisch ab. Mit dem Schalter **Erinnerungen** meldet sich die App 30 Tage vor einer Fälligkeit, nach Fahrten bei knappem km-Rest und vor Ende einer Gewährleistung.
 
+## Aus Dokumenten übernehmen
+
+Nach dem Ablegen einer Rechnung, Reifenrechnung oder eines Prüfberichts öffnet sich **Gefunden in diesem Dokument**. Für ältere Dokumente: Dokument öffnen → **In die Akte übernehmen**. Alles Erkannte ist vorausgewählt; was nicht stimmt, wählst du ab. Gespeichert wird erst mit **Übernehmen**.
+
+- **Ausgabe:** nur, wenn es zum Dokument noch keine gibt.
+- **Wartungsplan:** erledigte Punkte aus den Rechnungspositionen (Ölwechsel, Bremsbeläge vorne/hinten, Bremsscheiben, Kühlmittel, Räderwechsel …). Ein TÜV-Bericht ohne erhebliche Mängel setzt die HU zurück.
+- **Reifen:** Größe, Marke, DOT und Saison. Ein Satz gleicher Größe und Saison wird ergänzt, sonst neu angelegt; bei einem Räderwechsel wird er als montiert gebucht. Findet die App keine Saison, nimmt sie Sommer an und kennzeichnet das.
+- **Schadenhistorie:** TÜV-Mängel aus dem Bericht und Reparaturen aus Rechnungen (blau, „Reparatur“) bei der jeweiligen Baugruppe. Offene Mängel derselben Baugruppe lassen sich als behoben markieren, wenn das Dokument als Ausgabe gespeichert wird.
+- Was schon in der Akte steht, wird nicht noch einmal angelegt.
+
 ## Historie
 
-- **Schadenhistorie:** Mit **Mängel aus dem Bericht übernehmen** liest die App die Mängel eines TÜV-Berichts aus. Mängel lassen sich als behoben markieren; wiederkehrende Mängel an derselben Baugruppe werden hervorgehoben.
+- **Schadenhistorie:** TÜV-Mängel und Reparaturen je Baugruppe – automatisch aus Dokumenten (siehe oben) oder mit **Mängel aus dem Bericht übernehmen**. Mängel lassen sich als behoben markieren; wiederkehrende Mängel an derselben Baugruppe werden hervorgehoben.
 - **Reifen:** Reifensätze mit DOT-Alter, Profiltiefe, Lagerort und gefahrenen Kilometern. **Montieren** bucht den Radwechsel. Die App warnt bei alten Reifen und wenig Profil.
 - **Fehlercodes:** Im Ausgabenformular lassen sich OBD-Fehlercodes als „behoben durch diese Reparatur“ verknüpfen.
 
