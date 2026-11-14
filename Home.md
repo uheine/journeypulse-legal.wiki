@@ -19,9 +19,12 @@ JourneyPulse in 30 Sekunden – zum Abspielen aufs Bild tippen.
 - **Fahrten aufzeichnen:** Trips starten von Hand, automatisch am „Zuhause“-Bereich oder per Siri und Kontrollzentrum. Im Verlauf siehst du Karte, Distanz und Dauer.
 - **Navigation:** Sprachansagen, Tempolimit-Anzeige, Spurempfehlung und Wegweiser. Die Routenberechnung kann auch offline mit eigenen Kartendaten laufen.
 - **Persönliche Ankunftszeit:** Die App lernt aus deinen eigenen Fahrten, wie schnell du einzelne Abschnitte tatsächlich fährst.
+- **Abfahrtscoach (Beta):** Vor regelmäßigen Autofahrten prüft die App Stau, Baustellen, Wetter und Tankstand auf der Route und sagt, wann du losfahren solltest – mit Widget und Siri.
 - **Warnungen:** Baustellen, Sperrungen, Staus und weitere Gefahrenstellen aus mehreren offenen Datenquellen, dazu amtliche Wetterwarnungen auf der Route.
 - **CarPlay:** Kartenansicht, Anweisungen und Trip-Steuerung im Fahrzeug.
 - **OBD-Adapter (Beta):** Fahrzeugdaten und Fehlercodes per Bluetooth-Adapter auslesen.
+- **[Fahrzeugakte](Fahrzeugakte) (Beta):** Rechnungen, TÜV-Berichte und Ausgaben an einem Ort. Wartungsplan, Reifen und Schadenhistorie füllen sich aus deinen Dokumenten, dazu Kostenübersicht und PDF-Fahrzeughistorie.
+- **Auto im Alltag (Beta):** Parkplatz merken mit Parkuhr-Erinnerung, Ankunftszeit teilen, Parkhäuser mit freien Plätzen, Fahrprofile für Anhänger und Wohnmobil, Maut meiden, Umweltzonen, Regeln im Ausland, Rückrufe, Unfallhilfe und Frosthinweis.
 - **Orte und POIs:** Eigene Orte, automatisch erkannte Orte und Umgebungssuche.
 - **Fahrtenbuch:** Zweck je Fahrt (dienstlich, privat, Arbeitsweg) mit CSV- und PDF-Export. Es ist eine private Übersicht und kein Fahrtenbuch für das Finanzamt.
 - **Energiebewusst:** Die Ortung passt sich deiner Bewegung an und schont den Akku.
@@ -38,6 +41,7 @@ JourneyPulse in 30 Sekunden – zum Abspielen aufs Bild tippen.
 | [Warnungen](Warnungen) | Gefahrenstellen, Datenquellen, Banner und Töne |
 | [CarPlay](CarPlay) | Nutzung im Fahrzeug |
 | [OBD](OBD) | Adapter, Live-Daten, Fehlercodes (Beta) |
+| [Fahrzeugakte](Fahrzeugakte) | Dokumente, Ausgaben, Wartungsplan, Reifen (Beta) |
 | [Orte und POIs](Orte-und-POIs) | Gespeicherte Orte, Auto-POIs, Radar |
 | [Offline-Karten](Offline-Karten) | Kartendaten für Offline-Routing |
 | [Hardware-Empfehlungen](Hardware-Empfehlungen) | Passende iBeacons und OBD-Adapter |

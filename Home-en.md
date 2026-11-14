@@ -19,9 +19,12 @@ JourneyPulse in 30 seconds – tap the image to play (the video is in German).
 - **Recording trips:** start trips by hand, automatically at your "Home" area or via Siri and Control Center. In the history you see map, distance and duration.
 - **Navigation:** voice announcements, speed limit display, lane guidance and signposts. Route calculation can also run offline with your own map data.
 - **Personal arrival time:** the app learns from your own trips how fast you actually drive individual sections.
+- **Departure coach (beta):** before regular car trips the app checks traffic jams, roadworks, weather and fuel level on the route and tells you when to leave – with widget and Siri.
 - **Warnings:** roadworks, closures, traffic jams and other hazards from several open data sources, plus official weather warnings on the route.
 - **CarPlay:** map view, instructions and trip control in the vehicle.
 - **OBD adapter (beta):** read vehicle data and fault codes via a Bluetooth adapter.
+- **[Vehicle file](Vehicle-File) (beta):** invoices, inspection reports and expenses in one place. The maintenance plan, tires and damage history fill themselves from your documents, plus cost overview and PDF vehicle history.
+- **Everyday driving (beta):** remember your parking spot with parking meter reminder, share your arrival time, car parks with free spaces, vehicle profiles for trailer and motorhome, avoid tolls, low emission zones, rules abroad, recalls, accident help and frost notice.
 - **Places and POIs:** your own places, automatically detected places and nearby search.
 - **Logbook:** purpose per trip (business, private, commute) with CSV and PDF export. It is a private overview and not a logbook for the tax office.
 - **Energy-aware:** location adapts to your movement and saves battery.
@@ -38,6 +41,7 @@ JourneyPulse in 30 seconds – tap the image to play (the video is in German).
 | [Warnings](Warnings) | Hazards, data sources, banners and tones |
 | [CarPlay](CarPlay-Guide) | Use in the vehicle |
 | [OBD](OBD-Guide) | Adapter, live data, fault codes (beta) |
+| [Vehicle File](Vehicle-File) | Documents, expenses, maintenance plan, tires (beta) |
 | [Places and POIs](Places-and-POIs) | Saved places, auto-POIs, radar |
 | [Offline Maps](Offline-Maps) | Map data for offline routing |
 | [Hardware Recommendations](Hardware-Recommendations) | Suitable iBeacons and OBD adapters |
@@ -48,6 +52,7 @@ JourneyPulse in 30 seconds – tap the image to play (the video is in German).
 | [FAQ](FAQ-en) | Frequently asked questions |
 | [Known Limitations](Known-Limitations) | What doesn't work smoothly yet |
 | [The Story of JourneyPulse](The-Story-of-JourneyPulse) | How the app came about |
+| [Support the App](Support-the-App) | Voluntary donation via SumUp or in-app purchase |
 | [Support the App](Support-the-App) | Voluntary donation via SumUp or in-app purchase |
 
 ## The tabs in brief
