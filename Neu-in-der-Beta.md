@@ -18,7 +18,10 @@ Dieser Build enthält alles aus Build 2 bis 4. Rechnungen werden genauer ausgele
 
 - **Teile und Arbeitslohn getrennt:** Die Abschnitte „Ersatzteile“ und „Arbeitslohn“ einer Werkstattrechnung werden erkannt. Zwischensummen wie „Summe Teile“ oder „Arbeitslohn gesamt“ zählen nicht mehr doppelt, Positions- und Teilenummern fallen aus der Bezeichnung.
 - **Art je Position:** Jede Position ist Teile, Arbeitslohn oder Sonstiges – im Formular änderbar; unter den Positionen steht die Aufteilung, z. B. „Teile 166,00 € · Arbeitslohn 212,50 €“.
-- **Fotos und Scans:** Bezeichnung und Betrag einer Tabellenzeile werden wieder zusammen erkannt. Schon abgelegte Dokumente liest die App dafür einmalig im Hintergrund neu.
+- **Fotos und Scans:** Bezeichnung und Betrag einer Tabellenzeile werden wieder zusammen erkannt – auch bei leicht schief fotografierten Seiten. Schon abgelegte Dokumente liest die App dafür einmalig im Hintergrund neu.
+- **Genauere Beträge:** Teilenummern werden nicht mehr als Betrag übernommen. Die Positionen werden gegen den Nettobetrag geprüft; fehlt die MwSt.-Zeile, berechnet die App sie aus Endbetrag und Netto. Zweizeilige Bezeichnungen werden zusammengeführt.
+- **Rechnung statt TÜV-Bericht:** Eine Werkstattrechnung mit der Position „Hauptuntersuchung“ wird nicht mehr als Prüfbericht eingeordnet.
+- **Ausgabe-Formular:** Art und Wartungspunkt einer Position stehen in einer eigenen Zeile.
 - **Repariert:** Die Arbeitszeit beginnt mit dem Ende der Fahrt statt mit dem ersten GPS-Punkt im Umkreis des Arbeitsorts.
 
 ## 4.980 (Build 4)

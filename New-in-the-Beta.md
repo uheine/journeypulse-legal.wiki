@@ -18,7 +18,10 @@ This build contains everything from builds 2 to 4. Invoices are read more accura
 
 - **Parts and labor separated:** The “parts” and “labor” sections of a garage invoice are recognized. Subtotals such as “parts total” or “labor total” are no longer counted twice, and line and part numbers are dropped from the description.
 - **Type per line item:** Each line item is parts, labor or other – changeable in the form; below the items you see the split, e.g. “Parts €166.00 · Labor €212.50”.
-- **Photos and scans:** Description and amount of a table row are recognized together again. Documents already filed are re-read once in the background.
+- **Photos and scans:** Description and amount of a table row are recognized together again – even on slightly tilted photos. Documents already filed are re-read once in the background.
+- **More accurate amounts:** Part numbers are no longer taken as amounts. Line items are checked against the net amount; if the VAT line is missing, the app calculates it from the final and net amounts. Two-line descriptions are joined.
+- **Invoice, not inspection report:** A garage invoice listing “Hauptuntersuchung” as a line item is no longer classified as an inspection report.
+- **Expense form:** Type and maintenance item of a line item now sit on their own row.
 - **Fixed:** Working time now starts when the trip ends instead of at the first GPS point within the work location's radius.
 
 ## 4.980 (build 4)
