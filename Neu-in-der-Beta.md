@@ -7,12 +7,21 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 4) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 5) |
 | **Aktuell in Arbeit** | – |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## Beta in TestFlight: 4.980 (Build 4)
+## Beta in TestFlight: 4.980 (Build 5)
+
+Dieser Build enthält alles aus Build 2 bis 4. Rechnungen werden genauer ausgelesen:
+
+- **Teile und Arbeitslohn getrennt:** Die Abschnitte „Ersatzteile“ und „Arbeitslohn“ einer Werkstattrechnung werden erkannt. Zwischensummen wie „Summe Teile“ oder „Arbeitslohn gesamt“ zählen nicht mehr doppelt, Positions- und Teilenummern fallen aus der Bezeichnung.
+- **Art je Position:** Jede Position ist Teile, Arbeitslohn oder Sonstiges – im Formular änderbar; unter den Positionen steht die Aufteilung, z. B. „Teile 166,00 € · Arbeitslohn 212,50 €“.
+- **Fotos und Scans:** Bezeichnung und Betrag einer Tabellenzeile werden wieder zusammen erkannt. Schon abgelegte Dokumente liest die App dafür einmalig im Hintergrund neu.
+- **Repariert:** Die Arbeitszeit beginnt mit dem Ende der Fahrt statt mit dem ersten GPS-Punkt im Umkreis des Arbeitsorts.
+
+## 4.980 (Build 4)
 
 Dieser Build enthält alles aus Build 2 und 3 und behebt einen Absturz: Das Blatt „Gefunden in diesem Dokument“ konnte beim Öffnen abstürzen, wenn die Fahrzeugakte bereits TÜV-Mängel enthielt.
 

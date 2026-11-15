@@ -26,7 +26,7 @@ Vorgeschlagen werden **Art** (Rechnung, Reifenrechnung, TÜV-/HU-Bericht, Fahrze
 
 Im **Ausgabenprotokoll** steht jede Ausgabe mit Datum, km-Stand, Kategorie, Anbieter, Betrag, Mehrwertsteuer und Einzelpositionen. Bei Reparatur und Reifen ist eine **Gewährleistung** von 24 Monaten vorbelegt.
 
-In einem Dokument erfasst **Ausgabe aus diesem Dokument erfassen** die Ausgabe direkt aus dem Beleg: Datum, Werkstatt, km-Stand, Beträge und Positionen werden ausgelesen – mit Apple Intelligence, sonst per Texterkennung. Die Kategorie ergibt sich aus dem Inhalt: Räderwechsel → Reifen, Ölwechsel oder Inspektion → Wartung/Service, HU → TÜV/HU, sonst Reparatur. Alles ist nur ein Vorschlag; unsichere Felder werden markiert, gespeichert wird erst nach deiner Prüfung.
+In einem Dokument erfasst **Ausgabe aus diesem Dokument erfassen** die Ausgabe direkt aus dem Beleg: Datum, Werkstatt, km-Stand, Beträge und Positionen werden ausgelesen – mit Apple Intelligence, sonst per Texterkennung. Ersatzteile und Arbeitslohn werden getrennt erkannt; jede Position trägt ihre Art (Teile, Arbeitslohn, Sonstiges), Zwischensummen zählen nicht als Position. Die Kategorie ergibt sich aus dem Inhalt: Räderwechsel → Reifen, Ölwechsel oder Inspektion → Wartung/Service, HU → TÜV/HU, sonst Reparatur. Alles ist nur ein Vorschlag; unsichere Felder werden markiert, gespeichert wird erst nach deiner Prüfung.
 
 Die **Kostenübersicht** zeigt je Jahr Summe, Verlauf pro Monat, Kosten pro Kilometer und die Aufteilung nach Kategorie. Tankungen aus dem Tankbuch kommen automatisch dazu. Der **dienstliche Anteil** ergibt sich aus den Fahrten mit Zweck „Dienstlich“; Parken und Maut zählen nicht zu den Gesamtkosten. Das ist keine Steuerberatung.
 

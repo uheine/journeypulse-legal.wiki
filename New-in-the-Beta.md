@@ -7,12 +7,21 @@ This page lists what has changed compared to App Store version 4.971.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
-| **Latest released beta (TestFlight)** | 4.980 (build 4) |
+| **Latest released beta (TestFlight)** | 4.980 (build 5) |
 | **Currently in progress** | – |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## Beta on TestFlight: 4.980 (build 4)
+## Beta on TestFlight: 4.980 (build 5)
+
+This build contains everything from builds 2 to 4. Invoices are read more accurately:
+
+- **Parts and labor separated:** The “parts” and “labor” sections of a garage invoice are recognized. Subtotals such as “parts total” or “labor total” are no longer counted twice, and line and part numbers are dropped from the description.
+- **Type per line item:** Each line item is parts, labor or other – changeable in the form; below the items you see the split, e.g. “Parts €166.00 · Labor €212.50”.
+- **Photos and scans:** Description and amount of a table row are recognized together again. Documents already filed are re-read once in the background.
+- **Fixed:** Working time now starts when the trip ends instead of at the first GPS point within the work location's radius.
+
+## 4.980 (build 4)
 
 This build contains everything from builds 2 and 3 and fixes a crash: the “Found in this document” sheet could crash on opening when the vehicle file already contained inspection defects.
 

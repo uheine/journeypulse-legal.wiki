@@ -26,7 +26,7 @@ The app suggests the **type** (invoice, tire invoice, inspection report, registr
 
 The **expense log** records each expense with date, odometer, category, vendor, amount, VAT and line items. For repairs and tires a **warranty** of 24 months is pre-filled.
 
-In a document, **Create Expense from This Document** fills in the expense straight from the receipt: date, garage, odometer, amounts and line items are read – with Apple Intelligence, otherwise via text recognition. The category follows the content: wheel change → tires, oil change or inspection → service, HU → inspection, otherwise repair. Everything is only a suggestion; uncertain fields are marked, and nothing is saved until you've checked it.
+In a document, **Create Expense from This Document** fills in the expense straight from the receipt: date, garage, odometer, amounts and line items are read – with Apple Intelligence, otherwise via text recognition. Parts and labor are recognized separately; each line item carries its type (parts, labor, other), and subtotals don't count as line items. The category follows the content: wheel change → tires, oil change or inspection → service, HU → inspection, otherwise repair. Everything is only a suggestion; uncertain fields are marked, and nothing is saved until you've checked it.
 
 The **cost overview** shows the total per year, the monthly trend, cost per kilometre and the split by category. Refuelling from the fuel log is included automatically. The **business share** comes from trips with the purpose "Business"; parking and tolls don't count toward total costs. This is not tax advice.
 
