@@ -9,6 +9,7 @@ This page lists what has changed compared to App Store version 4.971.
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
 | **Latest released beta (TestFlight)** | 4.980 (build 8) |
 | **Currently in progress** | – |
+| **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
