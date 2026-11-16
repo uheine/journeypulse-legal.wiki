@@ -7,12 +7,22 @@ This page lists what has changed compared to App Store version 4.971.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
-| **Latest released beta (TestFlight)** | 4.980 (build 5) |
+| **Latest released beta (TestFlight)** | 4.980 (build 7) |
 | **Currently in progress** | – |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## Beta on TestFlight: 4.980 (build 5)
+## Beta on TestFlight: 4.980 (build 7)
+
+This build contains everything from builds 2 to 5 and the unreleased build 6.
+
+- **Tires from photos:** In a tire set, take a photo of the sidewall for each wheel (FL, FR, RL, RR) or pick it from your photos – all four at once if you like. Manufacturer, model, size, DOT week and season are read and pre-filled; you enter the tread depth per wheel yourself. Details: [Vehicle File](Vehicle-File#history).
+- **Differing wheels:** If a wheel differs from the rest of the set in size, model or DOT, it is marked. Warnings use the oldest tire and the lowest tread depth.
+- **Inspection fee separated (build 6):** For a garage invoice that includes the main inspection, only the HU/AU fee counts as inspection; the other line items count as repair, service or tires – in the CSV export too, with VAT split proportionally. Invoices already filed are re-sorted once.
+- **Receipt date (build 6):** Dates in the future, such as the next inspection or a due date, are no longer taken as the receipt date.
+- **Fixed:** When entering a refuelling by hand, the field you are typing in is no longer overwritten automatically.
+
+## 4.980 (build 5)
 
 This build contains everything from builds 2 to 4. Invoices are read more accurately:
 

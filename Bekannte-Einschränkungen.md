@@ -2,11 +2,16 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.980 (Build 5).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.980 (Build 7).
 
 > ⚠️ **Beta:** Die folgenden Funktionen sind neu und noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
 ## Neu und noch nicht erprobt (Beta)
+
+Neu in 4.980 (Build 6 und 7), noch nicht am Gerät erprobt:
+
+- **Reifen per Foto:** Die Texterkennung liest die erhabene Schrift der Reifenflanke; bei schmutzigen, abgefahrenen oder schräg fotografierten Reifen fehlen Werte oder sind falsch – bitte vor dem Speichern prüfen. Mit echten Reifen noch nicht am Gerät geprüft.
+- **TÜV-Gebühr getrennt:** Welche Position einer Werkstattrechnung die HU/AU-Gebühr ist, erkennt die App über Stichwörter; ungewöhnliche Bezeichnungen landen womöglich in der falschen Kategorie.
 
 Neu in 4.980 (Build 3 und 4), noch nicht am Gerät erprobt:
 

@@ -2,11 +2,16 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.980 (build 5).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.980 (build 7).
 
 > ⚠️ **Beta:** The following features are new and not yet tested extensively in the car. They may change or occasionally be wrong.
 
 ## New and not yet tested (beta)
+
+New in 4.980 (builds 6 and 7), not yet tested on the device:
+
+- **Tires from photos:** Text recognition reads the raised lettering on the sidewall; with dirty, worn or obliquely photographed tires, values may be missing or wrong – please check before saving. Not yet checked on the device with real tires.
+- **Inspection fee separated:** The app identifies the HU/AU fee line of a garage invoice via keywords; unusual descriptions may end up in the wrong category.
 
 New in 4.980 (builds 3 and 4), not yet tested on the device:
 

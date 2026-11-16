@@ -7,12 +7,22 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 5) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 7) |
 | **Aktuell in Arbeit** | – |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## Beta in TestFlight: 4.980 (Build 5)
+## Beta in TestFlight: 4.980 (Build 7)
+
+Dieser Build enthält alles aus Build 2 bis 5 und den nicht einzeln veröffentlichten Build 6.
+
+- **Reifen per Foto:** Im Reifensatz nimmst du für jedes Rad (VL, VR, HL, HR) ein Foto der Reifenflanke auf oder wählst es aus den Fotos – auch alle vier auf einmal. Hersteller, Modell, Größe, DOT-Woche und Saison werden ausgelesen und vorausgefüllt; die Profiltiefe trägst du je Rad selbst ein. Ausführlich: [Fahrzeugakte](Fahrzeugakte#historie).
+- **Abweichende Räder:** Weicht ein Rad in Größe, Modell oder DOT vom Rest des Satzes ab, ist es markiert. Warnungen richten sich nach dem ältesten Reifen und der geringsten Profiltiefe.
+- **TÜV-Gebühr getrennt (Build 6):** Bei einer Werkstattrechnung mit Hauptuntersuchung zählt nur die HU/AU-Gebühr als TÜV/HU, die übrigen Positionen als Reparatur, Wartung oder Reifen – auch im CSV-Export; die MwSt. wird anteilig aufgeteilt. Bereits abgelegte Rechnungen werden einmalig umsortiert.
+- **Belegdatum (Build 6):** Daten in der Zukunft, etwa die nächste HU oder eine Fälligkeit, werden nicht mehr als Belegdatum übernommen.
+- **Repariert:** Bei der manuellen Tankungserfassung wird das Feld, in das du gerade tippst, nicht mehr automatisch überschrieben.
+
+## 4.980 (Build 5)
 
 Dieser Build enthält alles aus Build 2 bis 4. Rechnungen werden genauer ausgelesen:
 

@@ -26,7 +26,7 @@ The app suggests the **type** (invoice, tire invoice, inspection report, registr
 
 The **expense log** records each expense with date, odometer, category, vendor, amount, VAT and line items. For repairs and tires a **warranty** of 24 months is pre-filled.
 
-In a document, **Create Expense from This Document** fills in the expense straight from the receipt: date, garage, odometer, amounts and line items are read – with Apple Intelligence, otherwise via text recognition. Parts and labor are recognized separately; each line item carries its type (parts, labor, other), and subtotals don't count as line items. The category follows the content: wheel change → tires, oil change or inspection → service, HU → inspection, otherwise repair. Everything is only a suggestion; uncertain fields are marked, and nothing is saved until you've checked it.
+In a document, **Create Expense from This Document** fills in the expense straight from the receipt: date, garage, odometer, amounts and line items are read – with Apple Intelligence, otherwise via text recognition. Parts and labor are recognized separately; each line item carries its type (parts, labor, other), and subtotals don't count as line items. The category follows the content: wheel change → tires, oil change or inspection → service, HU → inspection, otherwise repair. If a garage invoice includes the main inspection, only the HU/AU fee counts as inspection; the other line items count as repair, service or tires. Everything is only a suggestion; uncertain fields are marked, and nothing is saved until you've checked it.
 
 The **cost overview** shows the total per year, the monthly trend, cost per kilometre and the split by category. Refuelling from the fuel log is included automatically. The **business share** comes from trips with the purpose "Business"; parking and tolls don't count toward total costs. This is not tax advice.
 
@@ -49,7 +49,7 @@ After filing an invoice, tire invoice or inspection report, **Found in this docu
 ## History
 
 - **Damage history:** Inspection defects and repairs per component – automatically from documents (see above) or with **Take Defects from Report**. Defects can be marked as fixed; recurring defects on the same component are highlighted.
-- **Tires:** Tire sets with DOT age, tread depth, storage location and kilometres driven. **Mount** records the wheel change. The app warns about old tires and low tread.
+- **Tires:** Tire sets with DOT age, tread depth, storage location and kilometres driven. **Mount** records the wheel change. For each wheel (FL, FR, RL, RR) you can take or pick a photo of the sidewall; manufacturer, model, size, DOT week and season are read, and you enter the tread depth per wheel. Differing wheels are marked. The app warns about old tires and low tread, based on the oldest tire and the lowest tread depth.
 - **Fault codes:** In the expense form, OBD fault codes can be linked as "fixed by this repair".
 
 ## Export
