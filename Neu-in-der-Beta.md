@@ -7,14 +7,16 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 7) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 8) |
 | **Aktuell in Arbeit** | – |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## Beta in TestFlight: 4.980 (Build 7)
+## Beta in TestFlight: 4.980 (Build 8)
 
-Dieser Build enthält alles aus Build 2 bis 5 und den nicht einzeln veröffentlichten Build 6.
+Dieser Build enthält alles aus Build 2 bis 7 (Build 6 und 7 nicht einzeln veröffentlicht).
+
+- **Repariert (Build 8):** Im Reifensatz öffnen „Aus Mediathek“ und „4 Fotos wählen“ die Fotoauswahl wieder genau einmal; bisher öffnete sie sich mehrfach übereinander und stürzte ab.
 
 - **Reifen per Foto:** Im Reifensatz nimmst du für jedes Rad (VL, VR, HL, HR) ein Foto der Reifenflanke auf oder wählst es aus den Fotos – auch alle vier auf einmal. Hersteller, Modell, Größe, DOT-Woche und Saison werden ausgelesen und vorausgefüllt; die Profiltiefe trägst du je Rad selbst ein. Ausführlich: [Fahrzeugakte](Fahrzeugakte#historie).
 - **Abweichende Räder:** Weicht ein Rad in Größe, Modell oder DOT vom Rest des Satzes ab, ist es markiert. Warnungen richten sich nach dem ältesten Reifen und der geringsten Profiltiefe.

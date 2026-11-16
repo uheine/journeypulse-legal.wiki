@@ -7,14 +7,16 @@ This page lists what has changed compared to App Store version 4.971.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
-| **Latest released beta (TestFlight)** | 4.980 (build 7) |
+| **Latest released beta (TestFlight)** | 4.980 (build 8) |
 | **Currently in progress** | – |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## Beta on TestFlight: 4.980 (build 7)
+## Beta on TestFlight: 4.980 (build 8)
 
-This build contains everything from builds 2 to 5 and the unreleased build 6.
+This build contains everything from builds 2 to 7 (builds 6 and 7 were not released separately).
+
+- **Fixed (build 8):** In a tire set, “From library” and “Choose 4 photos” open the photo picker exactly once again; previously it opened several times on top of itself and crashed.
 
 - **Tires from photos:** In a tire set, take a photo of the sidewall for each wheel (FL, FR, RL, RR) or pick it from your photos – all four at once if you like. Manufacturer, model, size, DOT week and season are read and pre-filled; you enter the tread depth per wheel yourself. Details: [Vehicle File](Vehicle-File#history).
 - **Differing wheels:** If a wheel differs from the rest of the set in size, model or DOT, it is marked. Warnings use the oldest tire and the lowest tread depth.
