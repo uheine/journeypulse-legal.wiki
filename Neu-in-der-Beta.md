@@ -7,16 +7,17 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 8) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 9) |
 | **Aktuell in Arbeit** | – |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## Beta in TestFlight: 4.980 (Build 8)
+## Beta in TestFlight: 4.980 (Build 9)
 
-Dieser Build enthält alles aus Build 2 bis 7 (Build 6 und 7 nicht einzeln veröffentlicht).
+Dieser Build enthält alles aus Build 2 bis 8 (Build 6 und 7 nicht einzeln veröffentlicht).
 
+- **Repariert (Build 9):** Baustellen und Sperrungen der Autobahn GmbH gelten nur noch in ihren angekündigten Zeitfenstern. Bisher wurde etwa eine Nachtsperrung (19–5 Uhr) auf der A7 bei Hann. Münden rund um die Uhr angesagt.
 - **Repariert (Build 8):** Im Reifensatz öffnen „Aus Mediathek“ und „4 Fotos wählen“ die Fotoauswahl wieder genau einmal; bisher öffnete sie sich mehrfach übereinander und stürzte ab.
 
 - **Reifen per Foto:** Im Reifensatz nimmst du für jedes Rad (VL, VR, HL, HR) ein Foto der Reifenflanke auf oder wählst es aus den Fotos – auch alle vier auf einmal. Hersteller, Modell, Größe, DOT-Woche und Saison werden ausgelesen und vorausgefüllt; die Profiltiefe trägst du je Rad selbst ein. Ausführlich: [Fahrzeugakte](Fahrzeugakte#historie).

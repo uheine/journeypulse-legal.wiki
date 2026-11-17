@@ -51,7 +51,7 @@ Under **Hazard data → Sources** you switch the data sources individually:
 | **HERE Traffic** | Live traffic | Off by default; needs your own key from HERE, and the account requires payment details. [Instructions](Optional-Services#here-traffic-live-traffic). |
 | **Mobilithek (DATEX II)** | Official traffic events | Off by default; expects feed addresses that you have to enter yourself. More for advanced users. |
 
-The data is cached locally. Under "Deduplication & cache" you set how long (e.g. Mobilithek 6–72 hours, Unfallatlas 7–60 days) and from what distance duplicate reports are merged (50 to 300 m). Traffic reports from Autobahn GmbH are only valid briefly (minutes), roadworks for several hours.
+The data is cached locally. Under "Deduplication & cache" you set how long (e.g. Mobilithek 6–72 hours, Unfallatlas 7–60 days) and from what distance duplicate reports are merged (50 to 300 m). Traffic reports from Autobahn GmbH are only valid briefly (minutes), roadworks for several hours. Roadworks and closures with announced time windows (e.g. nights 7 pm–5 am) only warn within those windows.
 
 The sources are queried simultaneously. If OpenStreetMap responds slowly, the other reports appear after 6 seconds at the latest; the rest follows.
 
