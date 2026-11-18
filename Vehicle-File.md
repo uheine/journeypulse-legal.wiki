@@ -73,4 +73,4 @@ Under **Due Items → Recalls** the app opens the recall database of the German 
 
 ## Privacy and backup
 
-Documents, text recognition and Apple Intelligence run entirely on the device; nothing is sent to a server. The app's iCloud backup also includes documents and fuel receipt photos. See [Privacy](Privacy).
+Documents, text recognition and Apple Intelligence run entirely on the device; nothing is sent to a server. The app's iCloud backup also includes documents, fuel receipt photos and accident report photos. See [Privacy](Privacy).

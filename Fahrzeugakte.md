@@ -73,4 +73,4 @@ Unter **Fälligkeiten → Rückrufe** öffnet die App die Rückrufdatenbank des 
 
 ## Datenschutz und Sicherung
 
-Dokumente, Texterkennung und Apple Intelligence laufen vollständig auf dem Gerät; nichts wird an einen Server geschickt. Die iCloud-Sicherung der App enthält auch die Dokumente und Tankbeleg-Fotos. Siehe [Datenschutz](Datenschutz).
+Dokumente, Texterkennung und Apple Intelligence laufen vollständig auf dem Gerät; nichts wird an einen Server geschickt. Die iCloud-Sicherung der App enthält auch die Dokumente, Tankbeleg-Fotos und Fotos aus Unfallberichten. Siehe [Datenschutz](Datenschutz).

@@ -51,7 +51,7 @@ Details: [Places and POIs](Places-and-POIs).
 
 ## Data and backup
 
-- **iCloud backup (from 4.95 build 4):** "Back up to iCloud" stores a backup of all data (trips with points, places, logbook, working times, OBD data, settings) in your iCloud Drive; a new one replaces the previous one. "Restore from iCloud" brings it back after a reinstall; restart the app once afterwards. The date of the last backup is shown. Replaces the former iCloud sync.
+- **iCloud backup (from 4.95 build 4):** "Back up to iCloud" stores a backup of all data (trips with points, places, logbook, working times, OBD data and fault log, vehicle file with documents and receipts, parking and accident photos, settings) in your iCloud Drive; a new one replaces the previous one. Backups only happen when you start one. Offline maps and charging station data are not backed up, they can be downloaded again. "Restore from iCloud" brings the backup back; since 4.981 onboarding also offers it right after a reinstall. The date of the last backup is shown. Replaces the former iCloud sync.
 - **Back up data / Import:** export and import of places (JSON), trips (JSON, GPX), all data (JSON) and working times (CSV). A snapshot export is intended for the Mac evaluation tool "JourneyPulse Analyzer".
 
 ## Vehicle and interfaces

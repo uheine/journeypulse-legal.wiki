@@ -2,12 +2,13 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.980 (build 10).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.981 (build 1).
 
 > ⚠️ **Beta:** Some features have not yet been tested extensively in the car. They may change or occasionally be wrong.
 
 ## Not yet tested in the car
 
+- **Restore during onboarding (4.981 build 1):** The app looks for an iCloud backup while the welcome screen is shown. If you tap on very quickly or iCloud Drive is not ready yet, you won't be asked – you can still restore under *Settings → Data & Backup*. There is only ever the most recent backup, and it is only created manually. Offline maps are not backed up and are downloaded again after a restore. Not yet checked on a device.
 - **Tires from photos (4.980 build 7):** Text recognition reads the raised lettering on the sidewall; with dirty, worn or obliquely photographed tires, values may be missing or wrong – please check before saving. Not yet checked extensively with real tires.
 - **Departure coach (4.972 build 3):** Whether iOS starts the background run in time before departure depends on iOS and has not yet been checked on the device. The delay compares the Apple Maps driving time with your own trips; if you usually drive faster or slower than Apple calculates, you may get notices even without a traffic jam. Autobahn GmbH reports only cover motorways.
 - **Leaner hazard updates (4.972 build 2):** Autobahn and Mobilithek reports are cached longer (motorway traffic reports at most 5 minutes, Mobilithek 10 minutes). The larger 2.5 km query radius can slow down the OpenStreetMap response. Whether speed cameras and traffic jams still appear in time has not yet been checked in the car.

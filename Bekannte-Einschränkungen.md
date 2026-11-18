@@ -2,12 +2,13 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.980 (Build 10).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.981 (Build 1).
 
 > ⚠️ **Beta:** Einige Funktionen sind noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
 ## Noch nicht im Fahrzeug erprobt
 
+- **Wiederherstellen im Onboarding (4.981 Build 1):** Die Suche nach einer iCloud-Sicherung läuft, solange die Begrüßung zu sehen ist. Wer sehr schnell weitertippt oder iCloud Drive noch nicht bereit hat, bekommt die Frage nicht – die Wiederherstellung bleibt dann unter *Einstellungen → Daten & Sicherung* möglich. Es gibt immer nur die zuletzt erstellte Sicherung; sie entsteht nur von Hand. Offlinekarten werden nicht gesichert und nach der Wiederherstellung neu geladen. Am Gerät noch nicht geprüft.
 - **Reifen per Foto (4.980 Build 7):** Die Texterkennung liest die erhabene Schrift der Reifenflanke; bei schmutzigen, abgefahrenen oder schräg fotografierten Reifen fehlen Werte oder sind falsch – bitte vor dem Speichern prüfen. Mit echten Reifen noch nicht ausgiebig geprüft.
 - **Abfahrtscoach (4.972 Build 3):** Ob iOS den Hintergrundlauf rechtzeitig vor der Abfahrt startet, hängt von iOS ab und ist am Gerät noch nicht geprüft. Die Verspätung vergleicht die Fahrzeit von Apple Karten mit deinen eigenen Fahrten; wer gewöhnlich schneller oder langsamer fährt als Apple rechnet, kann Hinweise bekommen, obwohl kein Stau ist. Meldungen der Autobahn GmbH gibt es nur für Autobahnen.
 - **Sparsamere Gefahrenabrufe (4.972 Build 2):** Autobahn- und Mobilithek-Meldungen werden länger zwischengespeichert (Verkehrsmeldungen der Autobahn höchstens 5 Minuten, Mobilithek 10 Minuten). Der größere Abfrageradius von 2,5 km kann die Antwort von OpenStreetMap verlangsamen. Ob Blitzer und Staus weiter rechtzeitig erscheinen, ist im Fahrzeug noch nicht geprüft.

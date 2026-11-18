@@ -51,7 +51,7 @@ Details: [Orte und POIs](Orte-und-POIs).
 
 ## Daten und Sicherung
 
-- **iCloud-Sicherung (ab 4.95 Build 4):** „In iCloud sichern“ legt eine Sicherung aller Daten (Fahrten mit Punkten, Orte, Fahrtenbuch, Arbeitszeiten, OBD-Daten, Einstellungen) in deinem iCloud Drive ab, eine neue ersetzt die vorherige. „Aus iCloud wiederherstellen“ holt sie nach einer Neuinstallation zurück; danach die App einmal neu starten. Angezeigt wird das Datum der letzten Sicherung. Ersetzt den früheren iCloud-Sync.
+- **iCloud-Sicherung (ab 4.95 Build 4):** „In iCloud sichern“ legt eine Sicherung aller Daten (Fahrten mit Punkten, Orte, Fahrtenbuch, Arbeitszeiten, OBD-Daten und Fehlerprotokoll, Fahrzeugakte mit Dokumenten und Belegen, Parkplatz- und Unfallfotos, Einstellungen) in deinem iCloud Drive ab, eine neue ersetzt die vorherige. Gesichert wird nur, wenn du es startest. Offlinekarten und Ladesäulen-Daten werden nicht gesichert, sie lassen sich neu laden. „Aus iCloud wiederherstellen“ holt die Sicherung zurück; seit 4.981 bietet das Onboarding sie nach einer Neuinstallation auch direkt an. Angezeigt wird das Datum der letzten Sicherung. Ersetzt den früheren iCloud-Sync.
 - **Daten sichern / Import:** Export und Import von Orten (JSON), Fahrten (JSON, GPX), allen Daten (JSON) und Arbeitszeiten (CSV). Ein Snapshot-Export ist für die Mac-Auswertung „JourneyPulse Analyzer“ gedacht.
 
 ## Fahrzeug und Schnittstellen
