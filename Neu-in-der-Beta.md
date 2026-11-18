@@ -7,20 +7,17 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.971 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.971 |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 9) |
-| **Aktuell in Arbeit** | 4.980 (Build 10) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.980 (Build 10) |
+| **Aktuell in Arbeit** | – |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In Arbeit: 4.980 (Build 10)
+## Beta in TestFlight: 4.980 (Build 10)
 
-- **Repariert:** „Bewegung & Fitness“ und „Bluetooth“ werden nicht mehr direkt beim App-Start abgefragt, sondern erst im passenden Schritt des Onboardings. Die Abfrage „Standort im Hintergrund“ erscheint erst, nachdem du den Erklärschritt mit „Weiter“ bestätigt hast.
+Dieser Build enthält alles aus Build 2 bis 9 (Build 6 und 7 nicht einzeln veröffentlicht).
 
-## Beta in TestFlight: 4.980 (Build 9)
-
-Dieser Build enthält alles aus Build 2 bis 8 (Build 6 und 7 nicht einzeln veröffentlicht).
-
+- **Repariert (Build 10):** „Bewegung & Fitness“ und „Bluetooth“ werden nicht mehr direkt beim App-Start abgefragt, sondern erst im passenden Schritt des Onboardings. Die Abfrage „Standort im Hintergrund“ erscheint erst, nachdem du den Erklärschritt mit „Weiter“ bestätigt hast.
 - **Repariert (Build 9):** Baustellen und Sperrungen der Autobahn GmbH gelten nur noch in ihren angekündigten Zeitfenstern. Bisher wurde etwa eine Nachtsperrung (19–5 Uhr) auf der A7 bei Hann. Münden rund um die Uhr angesagt.
 - **Repariert (Build 8):** Im Reifensatz öffnen „Aus Mediathek“ und „4 Fotos wählen“ die Fotoauswahl wieder genau einmal; bisher öffnete sie sich mehrfach übereinander und stürzte ab.
 

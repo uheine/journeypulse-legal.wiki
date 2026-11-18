@@ -7,20 +7,17 @@ This page lists what has changed compared to App Store version 4.971.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
-| **Latest released beta (TestFlight)** | 4.980 (build 9) |
-| **Currently in progress** | 4.980 (build 10) |
+| **Latest released beta (TestFlight)** | 4.980 (build 10) |
+| **Currently in progress** | – |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.980 (build 10)
+## Beta on TestFlight: 4.980 (build 10)
 
-- **Fixed:** “Motion & Fitness” and “Bluetooth” are no longer requested right at app launch, but only in the matching onboarding step. The “Location in the background” request now appears only after you confirm the explanation step with “Continue”.
+This build contains everything from builds 2 to 9 (builds 6 and 7 were not released separately).
 
-## Beta on TestFlight: 4.980 (build 9)
-
-This build contains everything from builds 2 to 8 (builds 6 and 7 were not released separately).
-
+- **Fixed (build 10):** “Motion & Fitness” and “Bluetooth” are no longer requested right at app launch, but only in the matching onboarding step. The “Location in the background” request now appears only after you confirm the explanation step with “Continue”.
 - **Fixed (build 9):** Roadworks and closures from Autobahn GmbH now only apply within their announced time windows. Previously, for example, a night closure (7 pm–5 am) on the A7 near Hann. Münden was announced around the clock.
 - **Fixed (build 8):** In a tire set, “From library” and “Choose 4 photos” open the photo picker exactly once again; previously it opened several times on top of itself and crashed.
 
