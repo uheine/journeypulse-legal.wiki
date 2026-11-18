@@ -8,6 +8,8 @@ This page openly lists what is not yet finished in JourneyPulse or not yet check
 
 ## Not yet tested in the car
 
+- **Height, width and weight limit warnings (4.981):** OpenStreetMap data is incomplete, especially for width limits. Without signal the app only warns in areas that were loaded before or preloaded as a route; in a completely new area the first warning only comes on the next pass. Warnings only apply to camper vans or trailers with dimensions entered. Not a substitute for reading the signs. Not yet checked on a device.
+- **Motorway entry announcement (4.981):** Not yet checked at a real motorway entry.
 - **Restore during onboarding (4.981 build 1):** The app looks for an iCloud backup while the welcome screen is shown. If you tap on very quickly or iCloud Drive is not ready yet, you won't be asked – you can still restore under *Settings → Data & Backup*. There is only ever the most recent backup, and it is only created manually. Offline maps are not backed up and are downloaded again after a restore. Not yet checked on a device.
 - **Tires from photos (4.980 build 7):** Text recognition reads the raised lettering on the sidewall; with dirty, worn or obliquely photographed tires, values may be missing or wrong – please check before saving. Not yet checked extensively with real tires.
 - **Departure coach (4.972 build 3):** Whether iOS starts the background run in time before departure depends on iOS and has not yet been checked on the device. The delay compares the Apple Maps driving time with your own trips; if you usually drive faster or slower than Apple calculates, you may get notices even without a traffic jam. Autobahn GmbH reports only cover motorways.
