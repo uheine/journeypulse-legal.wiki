@@ -8,10 +8,14 @@ This page lists what has changed compared to App Store version 4.971.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.971 |
 | **Latest released beta (TestFlight)** | 4.980 (build 9) |
-| **Currently in progress** | – |
+| **Currently in progress** | 4.980 (build 10) |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
+
+## In progress: 4.980 (build 10)
+
+- **Fixed:** “Motion & Fitness” and “Bluetooth” are no longer requested right at app launch, but only in the matching onboarding step. The “Location in the background” request now appears only after you confirm the explanation step with “Continue”.
 
 ## Beta on TestFlight: 4.980 (build 9)
 
