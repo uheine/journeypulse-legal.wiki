@@ -7,13 +7,13 @@ This page lists what has changed compared to App Store version 4.980.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.980 (build 10) |
-| **Latest released beta (TestFlight)** | – (4.980 build 10 is now on the App Store) |
-| **Currently in progress** | 4.981 (build 2), not yet on TestFlight |
+| **Latest released beta (TestFlight)** | 4.981 (build 2) |
+| **Currently in progress** | – |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.981 (build 2)
+## On TestFlight: 4.981 (build 2)
 
 - **Lower battery use (build 2):** When the app is open without a trip running, it only locates as precisely as needed. Map, warnings and automatic trip start work as before.
 - **Trip duration in the Live Activity (build 2):** On the Lock Screen and in the Dynamic Island the trip duration now counts up to the second (e.g. "0:42:17") without the app having to wake up for it.
