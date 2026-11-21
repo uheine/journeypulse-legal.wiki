@@ -29,6 +29,7 @@ Further controls in the same section:
 
 - **Motion detection for energy saving:** uses the motion sensors to throttle location when stationary.
 - **Automatic accuracy:** ramps GPS up when moving and down when stationary. If the vehicle stands still for more than a minute during a recording, the app does without the power-hungry navigation accuracy until it rolls again. During navigation full accuracy is kept.
+  - **Without a trip (from 4.981 build 2):** When the app is open but no trip is running, locating to about 10 m is enough for the map, warnings and automatic trip start. While standing still, new positions only come after 25 m.
   - **Parking mode:** if the iPhone is stationary for five minutes during a recording, the app locates only via Wi-Fi and cellular — GPS is then off. The trip continues; map and route get no rough points during this time. As soon as the iPhone detects walking, cycling or driving or the location changes by more than about 100 m, full accuracy applies again immediately. If you drive off without walking first (iPhone already in the car), the start of the route may be missing for a few seconds. There is no parking mode during navigation; it ends with the "Automatic accuracy" switch.
 - **High precision on foot / by bike:** cleaner line on hikes and bike tours, at the cost of higher battery use.
 - **Sensitivity:** determines how early the app wakes up on movement (very early to late). Below it the app shows the current wake-up speed and the waiting time after a stop.

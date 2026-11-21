@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.981 (Build 1).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.981 (Build 2).
 
 > ⚠️ **Beta:** Einige Funktionen sind noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -10,6 +10,8 @@ Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fah
 
 - **Warnung vor Durchfahrtsgrenzen (4.981):** Die Daten aus OpenStreetMap sind lückenhaft, gerade bei Breitenangaben. Ohne Netz warnt die App nur in Gegenden, die schon einmal geladen oder als Route vorgeladen wurden; in einer ganz neuen Gegend kommt die erste Warnung erst beim nächsten Durchlauf. Gewarnt wird nur mit Wohnmobil oder Anhänger und eingetragenen Maßen. Ersetzt nicht den Blick auf die Beschilderung. Am Gerät noch nicht geprüft.
 - **Ansage an Auffahrten (4.981):** An einer echten Auffahrt noch nicht geprüft.
+- **Fahrtdauer in der Live-Aktivität (4.981 Build 2):** Die Dauer zählt jetzt sekundengenau; ob sie in der Dynamic Island und auf dem Sperrbildschirm sauber Platz findet, ist am Gerät noch nicht geprüft. Die Durchschnittsgeschwindigkeit dort aktualisiert sich im Stand erst wieder, wenn du losfährst.
+- **Englischer Sprachdialog (4.981 Build 2):** Erkennung und Zielsuche auf Englisch sind am Gerät noch nicht geprüft; Ortsnamen werden mit englischer Aussprache womöglich schlechter erkannt.
 - **Wiederherstellen im Onboarding (4.981 Build 1):** Die Suche nach einer iCloud-Sicherung läuft, solange die Begrüßung zu sehen ist. Wer sehr schnell weitertippt oder iCloud Drive noch nicht bereit hat, bekommt die Frage nicht – die Wiederherstellung bleibt dann unter *Einstellungen → Daten & Sicherung* möglich. Es gibt immer nur die zuletzt erstellte Sicherung; sie entsteht nur von Hand. Offlinekarten werden nicht gesichert und nach der Wiederherstellung neu geladen. Am Gerät noch nicht geprüft.
 - **Reifen per Foto (4.980 Build 7):** Die Texterkennung liest die erhabene Schrift der Reifenflanke; bei schmutzigen, abgefahrenen oder schräg fotografierten Reifen fehlen Werte oder sind falsch – bitte vor dem Speichern prüfen. Mit echten Reifen noch nicht ausgiebig geprüft.
 - **Abfahrtscoach (4.972 Build 3):** Ob iOS den Hintergrundlauf rechtzeitig vor der Abfahrt startet, hängt von iOS ab und ist am Gerät noch nicht geprüft. Die Verspätung vergleicht die Fahrzeit von Apple Karten mit deinen eigenen Fahrten; wer gewöhnlich schneller oder langsamer fährt als Apple rechnet, kann Hinweise bekommen, obwohl kein Stau ist. Meldungen der Autobahn GmbH gibt es nur für Autobahnen.
@@ -28,7 +30,7 @@ Diese Funktionen sind am Gerät bzw. im Fahrzeug geprüft, haben aber bekannte G
 - **Übernahme aus Dokumenten:** Wartungspunkte, Reifen, Mängel und Reparaturen werden über Stichwörter erkannt; ungewöhnliche Schreibweisen fehlen womöglich. Steht auf der Reifenrechnung keine Saison, nimmt die App Sommerreifen an und kennzeichnet das als „angenommen“. Doppelt erkannt wird ein Mangel nur bei gleichem Dokument, gleicher Einstufung und gleichem Wortlaut. Auch die HU/AU-Gebühr einer Werkstattrechnung erkennt die App über Stichwörter; ungewöhnliche Bezeichnungen landen womöglich in der falschen Kategorie.
 - **Parkplatz merken:** Ohne Fahrzeug-Beacon hängt der gemerkte Ort davon ab, wie genau die App das Fahrtende erkennt. Die Parkuhr-Mitteilung kommt nur außerhalb deiner gespeicherten Orte.
 - **Umweltzonen:** Die Zonen stammen aus OpenStreetMap; in Deutschland fehlen dort einige Städte. Geprüft wird nur die deutsche Plakette – für Zonen im Ausland zeigt die App einen Hinweis statt eines Urteils.
-- **Unterwegs im Ausland:** Die Länderregeln sind ohne Gewähr (Stand 2026) und nur auf Deutsch. Die Grenzerkennung arbeitet mit vereinfachten Grenzen und meldet sich erst nach zwei Bestätigungen.
+- **Unterwegs im Ausland:** Die Länderregeln sind ohne Gewähr (Stand 2026); die englischen Texte erscheinen nach einem Wechsel der App-Sprache erst nach einem Neustart der App. Die Grenzerkennung arbeitet mit vereinfachten Grenzen und meldet sich erst nach zwei Bestätigungen.
 - **Parkhäuser:** Live-Belegung gibt es nur in Städten mit Parkleitsystem in ParkAPI; CarPlay zeigt die Parkhäuser noch nicht.
 - **Rückrufe:** Das KBA bietet keine Schnittstelle – die App öffnet die Datenbank, prüft aber nicht selbst.
 - **Fahrt und Aufenthalt ohne Beacon:** Die Schwellen liegen bei 15 km/h und fünf Minuten ohne Fahrttempo. Wer mit dem Fahrrad zügig fährt, bekommt womöglich eine „Fahrt“; ein langer Stillstand mit abgeschaltetem Motor im Stau kann die Fahrt teilen.

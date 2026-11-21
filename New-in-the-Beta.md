@@ -8,13 +8,19 @@ This page lists what has changed compared to App Store version 4.980.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.980 (build 10) |
 | **Latest released beta (TestFlight)** | – (4.980 build 10 is now on the App Store) |
-| **Currently in progress** | 4.981 (build 1), not yet on TestFlight |
+| **Currently in progress** | 4.981 (build 2), not yet on TestFlight |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.981 (build 1)
+## In progress: 4.981 (build 2)
 
+- **Lower battery use (build 2):** When the app is open without a trip running, it only locates as precisely as needed. Map, warnings and automatic trip start work as before.
+- **Trip duration in the Live Activity (build 2):** On the Lock Screen and in the Dynamic Island the trip duration now counts up to the second (e.g. "0:42:17") without the app having to wake up for it.
+- **Voice dialog in English (build 2):** With an English announcement voice, the app asks for the destination in English and understands English answers ("Take me to …").
+- **Driving abroad (build 2):** The country rules are now also available in English.
+- **Height, width and weight limits (build 2):** Areas not driven for a year are removed from the cache. The iCloud backup leaves the cache out; it is reloaded when needed.
+- **Low-emission zones (build 2):** Outlines updated from OpenStreetMap (including Grand Paris, Rouen, Ávila).
 - **iCloud backup for all data:** Parking photos, accident report photos and the OBD fault log are now backed up too. Offline maps and charging station data can be downloaded again at any time and are left out. Backups still only happen when you start one in Settings. A new backup replaces the previous one.
 - **Restore on first launch:** If there is a backup in iCloud after a reinstall, onboarding offers to restore it right after the welcome screen and shows its date and number of trips. Afterwards the feature questions are skipped; you are only asked for the permissions the new device is missing (location, notifications, motion, and if needed Bluetooth, calendar, voice and contacts) and for the offline maps.
 - **Fixed:** After a restore, settings, parking spot, accident reports and fault log are up to date immediately. Previously a later change could overwrite some restored settings with the old values.

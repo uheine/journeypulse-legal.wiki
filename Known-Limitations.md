@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.981 (build 1).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.981 (build 2).
 
 > ⚠️ **Beta:** Some features have not yet been tested extensively in the car. They may change or occasionally be wrong.
 
@@ -10,6 +10,8 @@ This page openly lists what is not yet finished in JourneyPulse or not yet check
 
 - **Height, width and weight limit warnings (4.981):** OpenStreetMap data is incomplete, especially for width limits. Without signal the app only warns in areas that were loaded before or preloaded as a route; in a completely new area the first warning only comes on the next pass. Warnings only apply to camper vans or trailers with dimensions entered. Not a substitute for reading the signs. Not yet checked on a device.
 - **Motorway entry announcement (4.981):** Not yet checked at a real motorway entry.
+- **Trip duration in the Live Activity (4.981 build 2):** The duration now counts up to the second; whether it fits cleanly in the Dynamic Island and on the Lock Screen is not yet checked on a device. The average speed shown there only updates again once you start moving.
+- **English voice dialog (4.981 build 2):** Recognition and destination search in English are not yet checked on a device; place names may be recognised less well with English pronunciation.
 - **Restore during onboarding (4.981 build 1):** The app looks for an iCloud backup while the welcome screen is shown. If you tap on very quickly or iCloud Drive is not ready yet, you won't be asked – you can still restore under *Settings → Data & Backup*. There is only ever the most recent backup, and it is only created manually. Offline maps are not backed up and are downloaded again after a restore. Not yet checked on a device.
 - **Tires from photos (4.980 build 7):** Text recognition reads the raised lettering on the sidewall; with dirty, worn or obliquely photographed tires, values may be missing or wrong – please check before saving. Not yet checked extensively with real tires.
 - **Departure coach (4.972 build 3):** Whether iOS starts the background run in time before departure depends on iOS and has not yet been checked on the device. The delay compares the Apple Maps driving time with your own trips; if you usually drive faster or slower than Apple calculates, you may get notices even without a traffic jam. Autobahn GmbH reports only cover motorways.
@@ -28,7 +30,7 @@ These features have been checked on the device or in the car, but have known lim
 - **Taking over from documents:** Maintenance items, tires, defects and repairs are recognized via keywords; unusual spellings may be missed. If the tire invoice states no season, the app assumes summer tires and marks this as "assumed". A defect counts as a duplicate only with the same document, same severity and same wording. The app also identifies the HU/AU fee line of a garage invoice via keywords; unusual descriptions may end up in the wrong category.
 - **Remember parking spot:** Without a vehicle beacon, the remembered location depends on how precisely the app detects the end of the trip. The parking meter notification only appears away from your saved places.
 - **Low-emission zones:** Zones come from OpenStreetMap; some German cities are missing there. Only the German sticker is evaluated – for zones abroad the app shows a hint instead of a verdict.
-- **Driving abroad:** Country rules come without guarantee (as of 2026) and are in German only. Border detection uses simplified borders and only reports after two confirmations.
+- **Driving abroad:** Country rules come without guarantee (as of 2026); after switching the app language, the English texts only appear once the app is restarted. Border detection uses simplified borders and only reports after two confirmations.
 - **Parking garages:** Live occupancy is only available in cities with a parking guidance system in ParkAPI; CarPlay doesn't show parking garages yet.
 - **Recalls:** The KBA offers no API – the app opens the database but doesn't check by itself.
 - **Trip and stay without a beacon:** The thresholds are 15 km/h and five minutes without driving speed. Cycling briskly may produce a "trip"; a long standstill in a jam with the engine off can split the trip.
