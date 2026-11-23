@@ -13,7 +13,7 @@ You choose a destination from:
 - a voice command via the microphone button in the Live tab ("Where should I take you?"),
 - Siri and Shortcuts (e.g. navigate "home" or "to work"), in German and English. Siri only replies once the route is ready and states distance and duration.
 
-After starting, the app automatically switches to the Live tab. There you see the route, next instruction, remaining distance, remaining time and arrival time. During navigation the app keeps location at high accuracy — also in the background. This costs battery, see [Energy and Battery](Energy-and-Battery).
+After starting, the app automatically switches to the Live tab. There you see the route, next instruction, remaining distance, remaining time and arrival time. During navigation the app keeps location at high accuracy — also in the background. This costs battery, see [Energy and Battery](Energy-and-Battery). Navigation ends by itself at the destination – even if you park up to 300 m before it: as soon as the app detects the end of the trip, the destination counts as reached.
 
 **Display during route guidance.** To give the map and turn instruction as much room as possible, the Live tab tidies up while navigation is running:
 

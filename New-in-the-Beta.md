@@ -8,10 +8,14 @@ This page lists what has changed compared to App Store version 4.980.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.980 (build 10) |
 | **Latest released beta (TestFlight)** | 4.981 (build 2) |
-| **Currently in progress** | – |
+| **Currently in progress** | 4.981 (build 3) |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
+
+## In progress: 4.981 (build 3)
+
+- **Navigation ends when you park (build 3):** If the trip ends up to 300 m before the destination – for example in the company car park next to the destination point – the destination counts as reached and guidance ends. Previously it kept running, recalculated in the car park and tried to make announcements.
 
 ## On TestFlight: 4.981 (build 2)
 

@@ -2,12 +2,13 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.981 (Build 2).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.981 (Build 3).
 
 > ⚠️ **Beta:** Einige Funktionen sind noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
 ## Noch nicht im Fahrzeug erprobt
 
+- **Navigation endet beim Parken (4.981 Build 3):** Die Zielführung endet erst, wenn die App das Fahrtende erkannt hat (einige Minuten Stillstand). Wer mehr als 300 m vor dem Ziel parkt, beendet die Navigation weiter von Hand. Am Gerät noch nicht geprüft.
 - **Warnung vor Durchfahrtsgrenzen (4.981):** Die Daten aus OpenStreetMap sind lückenhaft, gerade bei Breitenangaben. Ohne Netz warnt die App nur in Gegenden, die schon einmal geladen oder als Route vorgeladen wurden; in einer ganz neuen Gegend kommt die erste Warnung erst beim nächsten Durchlauf. Gewarnt wird nur mit Wohnmobil oder Anhänger und eingetragenen Maßen. Ersetzt nicht den Blick auf die Beschilderung. Am Gerät noch nicht geprüft.
 - **Ansage an Auffahrten (4.981):** An einer echten Auffahrt noch nicht geprüft.
 - **Fahrtdauer in der Live-Aktivität (4.981 Build 2):** Die Dauer zählt jetzt sekundengenau; ob sie in der Dynamic Island und auf dem Sperrbildschirm sauber Platz findet, ist am Gerät noch nicht geprüft. Die Durchschnittsgeschwindigkeit dort aktualisiert sich im Stand erst wieder, wenn du losfährst.

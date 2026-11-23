@@ -2,12 +2,13 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.981 (build 2).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.981 (build 3).
 
 > ⚠️ **Beta:** Some features have not yet been tested extensively in the car. They may change or occasionally be wrong.
 
 ## Not yet tested in the car
 
+- **Navigation ends when you park (4.981 build 3):** Guidance only ends once the app has detected the end of the trip (a few minutes standing still). If you park more than 300 m before the destination, end navigation by hand as before. Not yet checked on a device.
 - **Height, width and weight limit warnings (4.981):** OpenStreetMap data is incomplete, especially for width limits. Without signal the app only warns in areas that were loaded before or preloaded as a route; in a completely new area the first warning only comes on the next pass. Warnings only apply to camper vans or trailers with dimensions entered. Not a substitute for reading the signs. Not yet checked on a device.
 - **Motorway entry announcement (4.981):** Not yet checked at a real motorway entry.
 - **Trip duration in the Live Activity (4.981 build 2):** The duration now counts up to the second; whether it fits cleanly in the Dynamic Island and on the Lock Screen is not yet checked on a device. The average speed shown there only updates again once you start moving.

@@ -13,7 +13,7 @@ Ein Ziel wählst du aus:
 - Sprachbefehl über den Mikrofon-Knopf im Live-Tab („Wohin soll ich dich navigieren?“),
 - Siri und Kurzbefehle (z. B. „nach Hause“ oder „zur Arbeit“ navigieren), auf Deutsch und Englisch. Siri antwortet erst, wenn die Route steht, und nennt Strecke und Dauer.
 
-Nach dem Start wechselt die App automatisch in den Live-Tab. Dort siehst du Route, nächste Anweisung, Reststrecke, Restzeit und Ankunftszeit. Während der Navigation hält die App die Ortung auf hoher Genauigkeit – auch im Hintergrund. Das kostet Akku, siehe [Energie und Akku](Energie-und-Akku).
+Nach dem Start wechselt die App automatisch in den Live-Tab. Dort siehst du Route, nächste Anweisung, Reststrecke, Restzeit und Ankunftszeit. Während der Navigation hält die App die Ortung auf hoher Genauigkeit – auch im Hintergrund. Das kostet Akku, siehe [Energie und Akku](Energie-und-Akku). Die Navigation endet am Ziel von selbst – auch wenn du bis zu 300 m davor parkst: Sobald die App das Fahrtende erkennt, gilt das Ziel als erreicht.
 
 **Anzeige während der Zielführung.** Damit Karte und Abbiegehinweis möglichst viel Platz bekommen, räumt der Live-Tab auf, solange eine Navigation läuft:
 
