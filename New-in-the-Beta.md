@@ -7,18 +7,15 @@ This page lists what has changed compared to App Store version 4.980.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.980 (build 10) |
-| **Latest released beta (TestFlight)** | 4.981 (build 5) |
-| **Currently in progress** | 4.981 (build 6) |
+| **Latest released beta (TestFlight)** | 4.981 (build 6) |
+| **Currently in progress** | – |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.981 (build 6)
+## On TestFlight: 4.981 (build 6)
 
 - **Parking with navigation (build 6):** If you park slowly and switch off the ignition, your position no longer creeps along the route. The app used to take this for a tunnel. Without an OBD adapter it now only keeps estimating the position in a tunnel above about 20 km/h; with an adapter the vehicle's speed decides, as before.
-
-## On TestFlight: 4.981 (build 5)
-
 - **No trip start from GPS glitches (build 5):** If GPS briefly jumps to motorway speed as you leave a building, no new trip starts any more. Until now this could start a trip in the car park while the car was still standing. Only precise positions count now, and they have to agree over several seconds.
 - **Appointment reminders (build 5):** If Apple Maps finds no route to an appointment's location, the app waits three hours before asking again. Until then it works with an estimate. Before, the request went out roughly every hour, even at night.
 - **Gap-free recording (build 4):** A short stop, say at a petrol station, now starts exactly where the trip ended. Previously the minutes in between were lost and the stop showed up as just a few seconds. If your phone moves away from the vehicle beacon at home, the "Home" section now stays in one piece.
