@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.981 (build 5).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.981 (build 6).
 
 > ⚠️ **Beta:** Some features have not yet been tested extensively in the car. They may change or occasionally be wrong.
 
@@ -21,7 +21,7 @@ This page openly lists what is not yet finished in JourneyPulse or not yet check
 - **Waypoints (4.94 build 8):** "Optimal route" sorts by straight-line distance, not real travel time; with detours around rivers or mountains another order may be faster. Waypoints exist on the iPhone only, not in CarPlay, and show only in the list, not on the map. While waypoints are active the app makes no fuel stop suggestion. Not tested on the device.
 - **Location for Siri and vehicle beacon (4.94 build 3):** "Report hazard" and remembering the parking spot get a fresh location again; not yet confirmed on the device.
 - **Limit announcements to the essentials (4.91 build 7):** On the motorway the exit is then only announced once shortly before; whether that's enough for changing lanes hasn't been tested.
-- **Tunnels (4.92 build 1):** The estimate no longer kicks in when stationary and waits longer at low speed; since 4.92 (build 1) the slower of OBD and GPS speed decides. Whether that's enough has to be shown on further trips.
+- **Tunnels (4.981 build 6):** The estimate no longer kicks in when stationary and waits longer at low speed; since 4.92 (build 1) the slower of OBD and GPS speed decides. Without an OBD adapter, since 4.981 (build 6) the app only estimates above about 20 km/h. If you drive through a tunnel more slowly, say in a jam, your position stays put until GPS is back. Whether that's enough has to be shown on further trips.
 - **Turning right-of-way:** In CarPlay the notice now stays put during short detection dropouts instead of flickering; this hasn't been checked in the car yet.
 
 ## Limits of tested features

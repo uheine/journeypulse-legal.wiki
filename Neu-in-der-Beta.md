@@ -8,10 +8,14 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.980 geändert ha
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.980 (Build 10) |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.981 (Build 5) |
-| **Aktuell in Arbeit** | – |
+| **Aktuell in Arbeit** | 4.981 (Build 6) |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
+
+## In Arbeit: 4.981 (Build 6)
+
+- **Einparken mit Navigation (Build 6):** Wer langsam einparkt und die Zündung ausschaltet, sieht seine Position nicht mehr ein Stück die Route entlangwandern. Die App hielt das bisher für eine Tunnelfahrt. Ohne OBD-Adapter rechnet sie die Position im Tunnel jetzt erst ab etwa 20 km/h weiter; mit Adapter entscheidet wie bisher das Tempo des Fahrzeugs.
 
 ## In TestFlight: 4.981 (Build 5)
 

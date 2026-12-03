@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.981 (Build 5).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.981 (Build 6).
 
 > ⚠️ **Beta:** Einige Funktionen sind noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -21,7 +21,7 @@ Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fah
 - **Zwischenziele (4.94 Build 8):** Die Sortierung „Optimale Route“ rechnet nach Luftlinie, nicht nach echter Fahrzeit; bei Umwegen durch Flüsse oder Gebirge kann eine andere Reihenfolge schneller sein. Zwischenziele gibt es nur auf dem iPhone, nicht in CarPlay, und sie erscheinen nur in der Liste, nicht auf der Karte. Solange Zwischenziele aktiv sind, macht die App keinen Tankstopp-Vorschlag. Auf dem Gerät nicht getestet.
 - **Standort für Siri und Fahrzeug-Beacon (4.94 Build 3):** „Gefahr melden“ und das Merken des Parkplatzes bekommen wieder einen frischen Standort; auf dem Gerät noch nicht bestätigt.
 - **Ansagen auf das Nötigste beschränken (4.91 Build 7):** Auf der Autobahn kommt die Ausfahrt damit nur noch einmal kurz vorher; ob das für den Spurwechsel reicht, ist nicht erprobt.
-- **Tunnel (4.92 Build 1):** Die Schätzung setzt im Stand nicht mehr ein und wartet bei langsamer Fahrt länger; seit 4.92 (Build 1) entscheidet das langsamere von OBD- und GPS-Tempo. Ob das reicht, müssen weitere Fahrten zeigen.
+- **Tunnel (4.981 Build 6):** Die Schätzung setzt im Stand nicht mehr ein und wartet bei langsamer Fahrt länger; seit 4.92 (Build 1) entscheidet das langsamere von OBD- und GPS-Tempo. Ohne OBD-Adapter schätzt die App seit 4.981 (Build 6) erst ab etwa 20 km/h. Wer langsamer durch einen Tunnel fährt, etwa im Stau, sieht seine Position stehen bleiben, bis das GPS wieder da ist. Ob das reicht, müssen weitere Fahrten zeigen.
 - **Abknickende Vorfahrt:** Der Hinweis bleibt in CarPlay bei kurzen Aussetzern der Erkennung stehen, statt zu flackern; im Fahrzeug ist das noch nicht geprüft.
 
 ## Grenzen erprobter Funktionen
