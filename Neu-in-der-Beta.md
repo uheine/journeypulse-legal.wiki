@@ -7,20 +7,18 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.980 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.980 (Build 10) |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.981 (Build 2) |
-| **Aktuell in Arbeit** | 4.981 (Build 5) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.981 (Build 5) |
+| **Aktuell in Arbeit** | – |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In Arbeit: 4.981 (Build 3 bis 5)
+## In TestFlight: 4.981 (Build 5)
 
 - **Kein Fahrtstart durch GPS-Ausreißer (Build 5):** Springt das GPS beim Verlassen eines Gebäudes kurz auf Autobahntempo, beginnt keine neue Fahrt mehr. Bisher konnte so eine Fahrt auf dem Parkplatz starten, obwohl das Auto noch stand. Jetzt zählen nur genaue Positionen, und sie müssen sich über mehrere Sekunden bestätigen.
 - **Termin-Erinnerungen (Build 5):** Findet Apple Karten zu einem Terminort keine Route, fragt die App erst nach drei Stunden wieder nach. Bis dahin rechnet sie mit einer Schätzung. Vorher ging die Anfrage auch nachts etwa stündlich raus.
 - **Lückenlose Aufzeichnung (Build 4):** Ein kurzer Halt, etwa an der Tankstelle, beginnt genau dort, wo die Fahrt endete. Bisher gingen die Minuten dazwischen verloren, und der Stopp erschien nur wenige Sekunden lang. Entfernt sich das Handy zu Hause vom Fahrzeug-Beacon, bleibt der Abschnitt „Zuhause“ jetzt in einem Stück.
 - **Navigation endet beim Parken (Build 3):** Endet die Fahrt bis zu 300 m vor dem Ziel – etwa auf dem Firmenparkplatz neben dem Zielpunkt –, gilt das Ziel als erreicht und die Zielführung endet. Bisher lief sie weiter, rechnete auf dem Parkplatz neu und versuchte Ansagen.
-
-## In TestFlight: 4.981 (Build 2)
 
 - **Weniger Akkuverbrauch (Build 2):** Ist die App ohne laufende Fahrt geöffnet, ortet sie nur noch so genau wie nötig. Karte, Warnungen und automatischer Fahrtstart funktionieren wie gewohnt.
 - **Fahrtdauer in der Live-Aktivität (Build 2):** Auf dem Sperrbildschirm und in der Dynamic Island läuft die Fahrtdauer jetzt sekundengenau mit (z. B. „0:42:17“), ohne dass die App dafür eigens aufwachen muss.
