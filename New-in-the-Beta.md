@@ -19,7 +19,6 @@ This page lists what has changed compared to App Store version 4.980.
 - **Appointment reminders (build 5):** If Apple Maps finds no route to an appointment's location, the app waits three hours before asking again. Until then it works with an estimate. Before, the request went out roughly every hour, even at night.
 - **Gap-free recording (build 4):** A short stop, say at a petrol station, now starts exactly where the trip ended. Previously the minutes in between were lost and the stop showed up as just a few seconds. If your phone moves away from the vehicle beacon at home, the "Home" section now stays in one piece.
 - **Navigation ends when you park (build 3):** If the trip ends up to 300 m before the destination – for example in the company car park next to the destination point – the destination counts as reached and guidance ends. Previously it kept running, recalculated in the car park and tried to make announcements.
-
 - **Lower battery use (build 2):** When the app is open without a trip running, it only locates as precisely as needed. Map, warnings and automatic trip start work as before.
 - **Trip duration in the Live Activity (build 2):** On the Lock Screen and in the Dynamic Island the trip duration now counts up to the second (e.g. "0:42:17") without the app having to wake up for it.
 - **Voice dialog in English (build 2):** With an English announcement voice, the app asks for the destination in English and understands English answers ("Take me to …").
