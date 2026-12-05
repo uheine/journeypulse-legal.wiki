@@ -2,12 +2,13 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.981 (build 7).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.981 (build 8).
 
 > ⚠️ **Beta:** Some features have not yet been tested extensively in the car. They may change or occasionally be wrong.
 
 ## Not yet tested in the car
 
+- **Cockpit widget, CarPlay destination search and new shortcuts (4.981 build 8):** Not yet checked on a device.
 - **Trip start without beacon (4.981 build 5):** On the road the app only detects a departure after a few seconds of precise GPS. With poor reception, for example when leaving a multi-storey car park, the trip therefore starts a little later. Not yet checked on a device.
 - **Navigation ends when you park (4.981 build 3):** Guidance only ends once the app has detected the end of the trip (a few minutes standing still). If you park more than 300 m before the destination, end navigation by hand as before. Not yet checked on a device.
 - **Height, width and weight limit warnings (4.981):** OpenStreetMap data is incomplete, especially for width limits. Without signal the app only warns in areas that were loaded before or preloaded as a route; in a completely new area the first warning only comes on the next pass. Warnings only apply to camper vans or trailers with dimensions entered. Not a substitute for reading the signs. Not yet checked on a device.

@@ -7,14 +7,21 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.980 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.980 (Build 10) |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.981 (Build 7) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.981 (Build 8) |
 | **Aktuell in Arbeit** | – |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In TestFlight: 4.981 (Build 7)
+## In TestFlight: 4.981 (Build 8)
 
+- **Widget „Cockpit“ (Build 8):** Klein zeigt es einen Wert deiner Wahl: Reichweite, Parkplatz oder die Kilometer dieser Woche. Mittelgroß zeigt es alle drei und hat einen Knopf, der die Aufzeichnung startet oder beendet.
+- **Zielsuche in CarPlay (Build 8):** Oben auf der Karte gibt es eine Lupe. Gespeicherte Orte erscheinen schon beim Tippen, über „… suchen“ findet die App auch Adressen. Das Autosymbol daneben zeigt Reichweite, die nächste Wartung und, mit OBD-Adapter, Kühlmitteltemperatur, Bordspannung und Fehlercodes.
+- **Fahrstil-Verlauf (Build 8):** Im Tab Fahrten steht der ECO-Wert Woche für Woche, dazu der Vergleich zur Vorwoche und die Orte, die du am häufigsten anfährst.
+- **7-Tage-Tief beim Tanken (Build 8):** Unter dem Preis steht, wie viele Cent er über dem Tiefstpreis der Tankstelle aus den letzten sieben Tagen liegt. Dafür braucht die App mindestens drei eigene Abfragen der Tankstelle.
+- **Kurzbefehle (Build 8):** „Zu gespeichertem Ort navigieren“ lässt dich einen deiner Orte auswählen. „Zweck der letzten Fahrt festlegen“ trägt die letzte Fahrt als dienstlich, privat oder Arbeitsweg ins Fahrtenbuch ein.
+- **Orte (Build 8):** Beim Öffnen holt die App eine frische Position, damit Adresse und Entfernungen stimmen. Die Kategorie-Auswahl springt nicht mehr zurück.
+- **Schneller und sparsamer (Build 8):** Lange Fahrten öffnen sich schneller, weil die Karte nur so viele Punkte zeichnet, wie man sieht. Die Tankstellenliste fragt Öffnungszeiten sparsamer ab. Benachrichtigungen erscheinen bei englischer Systemsprache auf Englisch.
 - **Keine Scheinfahrt auf dem Parkplatz (Build 7):** Wer auf einem Parkplatz umhergeht, bekommt keine kurze Scheinfahrt mehr eingetragen. Ungenaue GPS-Punkte mit hohem Tempo starten keine Fahrt mehr.
 - **Beacon-Aussetzer an der Kreuzung (Build 7):** Verliert das Telefon das Fahrzeug-Beacon kurz an einer Kreuzung, wird die Fahrt nicht mehr in Fahrt, Aufenthalt und Fahrt zerteilt. Die App wartet zwei Minuten Stillstand ab, bevor sie die Fahrt beendet. Die Endzeit stimmt trotzdem.
 - **Parkmodus im Haus (Build 7):** Zu Hause und auf dem Parkplatz schaltet die Ortung wieder nach etwa fünf Minuten in den sparsamen Parkmodus. Ungenaue Punkte aus dem Haus hielten sie bisher oft eine halbe Stunde und länger auf voller Genauigkeit.

@@ -7,14 +7,21 @@ This page lists what has changed compared to App Store version 4.980.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.980 (build 10) |
-| **Latest released beta (TestFlight)** | 4.981 (build 7) |
+| **Latest released beta (TestFlight)** | 4.981 (build 8) |
 | **Currently in progress** | – |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## On TestFlight: 4.981 (build 7)
+## On TestFlight: 4.981 (build 8)
 
+- **“Cockpit” widget (build 8):** The small size shows one value of your choice: range, parking spot or this week's distance. The medium size shows all three and has a button that starts or stops recording.
+- **Destination search in CarPlay (build 8):** There is a magnifying glass at the top of the map. Saved places appear as you type, and “Search for …” also finds addresses. The car symbol next to it shows range, the next service and, with an OBD adapter, coolant temperature, battery voltage and fault codes.
+- **Driving style trend (build 8):** In the Trips tab you see your ECO score week by week, the change from the previous week and the places you drive to most.
+- **7-day low when refuelling (build 8):** Below the price, the list shows how many cents it is above the station's lowest price of the last seven days. The app needs at least three of its own price checks for that station.
+- **Shortcuts (build 8):** “Navigate to saved place” lets you pick one of your places. “Set purpose of last trip” logs the last trip as business, private or commute.
+- **Places (build 8):** When you open it, the app gets a fresh position so address and distances are correct. The category picker no longer jumps back.
+- **Faster and more economical (build 8):** Long trips open faster because the map only draws as many points as you can see. The fuel station list checks opening hours more sparingly. Notifications appear in English when the system language is English.
 - **No phantom trip in the car park (build 7):** Walking around a car park no longer logs a short phantom trip. Inaccurate GPS points showing high speed no longer start a trip.
 - **Beacon dropout at a junction (build 7):** If the phone briefly loses the vehicle beacon at a junction, the trip is no longer cut into trip, stay and trip. The app now waits for two minutes at a standstill before it ends the trip. The end time is still correct.
 - **Parking mode indoors (build 7):** At home and in car parks, location tracking again switches to the economical parking mode after about five minutes. Inaccurate points from inside the house used to keep it at full accuracy for half an hour or more.
