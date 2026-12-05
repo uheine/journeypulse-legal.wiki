@@ -8,13 +8,16 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.980 geändert ha
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.980 (Build 10) |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.981 (Build 6) |
-| **Aktuell in Arbeit** | – |
+| **Aktuell in Arbeit** | 4.981 (Build 7) |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
 ## In TestFlight: 4.981 (Build 6)
 
+- **Keine Scheinfahrt auf dem Parkplatz (Build 7, noch nicht in TestFlight):** Wer auf einem Parkplatz umhergeht, bekommt keine kurze Scheinfahrt mehr eingetragen. Ungenaue GPS-Punkte mit hohem Tempo starten keine Fahrt mehr.
+- **Beacon-Aussetzer an der Kreuzung (Build 7, noch nicht in TestFlight):** Verliert das Telefon das Fahrzeug-Beacon kurz an einer Kreuzung, wird die Fahrt nicht mehr in Fahrt, Aufenthalt und Fahrt zerteilt. Die App wartet zwei Minuten Stillstand ab, bevor sie die Fahrt beendet. Die Endzeit stimmt trotzdem.
+- **Parkmodus im Haus (Build 7, noch nicht in TestFlight):** Zu Hause und auf dem Parkplatz schaltet die Ortung wieder nach etwa fünf Minuten in den sparsamen Parkmodus. Ungenaue Punkte aus dem Haus hielten sie bisher oft eine halbe Stunde und länger auf voller Genauigkeit.
 - **Einparken mit Navigation (Build 6):** Wer langsam einparkt und die Zündung ausschaltet, sieht seine Position nicht mehr ein Stück die Route entlangwandern. Die App hielt das bisher für eine Tunnelfahrt. Ohne OBD-Adapter rechnet sie die Position im Tunnel jetzt erst ab etwa 20 km/h weiter; mit Adapter entscheidet wie bisher das Tempo des Fahrzeugs.
 - **Kein Fahrtstart durch GPS-Ausreißer (Build 5):** Springt das GPS beim Verlassen eines Gebäudes kurz auf Autobahntempo, beginnt keine neue Fahrt mehr. Bisher konnte so eine Fahrt auf dem Parkplatz starten, obwohl das Auto noch stand. Jetzt zählen nur genaue Positionen, und sie müssen sich über mehrere Sekunden bestätigen.
 - **Termin-Erinnerungen (Build 5):** Findet Apple Karten zu einem Terminort keine Route, fragt die App erst nach drei Stunden wieder nach. Bis dahin rechnet sie mit einer Schätzung. Vorher ging die Anfrage auch nachts etwa stündlich raus.

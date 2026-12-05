@@ -8,13 +8,16 @@ This page lists what has changed compared to App Store version 4.980.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.980 (build 10) |
 | **Latest released beta (TestFlight)** | 4.981 (build 6) |
-| **Currently in progress** | – |
+| **Currently in progress** | 4.981 (build 7) |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
 ## On TestFlight: 4.981 (build 6)
 
+- **No phantom trip in the car park (build 7, not yet on TestFlight):** Walking around a car park no longer logs a short phantom trip. Inaccurate GPS points showing high speed no longer start a trip.
+- **Beacon dropout at a junction (build 7, not yet on TestFlight):** If the phone briefly loses the vehicle beacon at a junction, the trip is no longer cut into trip, stay and trip. The app now waits for two minutes at a standstill before it ends the trip. The end time is still correct.
+- **Parking mode indoors (build 7, not yet on TestFlight):** At home and in car parks, location tracking again switches to the economical parking mode after about five minutes. Inaccurate points from inside the house used to keep it at full accuracy for half an hour or more.
 - **Parking with navigation (build 6):** If you park slowly and switch off the ignition, your position no longer creeps along the route. The app used to take this for a tunnel. Without an OBD adapter it now only keeps estimating the position in a tunnel above about 20 km/h; with an adapter the vehicle's speed decides, as before.
 - **No trip start from GPS glitches (build 5):** If GPS briefly jumps to motorway speed as you leave a building, no new trip starts any more. Until now this could start a trip in the car park while the car was still standing. Only precise positions count now, and they have to agree over several seconds.
 - **Appointment reminders (build 5):** If Apple Maps finds no route to an appointment's location, the app waits three hours before asking again. Until then it works with an estimate. Before, the request went out roughly every hour, even at night.
