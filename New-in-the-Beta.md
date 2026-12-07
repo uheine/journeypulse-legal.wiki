@@ -7,16 +7,17 @@ This page lists what has changed compared to App Store version 4.980.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.980 (build 10) |
-| **Latest released beta (TestFlight)** | 4.981 (build 8) |
+| **Latest released beta (TestFlight)** | 4.981 (build 9) |
 | **Currently in progress** | – |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## On TestFlight: 4.981 (build 8)
+## On TestFlight: 4.981 (build 9)
 
+- **CarPlay buttons (build 9):** The car symbol for vehicle status now sits at the bottom of the button bar on the right, where “Open on iPhone” used to be. At the top left it had pushed the turn instructions down. For an electric car the bottom button still opens the charging station search, and the car symbol then sits at the top right next to the magnifying glass.
 - **“Cockpit” widget (build 8):** The small size shows one value of your choice: range, parking spot or this week's distance. The medium size shows all three and has a button that starts or stops recording.
-- **Destination search in CarPlay (build 8):** There is a magnifying glass at the top of the map. Saved places appear as you type, and “Search for …” also finds addresses. The car symbol next to it shows range, the next service and, with an OBD adapter, coolant temperature, battery voltage and fault codes.
+- **Destination search in CarPlay (build 8):** There is a magnifying glass at the top of the map. Saved places appear as you type, and “Search for …” also finds addresses. The car symbol shows range, the next service and, with an OBD adapter, coolant temperature, battery voltage and fault codes.
 - **Driving style trend (build 8):** In the Trips tab you see your ECO score week by week, the change from the previous week and the places you drive to most.
 - **7-day low when refuelling (build 8):** Below the price, the list shows how many cents it is above the station's lowest price of the last seven days. The app needs at least three of its own price checks for that station.
 - **Shortcuts (build 8):** “Navigate to saved place” lets you pick one of your places. “Set purpose of last trip” logs the last trip as business, private or commute.

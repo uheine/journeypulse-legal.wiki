@@ -7,16 +7,17 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.980 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.980 (Build 10) |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.981 (Build 8) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.981 (Build 9) |
 | **Aktuell in Arbeit** | – |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In TestFlight: 4.981 (Build 8)
+## In TestFlight: 4.981 (Build 9)
 
+- **CarPlay-Knöpfe (Build 9):** Das Autosymbol für den Fahrzeugstatus sitzt jetzt unten in der rechten Knopfleiste, wo vorher „Auf iPhone öffnen“ war. Oben links hatte es die Abbiegeanzeige nach unten geschoben. Beim E-Auto öffnet der untere Knopf weiter die Ladesäulensuche, das Autosymbol steht dann oben rechts neben der Lupe.
 - **Widget „Cockpit“ (Build 8):** Klein zeigt es einen Wert deiner Wahl: Reichweite, Parkplatz oder die Kilometer dieser Woche. Mittelgroß zeigt es alle drei und hat einen Knopf, der die Aufzeichnung startet oder beendet.
-- **Zielsuche in CarPlay (Build 8):** Oben auf der Karte gibt es eine Lupe. Gespeicherte Orte erscheinen schon beim Tippen, über „… suchen“ findet die App auch Adressen. Das Autosymbol daneben zeigt Reichweite, die nächste Wartung und, mit OBD-Adapter, Kühlmitteltemperatur, Bordspannung und Fehlercodes.
+- **Zielsuche in CarPlay (Build 8):** Oben auf der Karte gibt es eine Lupe. Gespeicherte Orte erscheinen schon beim Tippen, über „… suchen“ findet die App auch Adressen. Das Autosymbol zeigt Reichweite, die nächste Wartung und, mit OBD-Adapter, Kühlmitteltemperatur, Bordspannung und Fehlercodes.
 - **Fahrstil-Verlauf (Build 8):** Im Tab Fahrten steht der ECO-Wert Woche für Woche, dazu der Vergleich zur Vorwoche und die Orte, die du am häufigsten anfährst.
 - **7-Tage-Tief beim Tanken (Build 8):** Unter dem Preis steht, wie viele Cent er über dem Tiefstpreis der Tankstelle aus den letzten sieben Tagen liegt. Dafür braucht die App mindestens drei eigene Abfragen der Tankstelle.
 - **Kurzbefehle (Build 8):** „Zu gespeichertem Ort navigieren“ lässt dich einen deiner Orte auswählen. „Zweck der letzten Fahrt festlegen“ trägt die letzte Fahrt als dienstlich, privat oder Arbeitsweg ins Fahrtenbuch ein.
