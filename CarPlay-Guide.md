@@ -36,7 +36,7 @@ The settings are in the app under **Settings › CarPlay**:
 
 Tap the warning triangle in the map view. It opens a list with these types: speed camera, traffic jam, traffic calming, roadworks, closure, accident hotspot, other. The type reported last is at the top, because the same thing is often reported several times. If the car cannot display the map, a compact control panel appears instead (tracking start/stop, report hazard, open app); there the button is called **Report hazard**.
 
-Other map buttons: save place, start or stop tracking (during navigation: end navigation) and, at the bottom, vehicle status (car symbol), or the charging station search for an electric car. The magnifying glass for destination search is at the top right.
+Other map buttons: save place, start or stop tracking (during navigation: end navigation) and, at the bottom, vehicle status (car symbol), or the charging station search for an electric car. The magnifying glass for destination search is at the top right. It hides after a few seconds without input so the turn instructions can sit at the very top; tapping the map brings it back.
 
 ## Navigation in CarPlay
 

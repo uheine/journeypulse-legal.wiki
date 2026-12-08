@@ -36,7 +36,7 @@ Die Einstellungen findest du in der App unter **Einstellungen › CarPlay**:
 
 Tippe in der Kartenansicht auf das Warndreieck. Es öffnet eine Liste mit diesen Typen: Blitzer, Stau, Verkehrsberuhigung, Baustelle, Sperrung, Unfallhäufung, Sonstiges. Der zuletzt gemeldete Typ steht oben, weil oft dasselbe mehrfach gemeldet wird. Kann das Fahrzeug die Karte nicht anzeigen, erscheint stattdessen ein kompaktes Bedienfeld (Tracking Start/Stop, Hazard melden, App öffnen); dort heißt die Schaltfläche **Hazard melden**.
 
-Weitere Schaltflächen der Karte: Ort speichern, Tracking starten oder stoppen (bei laufender Navigation: Navigation beenden) und ganz unten der Fahrzeugstatus (Autosymbol), beim E-Auto stattdessen die Ladesäulensuche. Oben rechts liegt die Lupe für die Zielsuche.
+Weitere Schaltflächen der Karte: Ort speichern, Tracking starten oder stoppen (bei laufender Navigation: Navigation beenden) und ganz unten der Fahrzeugstatus (Autosymbol), beim E-Auto stattdessen die Ladesäulensuche. Oben rechts liegt die Lupe für die Zielsuche. Sie blendet sich nach ein paar Sekunden ohne Bedienung aus, damit die Abbiegeanzeige ganz oben stehen kann; ein Tipp auf die Karte holt sie zurück.
 
 ## Navigation in CarPlay
 

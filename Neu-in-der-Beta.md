@@ -7,14 +7,15 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.980 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.980 (Build 10) |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.981 (Build 9) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.981 (Build 11) |
 | **Aktuell in Arbeit** | – |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In TestFlight: 4.981 (Build 9)
+## In TestFlight: 4.981 (Build 11)
 
+- **Abbiegeanzeige in CarPlay (Build 11):** Die Leiste mit der Lupe blendet sich nach ein paar Sekunden ohne Bedienung aus. Dann steht die Abbiegeanzeige wieder ganz oben. Ein Tipp auf die Karte holt die Lupe zurück, die Knöpfe rechts bleiben immer stehen.
 - **CarPlay-Knöpfe (Build 9):** Das Autosymbol für den Fahrzeugstatus sitzt jetzt unten in der rechten Knopfleiste, wo vorher „Auf iPhone öffnen“ war. Oben links hatte es die Abbiegeanzeige nach unten geschoben. Beim E-Auto öffnet der untere Knopf weiter die Ladesäulensuche, das Autosymbol steht dann oben rechts neben der Lupe.
 - **Widget „Cockpit“ (Build 8):** Klein zeigt es einen Wert deiner Wahl: Reichweite, Parkplatz oder die Kilometer dieser Woche. Mittelgroß zeigt es alle drei und hat einen Knopf, der die Aufzeichnung startet oder beendet.
 - **Zielsuche in CarPlay (Build 8):** Oben auf der Karte gibt es eine Lupe. Gespeicherte Orte erscheinen schon beim Tippen, über „… suchen“ findet die App auch Adressen. Das Autosymbol zeigt Reichweite, die nächste Wartung und, mit OBD-Adapter, Kühlmitteltemperatur, Bordspannung und Fehlercodes.
