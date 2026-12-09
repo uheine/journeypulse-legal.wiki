@@ -7,14 +7,15 @@ This page lists what has changed compared to App Store version 4.980.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.980 (build 10) |
-| **Latest released beta (TestFlight)** | 4.981 (build 11) |
+| **Latest released beta (TestFlight)** | 4.981 (build 12) |
 | **Currently in progress** | – |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## On TestFlight: 4.981 (build 11)
+## On TestFlight: 4.981 (build 12)
 
+- **Learn from my trips (build 12):** With **Record without gaps**, a "Stay" or "Home" section starts right after every trip. Until now that section cancelled the analysis, so the app only learned the travel times hours later in the background. Now they are in a few seconds after you arrive.
 - **Turn instructions in CarPlay (build 11):** The bar with the magnifying glass hides after a few seconds without input. The turn instructions then move back to the very top. Tapping the map brings the magnifying glass back; the buttons on the right always stay visible.
 - **CarPlay buttons (build 9):** The car symbol for vehicle status now sits at the bottom of the button bar on the right, where “Open on iPhone” used to be. At the top left it had pushed the turn instructions down. For an electric car the bottom button still opens the charging station search, and the car symbol then sits at the top right next to the magnifying glass.
 - **“Cockpit” widget (build 8):** The small size shows one value of your choice: range, parking spot or this week's distance. The medium size shows all three and has a button that starts or stops recording.

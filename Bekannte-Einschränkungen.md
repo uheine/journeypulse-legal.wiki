@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.981 (Build 11).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.981 (Build 12).
 
 > ⚠️ **Beta:** Einige Funktionen sind noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -11,6 +11,7 @@ Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fah
 - **Cockpit-Widget, CarPlay-Zielsuche und neue Kurzbefehle (4.981 Build 8):** Am Gerät noch nicht geprüft.
 - **CarPlay-Knopf für den Fahrzeugstatus (4.981 Build 9):** Im Fahrzeug geprüft, der Knopf sitzt richtig.
 - **Abbiegeanzeige in CarPlay (4.981 Build 11):** Im Fahrzeug noch nicht geprüft.
+- **Aus meinen Fahrten lernen (4.981 Build 12):** Ob die Auswertung mit „Lückenlos aufzeichnen“ gleich nach der Fahrt läuft, ist am Gerät noch nicht geprüft.
 - **Fahrtbeginn ohne Beacon (4.981 Build 5):** Unterwegs erkennt die App eine Abfahrt erst nach einigen Sekunden mit genauem GPS. Bei schlechtem Empfang, etwa beim Ausfahren aus einem Parkhaus, beginnt die Fahrt deshalb etwas später. Am Gerät noch nicht geprüft.
 - **Navigation endet beim Parken (4.981 Build 3):** Die Zielführung endet erst, wenn die App das Fahrtende erkannt hat (einige Minuten Stillstand). Wer mehr als 300 m vor dem Ziel parkt, beendet die Navigation weiter von Hand. Am Gerät noch nicht geprüft.
 - **Warnung vor Durchfahrtsgrenzen (4.981):** Die Daten aus OpenStreetMap sind lückenhaft, gerade bei Breitenangaben. Ohne Netz warnt die App nur in Gegenden, die schon einmal geladen oder als Route vorgeladen wurden; in einer ganz neuen Gegend kommt die erste Warnung erst beim nächsten Durchlauf. Gewarnt wird nur mit Wohnmobil oder Anhänger und eingetragenen Maßen. Ersetzt nicht den Blick auf die Beschilderung. Am Gerät noch nicht geprüft.
