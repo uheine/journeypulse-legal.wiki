@@ -6,6 +6,8 @@
 
 📲 **[JourneyPulse im App Store laden](https://apps.apple.com/de/app/journeypulse/id6749818889)**
 
+🏆 JourneyPulse ist am 25. November 2026 laut Appulse Index von Platz 32 auf Platz 6 unter den kostenpflichtigen Navi-Apps im deutschen App Store geklettert.
+
 Dieses Wiki erklärt die App aus Anwendersicht: Was kann sie, wo findest du es, und was solltest du beachten?
 
 ## Promo-Video

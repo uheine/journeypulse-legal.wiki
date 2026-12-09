@@ -6,6 +6,8 @@
 
 📲 **[Get JourneyPulse on the App Store](https://apps.apple.com/app/journeypulse/id6749818889)**
 
+🏆 On November 25, 2026, JourneyPulse climbed from #32 to #6 among paid navigation apps in the German App Store, according to the Appulse Index.
+
 This wiki explains the app from the user's point of view: what can it do, where do you find it, and what should you keep in mind?
 
 ## Promo video
