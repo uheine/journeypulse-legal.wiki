@@ -53,7 +53,7 @@ iOS decides when the app may run in the background. If it doesn't get its turn i
 
 The **Next departure** widget (lock and home screen) shows the latest result until 30 minutes after the usual departure. With Siri you can ask at any time: "How do I get to work with JourneyPulse" or "… home …" – the answer applies from your current location and doesn't start navigation. Turn it on or off: Settings → Navigation & Announcements → "Check live conditions before departure".
 
-**Frost alert (beta):** If frost or rime is expected at departure time, the departure coach notifies you even when the road is clear: "scrape the windows, leave about 5 min earlier". The forecast comes from Open-Meteo. Turn it off under Settings → Navigation → "Frost alert (scrape windows)".
+**Frost alert (beta):** If frost or rime is expected at departure time, the departure coach notifies you even when the road is clear: "scrape the windows, leave about 5 min earlier". To fetch the weather data, your approximate location, rounded to about 1 km, is sent to Open-Meteo. Turn it off under Settings → Navigation → "Frost alert (scrape windows)".
 
 ## Appointment reminders from the calendar
 

@@ -53,7 +53,7 @@ iOS bestimmt selbst, wann die App im Hintergrund laufen darf. Kommt sie nicht re
 
 Das Widget **Nächste Abfahrt** (Sperr- und Homescreen) zeigt das letzte Ergebnis bis 30 Minuten nach der üblichen Abfahrt. Per Siri fragst du jederzeit: „Wie komme ich zur Arbeit mit JourneyPulse“ oder „… nach Hause …“ – die Antwort gilt ab deinem aktuellen Standort und startet keine Navigation. Ein- und ausschalten: Einstellungen → Navigation & Ansagen → „Live-Lage vor Abfahrt prüfen“.
 
-**Frosthinweis (Beta):** Droht zur Abfahrtszeit Frost oder Reif, meldet sich der Abfahrtscoach auch bei freier Strecke: „Scheiben kratzen, ca. 5 min früher los“. Die Vorhersage kommt von Open-Meteo. Abschaltbar unter Einstellungen → Navigation → „Frosthinweis (Scheiben kratzen)“.
+**Frosthinweis (Beta):** Droht zur Abfahrtszeit Frost oder Reif, meldet sich der Abfahrtscoach auch bei freier Strecke: „Scheiben kratzen, ca. 5 min früher los“. Zum Abrufen der Wetterdaten wird der ungefähre Standort, auf etwa 1 km gerundet, an Open-Meteo übermittelt. Abschaltbar unter Einstellungen → Navigation → „Frosthinweis (Scheiben kratzen)“.
 
 ## Termin-Erinnerungen aus dem Kalender
 
