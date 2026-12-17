@@ -2,12 +2,13 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.981 (Build 12).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.982 (Build 1).
 
 > ⚠️ **Beta:** Einige Funktionen sind noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
 ## Noch nicht im Fahrzeug erprobt
 
+- **Verkehrszeichenerkennung (Beta, 4.982 Build 1):** Vorfahrtschilder erkennt die App am zuverlässigsten, andere Schilder übersieht sie öfter; sehr groß im Bild stehende Schilder seit diesem Build schlechter. Ersetzt nicht den Blick auf die Beschilderung. Das neue Modell ist im Fahrzeug noch nicht geprüft.
 - **Cockpit-Widget, CarPlay-Zielsuche und neue Kurzbefehle (4.981 Build 8):** Am Gerät noch nicht geprüft.
 - **CarPlay-Knopf für den Fahrzeugstatus (4.981 Build 9):** Im Fahrzeug geprüft, der Knopf sitzt richtig.
 - **Abbiegeanzeige in CarPlay (4.981 Build 11):** Im Fahrzeug noch nicht geprüft.

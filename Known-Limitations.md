@@ -2,12 +2,13 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.981 (build 12).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.982 (build 1).
 
 > ⚠️ **Beta:** Some features have not yet been tested extensively in the car. They may change or occasionally be wrong.
 
 ## Not yet tested in the car
 
+- **Traffic sign recognition (beta, 4.982 build 1):** Right-of-way signs are recognised most reliably, other signs are missed more often; since this build, signs filling a lot of the picture are recognised less well. Not a substitute for reading the signs. The new model has not yet been checked in the car.
 - **Cockpit widget, CarPlay destination search and new shortcuts (4.981 build 8):** Not yet checked on a device.
 - **CarPlay vehicle status button (4.981 build 9):** Checked in the car, the button is in the right place.
 - **Turn instructions in CarPlay (4.981 build 11):** Not yet checked in the car.
