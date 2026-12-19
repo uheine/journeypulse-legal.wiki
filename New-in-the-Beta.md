@@ -7,18 +7,16 @@ This page lists what has changed compared to App Store version 4.981.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.981 (build 12) |
-| **Latest released beta (TestFlight)** | 4.982 (build 1) |
-| **Currently in progress** | 4.982 (build 2) |
+| **Latest released beta (TestFlight)** | 4.982 (build 2) |
+| **Currently in progress** | – |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.982 (build 2)
+## Beta on TestFlight: 4.982 (build 2)
 
 - **Better model (4.982 build 2):** The recognition model has been trained further and finds small, distant signs somewhat more reliably.
 - **Status bar (4.982 build 2):** With traffic sign recognition switched on, the status bar shows a sign icon instead of the GPS accuracy. Green means running, orange starting, grey paused, red faulty.
-
-## Beta on TestFlight: 4.982 (build 1)
 
 - **Traffic sign recognition (beta, 4.981 build 13):** You find it in Settings under “Beta”. Your iPhone analyses the rear camera image itself and shows recognised signs in the Live tab. You pick the groups you want: speed limits, prohibitions, warnings, right of way and direction of travel. If no group is selected, the camera stays off.
 - **Speed limit from the camera (4.981 build 13):** A recognised speed limit appears as a sign next to the limit from the map, with an announcement if you like. It disappears after an end-of-limit sign or after five minutes at the latest.

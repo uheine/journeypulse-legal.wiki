@@ -7,18 +7,16 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.981 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.981 (Build 12) |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.982 (Build 1) |
-| **Aktuell in Arbeit** | 4.982 (Build 2) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.982 (Build 2) |
+| **Aktuell in Arbeit** | – |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In Arbeit: 4.982 (Build 2)
+## Beta in TestFlight: 4.982 (Build 2)
 
 - **Besseres Modell (4.982 Build 2):** Das Erkennungsmodell ist weitertrainiert und findet kleine, ferne Schilder etwas zuverlässiger.
 - **Statusleiste (4.982 Build 2):** Ist die Verkehrszeichenerkennung eingeschaltet, zeigt die Statusleiste statt der GPS-Genauigkeit ein Schilder-Symbol. Grün heißt: läuft. Orange: startet. Grau: pausiert. Rot: gestört.
-
-## Beta in TestFlight: 4.982 (Build 1)
 
 - **Verkehrszeichenerkennung (Beta, 4.981 Build 13):** Du findest sie in den Einstellungen unter „Beta“. Das iPhone wertet das Bild der Rückkamera selbst aus und zeigt erkannte Schilder im Live-Tab. Du wählst, welche Gruppen erscheinen: Tempolimits, Verbot, Warnung, Vorfahrt und Fahrtrichtung. Ist keine Gruppe gewählt, bleibt die Kamera aus.
 - **Tempolimit von der Kamera (4.981 Build 13):** Ein erkanntes Tempolimit steht als Schild neben dem Limit aus der Karte, auf Wunsch mit Ansage. Es verschwindet nach einem Ende-Schild oder spätestens nach fünf Minuten.
