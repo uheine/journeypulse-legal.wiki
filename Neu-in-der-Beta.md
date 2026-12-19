@@ -8,10 +8,15 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.981 geändert ha
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.981 (Build 12) |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.982 (Build 1) |
-| **Aktuell in Arbeit** | – |
+| **Aktuell in Arbeit** | 4.982 (Build 2) |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
+
+## In Arbeit: 4.982 (Build 2)
+
+- **Besseres Modell (4.982 Build 2):** Das Erkennungsmodell ist weitertrainiert und findet kleine, ferne Schilder etwas zuverlässiger.
+- **Statusleiste (4.982 Build 2):** Ist die Verkehrszeichenerkennung eingeschaltet, zeigt die Statusleiste statt der GPS-Genauigkeit ein Schilder-Symbol. Grün heißt: läuft. Orange: startet. Grau: pausiert. Rot: gestört.
 
 ## Beta in TestFlight: 4.982 (Build 1)
 
