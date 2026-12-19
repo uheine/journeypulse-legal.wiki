@@ -17,7 +17,6 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.981 geändert ha
 
 - **Besseres Modell (4.982 Build 2):** Das Erkennungsmodell ist weitertrainiert und findet kleine, ferne Schilder etwas zuverlässiger.
 - **Statusleiste (4.982 Build 2):** Ist die Verkehrszeichenerkennung eingeschaltet, zeigt die Statusleiste statt der GPS-Genauigkeit ein Schilder-Symbol. Grün heißt: läuft. Orange: startet. Grau: pausiert. Rot: gestört.
-
 - **Verkehrszeichenerkennung (Beta, 4.981 Build 13):** Du findest sie in den Einstellungen unter „Beta“. Das iPhone wertet das Bild der Rückkamera selbst aus und zeigt erkannte Schilder im Live-Tab. Du wählst, welche Gruppen erscheinen: Tempolimits, Verbot, Warnung, Vorfahrt und Fahrtrichtung. Ist keine Gruppe gewählt, bleibt die Kamera aus.
 - **Tempolimit von der Kamera (4.981 Build 13):** Ein erkanntes Tempolimit steht als Schild neben dem Limit aus der Karte, auf Wunsch mit Ansage. Es verschwindet nach einem Ende-Schild oder spätestens nach fünf Minuten.
 - **Kleine, ferne Schilder (4.982 Build 1):** Das Erkennungsmodell ist neu trainiert. Jedes zweite Bild zeigt ihm nur die Bildmitte im oberen Bereich, dort sind ferne Schilder größer. Gerechnet wird nicht öfter als vorher. Der Haken: Schilder, die sehr groß im Bild stehen, erkennt die App jetzt schlechter.
