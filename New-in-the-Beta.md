@@ -7,17 +7,15 @@ This page lists what has changed compared to App Store version 4.981.
 | | Version |
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.981 (build 12) |
-| **Latest released beta (TestFlight)** | 4.982 (build 2) |
-| **Currently in progress** | 4.982 (build 3) |
+| **Latest released beta (TestFlight)** | 4.982 (build 3) |
+| **Currently in progress** | – |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.982 (build 3)
+## Beta on TestFlight: 4.982 (build 3)
 
 - **Offline maps for the USA and Thailand (4.982 build 3):** Both regions are available to download in the offline maps settings, the USA at around 19 GB and Thailand at around 1 GB. Devices with the region USA or Thailand get the matching map suggested on first launch. Neither set has been tested on a device yet.
-
-## Beta on TestFlight: 4.982 (build 2)
 
 - **Better model (4.982 build 2):** The recognition model has been trained further and finds small, distant signs somewhat more reliably.
 - **Status bar (4.982 build 2):** With traffic sign recognition switched on, the status bar shows a sign icon instead of the GPS accuracy. Green means running, orange starting, grey paused, red faulty.

@@ -7,17 +7,15 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.981 geändert ha
 | | Version |
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.981 (Build 12) |
-| **Letzte veröffentlichte Beta (TestFlight)** | 4.982 (Build 2) |
-| **Aktuell in Arbeit** | 4.982 (Build 3) |
+| **Letzte veröffentlichte Beta (TestFlight)** | 4.982 (Build 3) |
+| **Aktuell in Arbeit** | – |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In Arbeit: 4.982 (Build 3)
+## Beta in TestFlight: 4.982 (Build 3)
 
 - **Offline-Karten für USA und Thailand (4.982 Build 3):** Beide Regionen stehen in den Offline-Karten-Einstellungen zum Download bereit, die USA mit rund 19 GB, Thailand mit rund 1 GB. Geräte mit Region USA oder Thailand bekommen beim ersten Start die passende Karte vorgeschlagen. Auf dem Gerät sind beide Sätze noch nicht erprobt.
-
-## Beta in TestFlight: 4.982 (Build 2)
 
 - **Besseres Modell (4.982 Build 2):** Das Erkennungsmodell ist weitertrainiert und findet kleine, ferne Schilder etwas zuverlässiger.
 - **Statusleiste (4.982 Build 2):** Ist die Verkehrszeichenerkennung eingeschaltet, zeigt die Statusleiste statt der GPS-Genauigkeit ein Schilder-Symbol. Grün heißt: läuft. Orange: startet. Grau: pausiert. Rot: gestört.
