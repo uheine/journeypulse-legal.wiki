@@ -2,7 +2,7 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.982 (build 2).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.982 (build 3).
 
 > ⚠️ **Beta:** Some features have not yet been tested extensively in the car. They may change or occasionally be wrong.
 
@@ -69,7 +69,7 @@ See [OBD](OBD-Guide).
 
 - The tile set for DACH is around **6.6 GB**. The download keeps running in the background and waits when no suitable network is available; it only uses cellular if you switch that on.
 - Without tiles there is no offline routing, no speed limit, no lane guidance and no personal routing.
-- DACH and Tunisia are available; outside these areas Apple Maps calculates the route.
+- DACH, the USA, Thailand and Tunisia are available; outside these areas Apple Maps calculates the route. The sets for the USA (around 19 GB) and Thailand (around 1 GB) have not been tested on a device yet, and neither has left-hand traffic in Thailand.
 
 See [Offline Maps](Offline-Maps).
 

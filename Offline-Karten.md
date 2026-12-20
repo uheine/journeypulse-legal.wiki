@@ -6,7 +6,7 @@ JourneyPulse kann Routen **ohne Mobilfunk** berechnen. Dafür lädst du einmalig
 
 ## Was du dafür brauchst
 
-- Freier Speicher: **DACH** belegt rund **6,6 GB**, **Tunesien** rund **170 MB**. Die App zeigt den freien Speicher an.
+- Freier Speicher: **DACH** belegt rund **6,6 GB**, **USA** rund **19 GB**, **Thailand** rund **1 GB**, **Tunesien** rund **170 MB**. Die App zeigt den freien Speicher an.
 - Eine stabile WLAN-Verbindung für den Download.
 - Platz im Gerätespeicher, nicht in iCloud: Kachelsätze werden nicht ins Backup aufgenommen.
 
@@ -18,7 +18,8 @@ Ab 4.95 (Build 1) gibt es einen Kachelsatz **je Region**:
 |---|---|---|
 | **DACH** | Deutschland, Österreich, Schweiz als **ein** Satz, damit Routen über die Grenze funktionieren | ca. 6,6 GB |
 | **Tunesien** | ganzes Land | ca. 170 MB |
-| **USA** | noch nicht veröffentlicht | – |
+| **USA** | alle 50 Staaten und Washington D.C. als **ein** Satz (ab 4.982 Build 3, am Gerät noch nicht erprobt) | ca. 19 GB |
+| **Thailand** | ganzes Land, Linksverkehr (ab 4.982 Build 3, am Gerät noch nicht erprobt) | ca. 1 GB |
 
 Die App wählt den passenden Satz **automatisch** nach Standort und Ziel. Liegen Start und Ziel in keinem installierten Gebiet oder in zwei verschiedenen, läuft die Route über Apple Maps.
 

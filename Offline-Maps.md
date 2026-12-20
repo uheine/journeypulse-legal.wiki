@@ -6,7 +6,7 @@ JourneyPulse can calculate routes **without mobile data**. To do so, you downloa
 
 ## What you need
 
-- Free storage: **DACH** takes up around **6.6 GB**, **Tunisia** around **170 MB**. The app shows the free storage.
+- Free storage: **DACH** takes up around **6.6 GB**, **USA** around **19 GB**, **Thailand** around **1 GB**, **Tunisia** around **170 MB**. The app shows the free storage.
 - A stable Wi-Fi connection for the download.
 - Space in device storage, not in iCloud: tile sets are not included in the backup.
 
@@ -18,7 +18,8 @@ From 4.95 (build 1) there is one tile set **per region**:
 |---|---|---|
 | **DACH** | Germany, Austria, Switzerland as **one** set, so cross-border routes work | approx. 6.6 GB |
 | **Tunisia** | whole country | approx. 170 MB |
-| **USA** | not yet published | – |
+| **USA** | all 50 states and Washington D.C. as **one** set (from 4.982 build 3, not yet tested on a device) | approx. 19 GB |
+| **Thailand** | whole country, left-hand traffic (from 4.982 build 3, not yet tested on a device) | approx. 1 GB |
 
 The app picks the right set **automatically** based on location and destination. If start and destination are not in an installed area, or in two different ones, the route is calculated with Apple Maps.
 

@@ -2,7 +2,7 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.982 (Build 2).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.982 (Build 3).
 
 > ⚠️ **Beta:** Einige Funktionen sind noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
@@ -69,7 +69,7 @@ Siehe [OBD](OBD).
 
 - Der Kachelsatz für DACH ist rund **6,6 GB** groß. Der Download läuft im Hintergrund weiter und wartet ohne passendes Netz; über Mobilfunk lädt er nur, wenn du das einschaltest.
 - Ohne Kacheln gibt es kein Offline-Routing, kein Tempolimit, keine Spurempfehlung und kein persönliches Routing.
-- Verfügbar sind DACH und Tunesien; außerhalb dieser Gebiete routet Apple Maps.
+- Verfügbar sind DACH, USA, Thailand und Tunesien; außerhalb dieser Gebiete routet Apple Maps. Die Sätze für USA (rund 19 GB) und Thailand (rund 1 GB) sind am Gerät noch nicht erprobt, in Thailand auch der Linksverkehr nicht.
 
 Siehe [Offline-Karten](Offline-Karten).
 
