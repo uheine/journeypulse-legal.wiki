@@ -2,12 +2,13 @@
 
 🇬🇧 [English version](Known-Limitations)
 
-Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.982 (Build 3).
+Diese Seite nennt offen, was in JourneyPulse noch nicht fertig oder nicht im Fahrzeug geprüft ist. Stand: Version 4.982 (Build 4).
 
 > ⚠️ **Beta:** Einige Funktionen sind noch nicht ausgiebig im Fahrzeug getestet. Sie können sich ändern oder in Einzelfällen falsch liegen.
 
 ## Noch nicht im Fahrzeug erprobt
 
+- **V2X-Empfänger (Beta, 4.982 Build 4):** Die Warnungen aus ITS-G5-Funkmeldungen sind am Gerät noch nicht geprüft. Ein Ereignis gilt erst nach zehn Minuten ohne Wiederholung als erledigt.
 - **Verkehrszeichenerkennung (Beta, 4.982 Build 1):** Vorfahrtschilder erkennt die App am zuverlässigsten, andere Schilder übersieht sie öfter; sehr groß im Bild stehende Schilder seit diesem Build schlechter. Ersetzt nicht den Blick auf die Beschilderung. Das neue Modell ist im Fahrzeug noch nicht geprüft.
 - **Cockpit-Widget, CarPlay-Zielsuche und neue Kurzbefehle (4.981 Build 8):** Am Gerät noch nicht geprüft.
 - **CarPlay-Knopf für den Fahrzeugstatus (4.981 Build 9):** Im Fahrzeug geprüft, der Knopf sitzt richtig.

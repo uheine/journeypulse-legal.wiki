@@ -8,10 +8,14 @@ This page lists what has changed compared to App Store version 4.981.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.981 (build 12) |
 | **Latest released beta (TestFlight)** | 4.982 (build 3) |
-| **Currently in progress** | – |
+| **Currently in progress** | 4.982 (build 4) |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
+
+## In progress: 4.982 (build 4)
+
+- **V2X receiver (beta, 4.982 build 4):** The receiver no longer has a map of its own. In Settings you only see connection, stations and frames. Hazard reports it picks up over ITS-G5 (accident, obstacle, traffic jam, roadworks, breakdown) appear as a warning in the banner and in the announcement, like the other sources. Not yet checked on a device.
 
 ## Beta on TestFlight: 4.982 (build 3)
 
