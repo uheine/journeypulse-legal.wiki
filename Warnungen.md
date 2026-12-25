@@ -110,3 +110,7 @@ Prüfe der Reihe nach:
 5. Bist du „im Fahrzeug“ (siehe oben)?
 
 Mehr dazu in der [FAQ](FAQ). Hinweise zu Akku und Hintergrundbetrieb: [Energie und Akku](Energie-und-Akku). Alle Schalter im Überblick: [Einstellungen](Einstellungen).
+
+## V2X-Funkmeldungen (Beta)
+
+Mit einem eigenen Empfänger warnt die App auch aus Funkmeldungen der Umgebung. Anleitung: [V2X-Empfänger](V2X-Empfaenger).

@@ -71,3 +71,7 @@ Taucht dein Adapter bei **Nach Adapter suchen** nicht auf, tippe auf **Alle BLE-
 > ⚠️ **Beta:** Die OBD-Funktionen sind noch nicht an allen Fahrzeugen und Adaptern erprobt. Hinweise zur Sicherheit stehen auf der Seite [OBD](OBD).
 
 Siehe auch: [OBD](OBD) · [Orte und POIs](Orte-und-POIs) · [Fahrten aufzeichnen](Fahrten-aufzeichnen) · [Bekannte Einschränkungen](Bekannte-Einschränkungen)
+
+## V2X-Empfänger
+
+Siehe [V2X-Empfänger](V2X-Empfaenger).

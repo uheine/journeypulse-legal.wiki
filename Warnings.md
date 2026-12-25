@@ -110,3 +110,7 @@ Check in order:
 5. Are you "in the vehicle" (see above)?
 
 More in the [FAQ](FAQ-en). Notes on battery and background operation: [Energy and Battery](Energy-and-Battery). All switches at a glance: [Settings](Settings).
+
+## V2X radio messages (beta)
+
+With a separate receiver the app also warns from radio messages around you. Guide: [V2X receiver](V2X-Receiver).

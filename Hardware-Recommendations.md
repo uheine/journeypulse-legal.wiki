@@ -71,3 +71,7 @@ If your adapter doesn't show up under **Search for adapter**, tap **Show all BLE
 > ⚠️ **Beta:** The OBD features have not yet been tested on all vehicles and adapters. Safety notes are on the [OBD](OBD-Guide) page.
 
 See also: [OBD](OBD-Guide) · [Places and POIs](Places-and-POIs) · [Recording Trips](Recording-Trips) · [Known Limitations](Known-Limitations)
+
+## V2X receiver
+
+See [V2X receiver](V2X-Receiver).

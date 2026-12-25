@@ -8,12 +8,24 @@ This page lists what has changed compared to App Store version 4.981.
 |---|---|
 | **On the [App Store](https://apps.apple.com/app/journeypulse/id6749818889)** | 4.981 (build 12) |
 | **Latest released beta (TestFlight)** | 4.982 (build 3) |
-| **Currently in progress** | 4.982 (build 4) |
+| **Currently in progress** | 4.982, after build 5 |
 | **Join the beta** | [TestFlight invitation](https://testflight.apple.com/join/vkbSn8rx) – open the link on your iPhone, the TestFlight app installs the beta |
 
 > ⚠️ **Beta:** These changes have not yet been tested extensively in the car. They may change before release.
 
-## In progress: 4.982 (build 4)
+## In progress: 4.982, after build 5
+
+- **Warnings from vehicle messages:** The [V2X receiver](V2X-Receiver) now also warns of the end of a traffic jam, stationary vehicles and emergency vehicles with blue light. Not yet checked with real messages.
+- **Announcing signs:** Stop, no overtaking and give way (announced as "watch out") are spoken when camera sign announcements are on.
+- **Better speed limit detection:** The camera delivers 1080p and the app analyses four frames per second. This costs more battery and heat.
+
+## 4.982 (build 5)
+
+- **Signs in CarPlay:** Detected traffic signs appear next to the speed limit.
+- **Portrait:** Detection also works with the iPhone held upright, confirms signs faster and focuses into the distance.
+- **V2X receiver:** It is only searched for while you are in the car.
+
+## 4.982 (build 4)
 
 - **V2X receiver (beta, 4.982 build 4):** The receiver no longer has a map of its own. In Settings you only see connection, stations and frames. Hazard reports it picks up over ITS-G5 (accident, obstacle, traffic jam, roadworks, breakdown) appear as a warning in the banner and in the announcement, like the other sources. Not yet checked on a device.
 

@@ -2,12 +2,13 @@
 
 🇩🇪 [Deutsche Version](Bekannte-Einschränkungen)
 
-This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.982 (build 4).
+This page openly lists what is not yet finished in JourneyPulse or not yet checked in the car. Status: version 4.982, after build 5.
 
 > ⚠️ **Beta:** Some features have not yet been tested extensively in the car. They may change or occasionally be wrong.
 
 ## Not yet tested in the car
 
+- **Warnings from vehicle messages (after build 5):** End of jam, stationary vehicle and emergency vehicle have only been checked with self-made data. Details: [V2X receiver](V2X-Receiver).
 - **V2X receiver (beta, 4.982 build 4):** Warnings from ITS-G5 radio messages have not yet been checked on a device. An event only counts as over after ten minutes without a repeat.
 - **Traffic sign recognition (beta, 4.982 build 1):** Right-of-way signs are recognised most reliably, other signs are missed more often; since this build, signs filling a lot of the picture are recognised less well. Not a substitute for reading the signs. The new model has not yet been checked in the car.
 - **Cockpit widget, CarPlay destination search and new shortcuts (4.981 build 8):** Not yet checked on a device.
