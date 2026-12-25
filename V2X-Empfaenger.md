@@ -11,16 +11,15 @@ Viele neuere Fahrzeuge und einige Ampeln, Baustellen und Schilderbrücken senden
 - ein Entwicklungsboard mit **ESP32-C5** (4 MB Flash oder mehr) und 5-GHz-Antenne
 - eine USB-Stromversorgung im Auto
 - ein iPhone mit JourneyPulse ab 4.982 (Build 4)
-- die Empfänger-Firmware „ITS-G5-RX“. **Sie ist noch nicht öffentlich.** Ohne sie kannst du den Empfänger derzeit nicht nachbauen.
+- die Empfänger-Firmware „ITS-G5-RX“ von der [Flash-Seite](https://uheine.github.io/journeypulse-legal/v2x-flasher/)
 
 ## Firmware aufspielen
 
-Für alle, die den Quelltext haben. Du brauchst ESP-IDF 6.1.
+Du brauchst nur einen Rechner mit Chrome oder Edge und ein USB-Datenkabel.
 
-1. Board per USB an den Rechner stecken.
-2. Im Firmware-Ordner die ESP-IDF-Umgebung laden (`. export.sh` aus dem ESP-IDF-Verzeichnis).
-3. `idf.py build`
-4. `idf.py -p <Port> flash`
+1. Board anstecken.
+2. [Flash-Seite](https://uheine.github.io/journeypulse-legal/v2x-flasher/) öffnen und auf „Firmware installieren“ tippen.
+3. Den seriellen Port wählen und warten, bis der Vorgang fertig ist.
 
 Danach meldet sich das Board per Bluetooth als **ITS**. Koppeln musst du es nicht in den iPhone-Einstellungen.
 

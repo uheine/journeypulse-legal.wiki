@@ -11,16 +11,15 @@ Many newer vehicles and some traffic lights, roadworks and gantries broadcast sh
 - an **ESP32-C5** development board (4 MB flash or more) with a 5 GHz antenna
 - USB power in the car
 - an iPhone with JourneyPulse 4.982 (build 4) or later
-- the receiver firmware "ITS-G5-RX". **It is not public yet.** Without it you cannot build the receiver at the moment.
+- the receiver firmware "ITS-G5-RX" from the [flashing page](https://uheine.github.io/journeypulse-legal/v2x-flasher/)
 
 ## Flashing the firmware
 
-For those who have the source. You need ESP-IDF 6.1.
+All you need is a computer with Chrome or Edge and a USB data cable.
 
-1. Connect the board to your computer by USB.
-2. In the firmware folder, load the ESP-IDF environment (`. export.sh` from the ESP-IDF directory).
-3. `idf.py build`
-4. `idf.py -p <port> flash`
+1. Plug in the board.
+2. Open the [flashing page](https://uheine.github.io/journeypulse-legal/v2x-flasher/) and click the install button (labelled "Firmware installieren").
+3. Pick the serial port and wait until it finishes.
 
 The board then shows up over Bluetooth as **ITS**. You do not pair it in the iPhone settings.
 
