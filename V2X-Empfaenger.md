@@ -37,9 +37,9 @@ Die App sucht den Empfänger nur im Auto. Vorher steht bei „Verbindung“ der 
 | Warnung | Wann | Ab |
 |---|---|---|
 | Gefahrenmeldung (Unfall, Hindernis, Stau, Baustelle, Panne) | ein Fahrzeug oder eine Anlage sendet sie | 4.982 (Build 4) |
-| Stauende | mindestens zwei Fahrzeuge bis 600 m voraus in deiner Richtung fahren unter 40 km/h | nächster Beta-Build |
-| Stehendes Fahrzeug | ein Sender bis 600 m voraus steht | nächster Beta-Build |
-| Einsatzfahrzeug | Blaulicht oder Martinshorn wird gemeldet, bis 500 m in jeder Richtung | nächster Beta-Build |
+| Stauende | mindestens zwei Fahrzeuge bis 600 m voraus in deiner Richtung fahren unter 40 km/h | 4.982 (Build 6) |
+| Stehendes Fahrzeug | ein Sender bis 600 m voraus steht | 4.982 (Build 6) |
+| Einsatzfahrzeug | Blaulicht oder Martinshorn wird gemeldet, bis 500 m in jeder Richtung | 4.982 (Build 6) |
 
 Stauende und stehendes Fahrzeug meldet die App nur, wenn du mindestens 60 km/h fährst. Jede Warnung wird höchstens einmal pro Minute wiederholt.
 

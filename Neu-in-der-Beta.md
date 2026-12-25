@@ -8,22 +8,26 @@ Diese Seite listet, was sich gegenüber der App-Store-Version 4.981 geändert ha
 |---|---|
 | **Im [App Store](https://apps.apple.com/de/app/journeypulse/id6749818889)** | 4.981 (Build 12) |
 | **Letzte veröffentlichte Beta (TestFlight)** | 4.982 (Build 3) |
-| **Aktuell in Arbeit** | 4.982, nach Build 5 |
+| **Aktuell in Arbeit** | 4.982 (Build 6) |
 | **Beta mitmachen** | [TestFlight-Einladung](https://testflight.apple.com/join/vkbSn8rx) – Link auf dem iPhone öffnen, die App TestFlight installiert die Beta |
 
 > ⚠️ **Beta:** Diese Änderungen sind noch nicht ausgiebig im Fahrzeug erprobt. Sie können sich bis zur Veröffentlichung ändern.
 
-## In Arbeit: 4.982, nach Build 5
+## In Arbeit: 4.982 (Build 6)
 
 - **Warnungen aus Fahrzeugmeldungen:** Der [V2X-Empfänger](V2X-Empfaenger) warnt jetzt auch vor Stauende, stehenden Fahrzeugen und Einsatzfahrzeugen mit Blaulicht. Noch ohne echte Meldungen geprüft.
 - **Schilder ansagen:** „Stopp“, „Überholverbot“ und bei Vorfahrt gewähren „Aufpassen“ werden angesagt, wenn die Ansage der Kameraschilder eingeschaltet ist.
 - **Tempolimits besser erkennen:** Die Kamera liefert 1080p und die App wertet vier Bilder pro Sekunde aus. Das kostet mehr Akku und Wärme.
+
+- **Kamera im Stand:** Sie pausiert jetzt auch dann, wenn das GPS kein Tempo liefert.
+- **Links beim V2X-Empfänger:** In den Einstellungen führen zwei Links zur Anleitung im Wiki und zur Flash-Seite.
 
 ## 4.982 (Build 5)
 
 - **Schilder in CarPlay:** Erkannte Verkehrszeichen stehen neben dem Tempolimit.
 - **Hochkant:** Die Erkennung arbeitet auch mit hochkant gehaltenem iPhone, bestätigt Schilder schneller und stellt auf die Ferne scharf.
 - **V2X-Empfänger:** Er wird nur noch im Auto gesucht.
+- **Mitschnitt:** Die empfangenen Funkdaten lassen sich aufzeichnen und teilen.
 
 ## 4.982 (Build 4)
 

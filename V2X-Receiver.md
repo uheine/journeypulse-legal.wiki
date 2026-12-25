@@ -37,9 +37,9 @@ The app only searches for the receiver while you are in the car. Until then "Ver
 | Warning | When | Since |
 |---|---|---|
 | Hazard message (accident, obstacle, jam, roadworks, breakdown) | a vehicle or roadside unit sends it | 4.982 (build 4) |
-| End of traffic jam | at least two vehicles up to 600 m ahead in your direction drive below 40 km/h | next beta build |
-| Stationary vehicle | a sender up to 600 m ahead is standing | next beta build |
-| Emergency vehicle | blue light or siren is reported, up to 500 m in any direction | next beta build |
+| End of traffic jam | at least two vehicles up to 600 m ahead in your direction drive below 40 km/h | 4.982 (build 6) |
+| Stationary vehicle | a sender up to 600 m ahead is standing | 4.982 (build 6) |
+| Emergency vehicle | blue light or siren is reported, up to 500 m in any direction | 4.982 (build 6) |
 
 Jam and stationary vehicle warnings appear only when you drive at least 60 km/h. Each warning repeats at most once a minute.
 
