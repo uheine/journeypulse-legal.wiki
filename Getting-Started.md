@@ -11,6 +11,8 @@ This page walks you through the requirements, setup and the permissions JourneyP
 - For trips in the background: location access **"Always"** and **"Precise"**
 - Optional: CarPlay-capable vehicle, Bluetooth OBD adapter, offline map data (around 6.6 GB of free storage for DACH, 19 GB for the USA, 1 GB for Thailand, 170 MB for Tunisia)
 
+What individual features need on top: [Getting everything](Full-Features).
+
 ## First launch
 
 1. **Choose a language:** On first launch the app asks once for German or English. You can change the language later under *Settings → App → Language* without restarting the app.

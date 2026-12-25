@@ -11,6 +11,8 @@ Diese Seite führt dich durch Voraussetzungen, Einrichtung und die Berechtigunge
 - Für Fahrten im Hintergrund: Standortzugriff **„Immer“** und **„Genau“**
 - Optional: CarPlay-fähiges Fahrzeug, Bluetooth-OBD-Adapter, Offline-Kartendaten (rund 6,6 GB freier Speicher für DACH, 19 GB für USA, 1 GB für Thailand, 170 MB für Tunesien)
 
+Was einzelne Funktionen zusätzlich brauchen: [Alles nutzen](Voller-Funktionsumfang).
+
 ## Ablauf beim ersten Start
 
 1. **Sprache wählen:** Beim ersten Start fragt die App einmalig nach Deutsch oder Englisch. Du kannst die Sprache später unter *Einstellungen → App → Sprache* ändern, ohne die App neu zu starten.

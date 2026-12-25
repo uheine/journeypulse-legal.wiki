@@ -37,6 +37,7 @@ JourneyPulse in 30 seconds – tap the image to play (the video is in German).
 | Page | Content |
 |---|---|
 | [Getting Started](Getting-Started) | Requirements, permissions, intro |
+| [Getting everything](Full-Features) | What you need to use every feature |
 | [New in the Beta](New-in-the-Beta) | What's currently in progress and what the latest beta changed |
 | [Recording Trips](Recording-Trips) | Trips, history, logbook |
 | [Navigation](Navigation-Guide) | Routes, announcements, speed limit, personal routing |

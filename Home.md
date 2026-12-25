@@ -37,6 +37,7 @@ JourneyPulse in 30 Sekunden – zum Abspielen aufs Bild tippen.
 | Seite | Inhalt |
 |---|---|
 | [Erste Schritte](Erste-Schritte) | Voraussetzungen, Berechtigungen, Intro |
+| [Alles nutzen](Voller-Funktionsumfang) | Was du für den vollen Funktionsumfang brauchst |
 | [Neu in der Beta](Neu-in-der-Beta) | Was gerade in Arbeit ist und was die letzte Beta geändert hat |
 | [Fahrten aufzeichnen](Fahrten-aufzeichnen) | Trips, Verlauf, Fahrtenbuch |
 | [Navigation](Navigation) | Routen, Ansagen, Tempolimit, persönliches Routing |
